@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f7fa">
+<title>政研室 · 广东专插本政治理论</title>
+<style>
+:root{color-scheme:light;--bg:#f8f7fa;--paper:#fff;--ink:#211b32;--muted:#625d70;--soft:#746e80;--line:#e9e5ef;--accent:#5936b5;--pale:#eee8fa;--night:#201538;--orange:#ffb58d;--green:#155840;--red:#a33a3a;--radius:20px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}button,a,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{cursor:default;opacity:.48}a{color:var(--accent);text-underline-offset:3px}button:focus-visible,a:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #9f6cec;outline-offset:4px}button:focus:not(:focus-visible),[tabindex]:focus:not(:focus-visible){outline:none}h1,h2,h3,p{margin:0}button{color:inherit}small{font-size:.85em}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.shell{display:grid;grid-template-columns:218px minmax(0,1fr);min-height:100vh}.sidebar{background:#fff;border-right:1px solid var(--line);padding:30px 18px 20px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:36px}.brand{display:flex;align-items:center;gap:11px;padding:0 9px;color:inherit;text-decoration:none}.mark{position:relative;width:40px;height:40px;border-radius:13px;background:#2f2050;color:#fff;display:grid;place-items:center;font-size:23px;line-height:1}.mark:before,.mark:after{content:"";width:11px;height:14px;position:absolute;border:1.6px solid #fff;top:12px}.mark:before{left:9px;border-radius:3px 1px 1px 3px;transform:skewY(10deg)}.mark:after{right:9px;border-radius:1px 3px 3px 1px;transform:skewY(-10deg)}.brand-name{font-size:20px;font-weight:850;letter-spacing:.04em}.brand small{display:block;font-size:10px;color:var(--soft);letter-spacing:.11em}.nav{display:grid;gap:7px}.nav a{display:flex;align-items:center;gap:12px;padding:11px 13px;border-radius:11px;color:#534d61;text-decoration:none;font-size:14px;font-weight:650;white-space:nowrap}.nav a:hover{background:#f7f3fb}.nav a[aria-current=page]{background:#eee8f8;color:#4e2e92}.nav-icon{width:20px;text-align:center;font-size:18px;line-height:1;display:inline-block}.sidebar-foot{margin-top:auto;padding:13px;border-top:1px solid var(--line);color:var(--muted);font-size:11px}.sidebar-foot strong{display:block;color:var(--ink);font-size:12px;margin-bottom:4px}.main{min-width:0;width:100%;max-width:1320px;margin:0 auto;padding:29px clamp(24px,3.9vw,64px) 32px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px;gap:12px;color:var(--muted);font-size:13px}.crumb{display:flex;align-items:center;gap:10px;font-weight:700}.crumb span{color:#a39aaf}.year-pill{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 11px;color:#514763;font-size:11px;letter-spacing:.02em;white-space:nowrap}.panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius)}.btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;text-decoration:none;border:1px solid transparent;border-radius:10px;padding:11px 17px;font-size:14px;font-weight:750;min-height:44px;transition:background .15s,border .15s,transform .15s}.btn:not(:disabled):active{transform:translateY(1px)}.solid{background:#5634a7;color:white}.solid:not(:disabled):hover{background:#452987}.secondary{border-color:var(--line);background:#fff}.secondary:not(:disabled):hover{border-color:#bcb0d1;background:#faf7ff}.quiet{background:transparent;color:var(--accent);padding-inline:3px;min-height:38px}.quiet:hover{text-decoration:underline;text-underline-offset:5px}.hero{overflow:hidden;position:relative;isolation:isolate;border-radius:24px;background:radial-gradient(ellipse at 90% 54%,#63489e 0,transparent 60%),linear-gradient(115deg,#251834,#331e5c 78%);color:#fff;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);min-height:277px}.hero-text{z-index:1;padding:34px 36px 35px;align-self:center}.hero-label{display:inline-flex;align-items:center;gap:8px;color:#ffd5c2;font-size:12px;letter-spacing:.11em;font-weight:700;margin-bottom:13px}.hero-label:before{content:"";width:7px;height:7px;border-radius:50%;background:#ffbd9c;box-shadow:0 0 0 4px #ffbd9c29}.hero h1{font-size:clamp(28px,3.2vw,48px);font-weight:830;letter-spacing:-.045em;line-height:1.2}.hero p{margin-top:10px;color:#e6ddf4;font-size:14px}.hero .btn{background:#ffbf9f;color:#352016;margin-top:23px;box-shadow:0 7px 18px #150a2238}.hero .btn:hover{background:#ffd0b8}.art{position:relative;overflow:hidden;min-width:0;pointer-events:none}.grid-lines{position:absolute;inset:0;background:linear-gradient(#e8dafa15 1px,transparent 1px),linear-gradient(90deg,#e8dafa15 1px,transparent 1px);background-size:27px 27px;mask-image:linear-gradient(90deg,transparent,#000 30%,#000)}.orbit{border:1px solid #e0cef557;position:absolute;width:355px;height:132px;top:51%;left:48%;border-radius:50%;transform:translate(-50%,-50%) rotate(-26deg)}.orbit.two{width:310px;height:175px;transform:translate(-50%,-50%) rotate(26deg);border-style:dashed;opacity:.62}.disc{position:absolute;width:184px;height:184px;border-radius:50%;background:linear-gradient(150deg,#b69af160,#b69af112);left:48%;top:51%;transform:translate(-50%,-50%);border:1px solid #d6c1f93c}.book{position:absolute;left:48%;top:51%;width:133px;height:175px;transform:translate(-50%,-50%) rotate(-14deg) skewY(3deg);border-radius:5px 9px 9px 5px;background:linear-gradient(130deg,#ffccac,#ffa577);color:#382250;box-shadow:5px 6px 0 #fbefd9,8px 9px 0 #c68b87,13px 17px 28px #170e2a75;padding:20px 11px 17px 20px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}.book:before{content:"";position:absolute;inset:0 auto 0 0;width:8px;background:#7c427b33;border-right:1px solid #fff3}.book em{font-style:normal;font-weight:850;font-size:23px;letter-spacing:-.06em;line-height:1.1}.book small{font-size:9px;letter-spacing:.13em;font-weight:850}.book-rules{width:50px;height:14px;background:repeating-linear-gradient(to bottom,#6c4069ad 0 1px,transparent 1px 6px)}.star{position:absolute;color:#ffd1b8;font-size:25px}.star.a{left:70%;top:18%}.star.b{left:22%;top:67%;font-size:16px;color:#d4bdff}.star.c{left:74%;top:69%;font-size:13px;color:#e8d9ff}.statbar{display:grid;grid-template-columns:repeat(3,1fr);margin-top:17px}.stat{display:flex;gap:13px;align-items:center;padding:13px clamp(12px,2.1vw,25px);min-width:0}.stat+.stat{border-left:1px solid var(--line)}.stat-icon{background:#f0eafa;color:#55369d;width:38px;height:38px;display:grid;place-items:center;border-radius:11px;flex:none;font-size:16px;font-weight:750}.stat:nth-child(2) .stat-icon{background:#e8f1ee;color:#2b6653}.stat:nth-child(3) .stat-icon{background:#faeee6;color:#8e4a24}.stat small{display:block;color:var(--muted);font-size:11px}.stat b{font-size:22px;font-weight:830;letter-spacing:-.03em;white-space:nowrap}.stat b span{font-size:12px;margin-left:4px;color:var(--soft);font-weight:650}
+.section{margin-top:29px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:13px}.section-head h2{font-size:22px;letter-spacing:-.03em}.section-head p,.subtle{color:var(--muted);font-size:13px}.section-head p{margin-top:3px}.chapters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.chapter-card{position:relative;display:block;text-decoration:none;color:inherit;text-align:left;width:100%;padding:16px;border-radius:16px;min-height:143px;transition:transform .16s,border .16s,box-shadow .16s}.chapter-card:hover{transform:translateY(-2px);border-color:#cfc0e1;box-shadow:0 6px 18px #2b17430a}.chapter-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:9px}.chapter-icon{width:37px;height:37px;background:var(--chip);color:var(--chip-ink);display:grid;place-items:center;border-radius:11px;font-size:16px;font-weight:850}.count{color:var(--muted);font-size:11px;background:#f6f4f8;padding:3px 7px;border-radius:99px;white-space:nowrap}.chapter-card h3{font-size:15px;letter-spacing:-.02em;margin-bottom:4px}.chapter-card p{font-size:12px;color:var(--muted);padding-right:13px}.arrow{position:absolute;right:13px;bottom:13px;color:#766986;font-size:16px}.notice{padding:12px 15px;margin-top:15px;border:1px solid #e9e2f1;background:#f3eef9;color:#564b65;border-radius:12px;font-size:12px}.notice a{font-weight:750}.footer{border-top:1px solid var(--line);margin-top:27px;padding-top:12px;display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap;color:var(--muted);font-size:11px}
+.page-title{font-size:clamp(26px,3.1vw,38px);letter-spacing:-.04em;line-height:1.23}.head{margin-bottom:20px}.head p{margin-top:6px;color:var(--muted);font-size:14px}.heading-line{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap}.article{padding:23px 25px;margin-bottom:15px}.article h2{font-size:20px;margin-bottom:8px}.article h3{font-size:15px;margin:12px 0 3px}.article p,.article li{font-size:14px;color:#534d60}.article p+p{margin-top:8px}.article ol,.article ul{padding-left:1.3em;margin:7px 0}.article li+li{margin-top:7px}.focus-list{display:grid;gap:8px;margin:13px 0 0;padding:0;list-style:none}.article .focus-list{padding-left:0}.focus-list li{display:grid;grid-template-columns:minmax(126px,1fr) minmax(0,3fr);gap:10px;padding:10px 12px;background:#f8f6fb;border-radius:10px;margin:0}.focus-list strong{color:var(--ink)}.practice-actions,.filterbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.practice-actions{margin-top:17px}.type-chip{font-size:11px;font-weight:750;color:#532f93;background:#f0e9fb;padding:4px 8px;border-radius:7px;white-space:nowrap}.type-chip.neutral{background:#f1eff5;color:#625771}.filterbar{margin-bottom:13px}.filterbar label{font-size:13px;color:var(--muted)}select{min-height:38px;background:white;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:5px 9px;max-width:100%}.question-list{display:grid;gap:7px}.list-row{display:flex;align-items:center;justify-content:space-between;gap:11px;text-align:left;padding:11px 13px;background:white;border:1px solid var(--line);border-radius:11px;width:100%}.list-row:hover{border-color:#baa9d3;background:#fcfaff}.list-row span:nth-child(2){flex:1;font-size:13px}.list-row span:last-child{color:var(--muted)}.list-meta{font-size:12px;font-weight:600;color:var(--muted)}.quiz-shell{max-width:870px;margin-inline:auto}.quiz-head{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:10px}.quiz-head h1{font-size:23px;letter-spacing:-.02em}.progress{height:7px;border-radius:99px;background:#eae4f3;overflow:hidden;margin-bottom:15px}.progress span{display:block;height:100%;background:#7650c2;border-radius:99px;transition:width .22s}.question{padding:clamp(18px,3.5vw,32px)}.q-meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:13px}.question h2{white-space:pre-line;font-size:clamp(19px,2.5vw,26px);line-height:1.46;letter-spacing:-.018em}.question .hint{margin:9px 0 15px;color:var(--muted);font-size:13px}.options{display:grid;gap:8px}.option{display:flex;align-items:center;text-align:left;gap:11px;padding:10px 13px;width:100%;min-height:48px;border-radius:10px;border:1px solid #e5dfec;background:white;font-size:14px}.option:disabled{opacity:1}.option:not(:disabled):hover,.option[aria-pressed=true]{background:#f7f0ff;border-color:#bfa9e1}.letter{flex:none;width:26px;height:26px;display:grid;place-items:center;border-radius:7px;background:#f0ecf6;color:#544367;font-size:13px;font-weight:800}.option[aria-pressed=true] .letter{background:#5c38a8;color:white}.option.good{background:#eef7f1;border-color:#93c5aa;color:#204e38}.option.bad{background:#fcf0ef;border-color:#e4a9a6;color:#802b2b}.option.good .letter{background:#2f7654;color:white}.option.bad .letter{background:#a34343;color:white}.option-label{margin-left:auto;font-size:11px;font-weight:800;white-space:nowrap}.response{display:block;width:100%;min-height:114px;resize:vertical;border:1px solid #dfd6eb;background:#fcfbfe;padding:11px 13px;border-radius:10px;color:var(--ink);font-size:14px}.actions{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin-top:17px}.feedback{margin-top:15px;border-radius:13px;padding:13px 16px;background:#f5f0fc;border:1px solid #e8def5;font-size:14px}.feedback.good{background:#f0f8f2;border-color:#d5ecdc}.feedback.bad{background:#fff4f2;border-color:#f3ddda}.feedback strong{display:block;margin-bottom:7px;font-size:15px}.feedback.good strong{color:var(--green)}.feedback.bad strong{color:var(--red)}.feedback p+p{margin-top:8px}.feedback ul{margin:8px 0;padding-left:1.3em}.feedback li+li{margin-top:3px}.result{text-align:center;padding:36px 18px}.result .emblem{width:53px;height:53px;display:grid;place-items:center;margin:0 auto 11px;border-radius:16px;background:#eee7fa;color:var(--accent);font-size:26px}.result h1{font-size:28px}.result p{margin-top:7px;color:var(--muted);font-size:14px}.result .practice-actions{justify-content:center}.empty{padding:28px 18px;text-align:center;color:var(--muted)}.empty h2{color:var(--ink);font-size:19px;margin-bottom:5px}.empty .btn{margin-top:12px}.days{display:grid;gap:8px}.day-row{padding:13px 15px;display:flex;align-items:center;justify-content:space-between;gap:11px;flex-wrap:wrap;font-size:14px}.day-row small{color:var(--muted)}.tag-state{white-space:nowrap;font-size:11px;color:var(--muted)}
+@media(max-width:1000px){.shell{grid-template-columns:185px minmax(0,1fr)}.sidebar{padding-inline:12px}.main{padding-inline:25px}.chapters{gap:10px}.chapter-card{padding:13px}.chapter-card h3{font-size:14px}}
+@media(max-width:750px){.shell{display:block}.sidebar{height:auto;position:static;padding:11px 16px 7px;border-right:none;border-bottom:1px solid var(--line);gap:9px}.brand{padding:0}.brand-name{font-size:17px}.mark{width:34px;height:34px;border-radius:10px}.mark:before,.mark:after{width:9px;height:12px;top:10px}.mark:before{left:8px}.mark:after{right:8px}.nav{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.nav a{justify-content:center;font-size:12px;padding:8px 2px;gap:3px}.nav-icon{font-size:14px;width:16px}.sidebar-foot{display:none}.main{padding:15px 16px 25px}.top{margin-bottom:14px}.hero{min-height:210px}.hero-text{padding:24px 0 24px 19px}.hero-label{font-size:10px;letter-spacing:.06em;margin-bottom:10px}.hero h1{font-size:clamp(23px,5vw,38px)}.hero p{font-size:12px}.hero .btn{margin-top:14px;font-size:12px;padding:7px 10px;min-height:38px}.art{transform:scale(.77);transform-origin:center;overflow:visible}.grid-lines{display:none}.chapters{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{gap:6px;padding:8px}.stat-icon{display:none}.stat b{font-size:19px}.stat b span{font-size:10px}.stat small{font-size:10px}.section{margin-top:20px}.section-head h2{font-size:20px}.focus-list li{grid-template-columns:1fr;gap:2px}}
+@media(max-width:420px){.hero{grid-template-columns:minmax(0,1.8fr) minmax(0,1fr)}.art{transform:scale(.63)}.orbit{opacity:.55}.book{left:43%}.disc{left:43%;width:155px;height:155px}.star.a{left:90%}.chapter-card{min-height:142px}.chapter-card p{font-size:11px}.article{padding:16px}.option{padding:9px;font-size:13px}.list-row{gap:7px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+.hero-actions{display:flex;gap:8px;flex-wrap:wrap}.hero .hero-exam{background:#ffffff13;color:white;border-color:#ffffff5e;box-shadow:none}.hero .hero-exam:hover{background:#ffffff27}.technique{background:#fff;border:1px solid #e7dff3;border-radius:10px;margin-top:11px;padding:10px 12px}.technique>b{color:#523286}.technique p{margin-top:4px}
+.exam-layout{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:14px;align-items:start}.exam-layout .question{min-width:0}.exam-card{padding:15px;position:sticky;top:16px}.exam-card h2{font-size:15px;margin-bottom:8px}.exam-card p{font-size:12px;color:var(--muted)}.card-numbers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin:10px 0}.card-numbers button{border:1px solid var(--line);background:#fff;border-radius:7px;min-height:31px;font-size:12px;padding:1px;position:relative}.card-numbers button.answered{background:#eee8fa;color:#4c2b94;border-color:#dcd0f0}.card-numbers button[aria-current=true]{border-color:#5e39ad;box-shadow:inset 0 0 0 1px #5e39ad}.card-numbers button.flagged::after{content:"";width:6px;height:6px;background:#b36916;border-radius:50%;position:absolute;right:3px;top:3px}.clock{font-variant-numeric:tabular-nums;background:#eee8fa;color:#4e2e92;border-radius:10px;padding:7px 11px;font-weight:850;white-space:nowrap}.clock.urgent{background:#fff0eb;color:#942c28}.exam-structure{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 0}.exam-structure div{background:#f7f5fa;border-radius:10px;padding:9px 11px;font-size:12px}.exam-structure strong{display:block;font-size:14px}.exam-papers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.exam-paper{padding:15px}.exam-paper h2{font-size:17px;margin-bottom:4px}.exam-paper p{font-size:12px;color:var(--muted)}.exam-paper .practice-actions{margin-top:11px}.exam-submit{width:100%;margin-top:8px}.exam-submission{margin-bottom:12px}.exam-summary{margin-bottom:14px;padding:15px 18px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}.exam-summary b{font-size:25px;color:var(--accent)}.exam-summary small{display:block;color:var(--muted)}.exam-summary a{margin-left:auto}.exam-result .answer-user{white-space:pre-wrap;overflow-wrap:anywhere;background:#f6f3fa;border-radius:8px;padding:9px;margin-top:10px;color:var(--muted);font-size:13px}.rubric{display:grid;gap:6px;margin-top:7px}.rubric label{display:flex;align-items:start;gap:8px;padding:7px 8px;background:white;border-radius:7px}.rubric input{accent-color:var(--accent);margin-top:4px;flex:none}.rubric small{white-space:nowrap;margin-left:auto;color:var(--muted)}.exam-time-copy{margin:8px 0 0}.exam-draft{min-height:178px}
+@media(max-width:750px){.nav-icon{display:none}.exam-layout{grid-template-columns:1fr}.exam-card{position:static}.card-numbers{grid-template-columns:repeat(10,minmax(0,1fr))}.exam-structure{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.nav a{font-size:11px}.exam-papers{grid-template-columns:1fr}.exam-summary a{margin-left:0}.hero-actions{gap:6px}}
+.daily-goal{max-width:268px;margin-top:14px}.goal-label{display:flex;justify-content:space-between;align-items:center;gap:8px;color:#efe8fa;font-size:13px;font-weight:650}.goal-label output{color:#ffd1b8;font-size:14px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}.daily-goal input{appearance:none;display:block;width:100%;height:28px;padding:0;margin:0;cursor:pointer;background:transparent;border-radius:5px;--goal-track:linear-gradient(to right,#ffbf9f var(--goal-position),#ffffff52 var(--goal-position))}.daily-goal input:focus-visible{outline:2px solid #ffdbbe;outline-offset:3px}.daily-goal input::-webkit-slider-runnable-track{height:5px;background:var(--goal-track);border-radius:99px}.daily-goal input::-moz-range-track{height:5px;background:var(--goal-track);border-radius:99px}.daily-goal input::-webkit-slider-thumb{appearance:none;width:17px;height:17px;margin-top:-6px;border-radius:50%;border:2px solid #39234f;background:#ffd1b8;box-shadow:0 0 0 1px #ffe0cf}.daily-goal input::-moz-range-thumb{width:13px;height:13px;border-radius:50%;border:2px solid #39234f;background:#ffd1b8;box-shadow:0 0 0 1px #ffe0cf}.hero .hero-actions .btn{margin-top:9px}
+@media(max-width:750px){.daily-goal{margin-top:11px;max-width:220px}.goal-label,.goal-label output{font-size:12px}.daily-goal input{height:30px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+<a class="brand" href="#home" aria-label="政研室，返回首页"><span class="mark" aria-hidden="true"></span><span class="brand-name">政研室<small>广东专插本</small></span></a>
+<nav class="nav" aria-label="主导航">
+<a href="#home" data-nav="home"><span class="nav-icon" aria-hidden="true">⌂</span>今日学习</a>
+<a href="#bank" data-nav="bank"><span class="nav-icon" aria-hidden="true">▤</span>考点题库</a>
+<a href="#exam" data-nav="exam"><span class="nav-icon" aria-hidden="true">◷</span>考试模式</a>
+<a href="#mistakes" data-nav="mistakes"><span class="nav-icon" aria-hidden="true">◇</span>错题本</a>
+<a href="#history" data-nav="history"><span class="nav-icon" aria-hidden="true">◴</span>学习记录</a>
+</nav>
+<div class="sidebar-foot"><strong>政治理论 · 2029 备考</strong>学习进度保存在本机浏览器</div>
+</aside>
+<main class="main" id="main">
+<header class="top"><div class="crumb">广东专插本 <span>›</span> 政治理论</div><div class="year-pill" id="today-label"></div></header>
+<div id="app"></div>
+<footer class="footer"><span id="save-note">政研室 · 广东普通专升本政治理论预习</span><a href="#guide">考试范围与资料来源 ↗</a></footer>
+</main>
+</div>
+<script>
+const questionBank = [{"id":"origins-01","chapter":"origins","type":"S","topic":"两个结合","stem":"推进马克思主义中国化时代化，必须坚持把马克思主义基本原理同什么相结合？","options":["中国具体实际、中华优秀传统文化","五种社会形态、自然科学","市场运行规律、外来文化","历史经验、技术条件"],"answer":"A","explanation":"“两个结合”分别指同中国具体实际相结合、同中华优秀传统文化相结合。题目问完整表述，只答“中国具体实际”会漏掉第二个结合。"},{"id":"origins-02","chapter":"origins","type":"S","topic":"理论成果","stem":"马克思主义中国化时代化的第一个重大理论成果是什么？","options":["邓小平理论","科学发展观","毛泽东思想","习近平新时代中国特色社会主义思想"],"answer":"C","explanation":"毛泽东思想是第一个重大理论成果，解决了中国革命和建设中的一系列基本问题。邓小平理论属于后来形成的中国特色社会主义理论体系。"},{"id":"origins-03","chapter":"origins","type":"S","topic":"理论创新","stem":"某地研究本地工业基础和就业结构，再把一般经济原理用到产业政策中。这个做法最直接体现什么方法？","options":["扩大原则适用范围，不考虑边界","把基本原理同具体实际相结合","把外地做法原样移植","根据已有结论筛选事实"],"answer":"B","explanation":"结合是用原理分析真实的中国问题，同时从实践中提炼新认识。材料中的“研究本地条件”是判断线索。"},{"id":"origins-04","chapter":"origins","type":"S","topic":"实践与理论","stem":"说马克思主义是行动的指南，主要是强调什么？","options":["理论内容可以随意改写","已有结论足以涵盖所有情况","实践经验可以代替理论分析","运用基本立场观点方法分析和解决实际问题"],"answer":"D","explanation":"行动指南提供的是认识和改造世界的方法。解决新问题需要联系新的条件和实践，不能把特定历史条件下的结论机械套用。"},{"id":"origins-05","chapter":"origins","type":"S","topic":"第二个结合","stem":"“第二个结合”中的文化对象是什么？","options":["一切古代思想和制度","中华优秀传统文化","近代西方人文思想","改革开放以来的所有文化产品"],"answer":"B","explanation":"关键词是“中华”“优秀”“传统文化”。坚持创造性转化、创新性发展，才能让传统文化资源在当代发挥作用。"},{"id":"origins-06","chapter":"origins","type":"M","topic":"理论成果的关系","stem":"关于毛泽东思想与中国特色社会主义理论体系，下列哪些说法正确？","options":["都是马克思主义中国化时代化的理论成果","两者产生的历史条件完全相同","都回答了相应历史阶段的重大实际问题","两者之间既一脉相承又与时俱进"],"answer":"ACD","explanation":"两者都坚持马克思主义的基本立场观点方法，同时所处历史阶段和主要任务各有不同。因此 A、C、D 正确，B 把历史条件同一化了。"},{"id":"origins-07","chapter":"origins","type":"M","topic":"立场观点方法","stem":"遇到教材没有直接讨论的新问题，哪些处理方式符合理论联系实际？","options":["调查问题的现实条件和主要矛盾","把其他地区的具体措施一律照搬","以基本立场观点方法指导分析","通过实践检验并完善已有认识"],"answer":"ACD","explanation":"调查提供事实依据，理论提供分析方法，实践检验认识。可以借鉴外地经验，但一律照搬忽略了适用条件。"},{"id":"origins-08","chapter":"origins","type":"J","topic":"辨析方法","stem":"辨析：“马克思主义中国化时代化，就是把马克思主义经典著作翻译成中文。”","answer":"① 判定：观点错误。② 翻译有助于传播和学习。③ 中国化时代化的实质是在解决中国实际问题中推进理论创新，形成适应中国实际和时代要求的理论成果。","technique":"先给判断，再说明译介的作用，最后写出理论创新的实质。只写“翻译不够”通常缺少完整论证。","marks":[3,2,2]},{"id":"origins-09","chapter":"origins","type":"Q","topic":"两个结合","stem":"简述推进马克思主义中国化时代化需要坚持的“两个结合”。","answer":"① 把马克思主义基本原理同中国具体实际相结合。② 把马克思主义基本原理同中华优秀传统文化相结合。③ 在回答中国之问、世界之问、人民之问、时代之问的过程中推进理论创新。","technique":"前两点是必写的完整表述。第三点可用于解释为什么要结合，避免只默写两个短语。","marks":[3,2,2]},{"id":"origins-10","chapter":"origins","type":"L","topic":"实事求是","stem":"论述实事求是对推进理论创新的意义。","answer":"① 从客观实际出发，认识事物的内在规律。② 以马克思主义立场观点方法分析中国的具体问题。③ 在实践中检验和发展认识。④ 结合一个实际例子说明调查、分析、试点、推广如何相互衔接。","technique":"论述题要展开因果关系。可用政策试点说明，调查用于发现条件，试点用于检验办法，推广时还要评估适用范围。","marks":[3,3,2,2]},{"id":"mao-01","chapter":"mao","type":"S","topic":"毛泽东思想活的灵魂","stem":"毛泽东思想活的灵魂是哪三个基本方面？","options":["实事求是、群众路线、独立自主","统一战线、武装斗争、党的建设","解放思想、改革开放、共同富裕","土地革命、武装斗争、农村根据地建设"],"answer":"A","explanation":"实事求是、群众路线、独立自主是活的灵魂。统一战线、武装斗争、党的建设对应新民主主义革命的三大法宝；土地革命等三项对应中国革命道路的主要内容。"},{"id":"mao-02","chapter":"mao","type":"S","topic":"党的指导思想","stem":"哪次会议把毛泽东思想确立为党的指导思想并写入党章？","options":["中共二大","遵义会议","中共十一届三中全会","中共七大"],"answer":"D","explanation":"1945 年中共七大将毛泽东思想确立为党的指导思想并写入党章。遵义会议的常见考点是党的历史上一个生死攸关的转折点。"},{"id":"mao-03","chapter":"mao","type":"S","topic":"新民主主义革命领导权","stem":"新民主主义革命区别于旧民主主义革命的根本标志是什么？","options":["革命发生在中国","革命的领导权掌握在无产阶级手中","革命面对复杂的社会矛盾","革命使用武装斗争方式"],"answer":"B","explanation":"根本区别看“谁领导”。新民主主义革命由无产阶级领导，性质仍是资产阶级民主革命，不能因领导力量改变就把革命性质写成社会主义革命。"},{"id":"mao-04","chapter":"mao","type":"S","topic":"新民主主义革命对象","stem":"新民主主义革命总路线所说的革命对象是哪三者？","options":["帝国主义、封建主义、民族资本主义","封建主义、官僚资本主义、个体经济","帝国主义、封建主义、官僚资本主义","帝国主义、封建主义、小资产阶级"],"answer":"C","explanation":"三大对象是帝国主义、封建主义和官僚资本主义。民族资产阶级具有两面性，在一定条件下是革命动力之一。"},{"id":"mao-05","chapter":"mao","type":"S","topic":"中国革命道路","stem":"中国共产党探索形成的新民主主义革命道路是什么？","options":["农村包围城市、武装夺取政权","先在全国城市同时举行起义","在议会中取得多数后建立政权","通过改造农业直接取得革命胜利"],"answer":"A","explanation":"道路的概括是“农村包围城市、武装夺取政权”。农村根据地为革命力量发展提供立足点，土地革命、武装斗争和根据地建设相互支撑。"},{"id":"mao-06","chapter":"mao","type":"S","topic":"农业社会主义改造","stem":"农业社会主义改造通常经历怎样的组织发展顺序？","options":["初级社 → 互助组 → 高级社","高级社 → 初级社 → 互助组","互助组 → 高级社 → 初级社","互助组 → 初级社 → 高级社"],"answer":"D","explanation":"农业合作化采取循序渐进的方式，从带有社会主义萌芽性质的互助组，到半社会主义性质的初级社，再到社会主义性质的高级社。"},{"id":"mao-07","chapter":"mao","type":"S","topic":"资本主义工商业改造","stem":"对资本主义工商业进行社会主义改造的基本政策是什么？","options":["无条件保留私人经营","和平赎买","全部立即没收","以土地改革为主要方式"],"answer":"B","explanation":"对民族资本主义工商业实行和平赎买，通过不同形式的国家资本主义逐步过渡。没收官僚资本解决的是不同的历史问题。"},{"id":"mao-08","chapter":"mao","type":"S","topic":"社会主义基本制度","stem":"我国社会主义基本制度确立的重要标志是什么？","options":["中华人民共和国成立","第一届全国人民代表大会召开","社会主义三大改造基本完成","第一个五年计划开始实施"],"answer":"C","explanation":"1956 年社会主义改造基本完成，标志着社会主义基本制度在我国确立。1949 年中华人民共和国成立，开启了由新民主主义向社会主义过渡的历史时期。"},{"id":"mao-09","chapter":"mao","type":"S","topic":"社会主义建设初步探索","stem":"《论十大关系》围绕的基本方针是什么？","options":["照搬其他国家的工业化模式","集中一切资源只发展重工业","把处理人民内部矛盾作为唯一内容","调动国内外一切积极因素为社会主义事业服务"],"answer":"D","explanation":"《论十大关系》着重探索适合中国情况的建设道路，基本方针是调动一切积极因素。遇到重工业和农业、轻工业的关系，要理解其强调统筹兼顾。"},{"id":"mao-10","chapter":"mao","type":"S","topic":"两类不同性质的矛盾","stem":"毛泽东提出，社会主义社会政治生活的主题是什么？","options":["正确处理人民内部矛盾","取消一切社会矛盾","没收官僚资本","建立农村革命根据地"],"answer":"A","explanation":"《关于正确处理人民内部矛盾的问题》区分敌我矛盾和人民内部矛盾，并把正确处理人民内部矛盾作为国家政治生活的主题。"},{"id":"mao-11","chapter":"mao","type":"S","topic":"群众路线","stem":"干部先收集群众分散意见，整理成可行方案，经试行后再听群众反馈。最直接对应哪项工作方法？","options":["脱离群众进行理论研究","把分散意见原样写成政策","从群众中来，到群众中去","依靠行政命令代替调查"],"answer":"C","explanation":"群众路线的工作方法是“从群众中来，到群众中去”。要经过集中、提炼和实践检验，题干里的收集、整理、试行正好对应这条过程。"},{"id":"mao-12","chapter":"mao","type":"M","topic":"三大法宝","stem":"下列哪些是新民主主义革命的三大法宝？","options":["统一战线","武装斗争","农村根据地建设","党的建设"],"answer":"ABD","explanation":"统一战线、武装斗争和党的建设是三大法宝。农村根据地建设属于实现革命道路的主要内容，题目问的分类不同。"},{"id":"mao-13","chapter":"mao","type":"M","topic":"新民主主义经济纲领","stem":"哪些内容属于新民主主义的经济纲领？","options":["没收封建地主阶级的土地归农民所有","保护民族工商业","没收官僚资本归新民主主义国家所有","立即取消所有私有经济"],"answer":"ABC","explanation":"土地归农民、官僚资本归新民主主义国家、保护民族工商业，是经济纲领的三项内容。D 把社会主义改造的问题提前到了新民主主义阶段。"},{"id":"mao-14","chapter":"mao","type":"M","topic":"一化三改","stem":"过渡时期总路线中“三改”包括哪些方面？","options":["对手工业的社会主义改造","对农业的社会主义改造","对资本主义工商业的社会主义改造","对重工业的社会主义改造"],"answer":"ABC","explanation":"“一化”是社会主义工业化，“三改”是对农业、手工业、资本主义工商业的社会主义改造。重工业属于工业化建设的内容。"},{"id":"mao-15","chapter":"mao","type":"J","topic":"独立自主","stem":"辨析：“坚持独立自主，就不能学习别国的有益经验。”","answer":"① 观点错误。② 独立自主强调立足本国实际，把发展的立足点放在自己力量的基点上。③ 可以吸收人类文明的有益成果，但应结合国情加以选择和运用。","technique":"要把立足点与借鉴方式区分开。反对的是机械照搬，合理借鉴可以服务于自主探索。","marks":[3,2,2]},{"id":"mao-16","chapter":"mao","type":"Q","topic":"总路线","stem":"简述新民主主义革命的总路线，并指出其中的领导力量。","answer":"① 无产阶级领导的。② 人民大众的。③ 反对帝国主义、封建主义和官僚资本主义的革命。④ 无产阶级是领导力量。","technique":"可按“谁领导、谁参与、反对谁”组织答案。民族资产阶级可能成为动力之一，但不能写成领导力量。","marks":[2,2,2,1]},{"id":"mao-17","chapter":"mao","type":"Q","topic":"改造与建设","stem":"简述过渡时期总路线中“一化三改”的含义及二者关系。","answer":"① 一化是逐步实现国家的社会主义工业化。② 三改是逐步实现对农业、手工业和资本主义工商业的社会主义改造。③ 工业化是主体，三大改造是两翼，两者相互联系、相互促进。","technique":"先解释“一化”和“三改”，再说明关系。易漏“逐步”以及三大改造的第三项。","marks":[3,2,2]},{"id":"mao-18","chapter":"mao","type":"C","topic":"初步探索","stem":"材料：某地制定工业计划时，既考虑优先发展重工业，又增加农业和轻工业投入，改善居民消费品供应。结合《论十大关系》，说明这种安排体现的建设思路。","answer":"① 对应重工业同轻工业、农业的关系。② 发展重工业需要农业和轻工业提供市场、原料等支持。③ 合理调整投资比例、兼顾生产与生活，有利于调动积极因素。④ 体现从我国实际出发，探索适合中国情况的建设道路。","technique":"答材料题可先定位原理，再解释相互依赖关系，最后回扣“投资比例”和“消费品供应”。","marks":[4,4,4,3]},{"id":"system-01","chapter":"system","type":"S","topic":"理论主线","stem":"邓小平理论首要的基本理论问题是什么？","options":["建设什么样的党、怎样建设党","什么是社会主义、怎样建设社会主义","实现什么样的发展、怎样发展","建设什么样的现代化强国、怎样建设"],"answer":"B","explanation":"“什么是社会主义、怎样建设社会主义”贯穿邓小平理论。A 对应“三个代表”重要思想进一步回答的问题，C 对应科学发展观。"},{"id":"system-02","chapter":"system","type":"S","topic":"社会主义本质","stem":"社会主义本质包括解放和发展生产力，最终要达到什么目标？","options":["所有地区同时达到同等收入","消除所有收入差距","实现共同富裕","长期以经济规模作为唯一目标"],"answer":"C","explanation":"社会主义本质的完整表述还包括消灭剥削、消除两极分化，最终达到共同富裕。共同富裕与平均主义、同步同等富裕有区别。"},{"id":"system-03","chapter":"system","type":"S","topic":"社会主义初级阶段基本路线","stem":"党的社会主义初级阶段基本路线的核心内容通常怎样概括？","options":["一个中心、两个基本点","一个目标、两种制度","两个布局、三个阶段","两步走、四个全面"],"answer":"A","explanation":"一个中心是经济建设，两个基本点是坚持四项基本原则和坚持改革开放。基本路线还涉及领导力量、依靠力量、奋斗基点和目标。"},{"id":"system-04","chapter":"system","type":"S","topic":"社会主义市场经济","stem":"哪次党的全国代表大会明确提出建立社会主义市场经济体制的改革目标？","options":["中共十二大","中共十三大","中共十五大","中共十四大"],"answer":"D","explanation":"1992 年中共十四大明确这一目标。中共十三大常与社会主义初级阶段理论及基本路线的系统阐述联系考查。"},{"id":"system-05","chapter":"system","type":"S","topic":"三个代表","stem":"“三个代表”重要思想的本质是什么？","options":["统筹兼顾","立党为公、执政为民","独立自主","以经济建设为中心"],"answer":"B","explanation":"贯彻“三个代表”重要思想，关键在坚持与时俱进，核心在坚持党的先进性，本质在坚持立党为公、执政为民。"},{"id":"system-06","chapter":"system","type":"S","topic":"科学发展观","stem":"科学发展观的根本方法是什么？","options":["以人为本","推动经济社会发展","统筹兼顾","全面协调可持续"],"answer":"C","explanation":"第一要义是发展，核心立场是以人为本，基本要求是全面协调可持续，根本方法是统筹兼顾。四个层次经常被互换设题。"},{"id":"system-07","chapter":"system","type":"S","topic":"历史转折","stem":"哪次会议作出把党和国家工作中心转移到经济建设上来、实行改革开放的历史性决策？","options":["中共七届二中全会","中共八大","中共十一届三中全会","中共十三届四中全会"],"answer":"C","explanation":"1978 年中共十一届三中全会实现了新中国成立以来党的历史上具有深远意义的伟大转折，开启改革开放和社会主义现代化建设新时期。"},{"id":"system-08","chapter":"system","type":"M","topic":"三个代表内容","stem":"以下哪些是“三个代表”重要思想的内容？","options":["代表中国先进生产力的发展要求","代表中国先进文化的前进方向","代表局部行业的短期利益","代表中国最广大人民的根本利益"],"answer":"ABD","explanation":"三项依次指向生产力、文化和人民根本利益。“最广大”“根本”是人民利益这一项的关键词。"},{"id":"system-09","chapter":"system","type":"M","topic":"三个有利于","stem":"关于判断改革和各方面工作是非得失的“三个有利于”，哪些表述准确？","options":["有利于发展社会主义社会的生产力","有利于增强社会主义国家的综合国力","有利于提高人民的生活水平","有利于让某个地区扩大行政范围"],"answer":"ABC","explanation":"三项可按生产力、综合国力、人民生活水平记忆。D 不是衡量改革实践的三项标准之一。"},{"id":"system-10","chapter":"system","type":"J","topic":"计划与市场","stem":"辨析：“只要采用市场手段，就会改变社会主义制度的性质。”","answer":"① 观点错误。② 计划和市场都是经济手段，不能据此判定社会制度性质。③ 社会主义可以利用市场机制配置资源，并坚持社会主义基本制度、完善宏观调控。","technique":"把经济手段和基本制度分开来论证。可联系社会主义市场经济体制说明二者能够结合。","marks":[3,2,2]},{"id":"system-11","chapter":"system","type":"Q","topic":"科学发展观","stem":"简述科学发展观的第一要义、核心立场、基本要求和根本方法。","answer":"① 第一要义是发展。② 核心立场是以人为本。③ 基本要求是全面协调可持续。④ 根本方法是统筹兼顾。","technique":"按题目要求的四个层次逐项作答。要写“全面协调可持续”的完整表述。","marks":[2,2,2,1]},{"id":"system-12","chapter":"system","type":"L","topic":"共同富裕","stem":"结合社会主义本质，论述发展生产力与实现共同富裕的关系。","answer":"① 解放和发展生产力为共同富裕提供物质基础。② 消灭剥削、消除两极分化体现社会主义本质要求。③ 共同富裕面向全体人民，允许在发展过程中有合理差别。④ 可用支持先富带动后富、改善公共服务等例子说明实现路径。","technique":"答题时同时写发展能力和发展成果的分配。用一个具体例子解释二者如何联系，比只罗列概念更完整。","marks":[3,3,2,2]},{"id":"modern-01","chapter":"modern","type":"S","topic":"新时代社会主要矛盾","stem":"中国特色社会主义进入新时代，我国社会主要矛盾转化为什么？","options":["人民日益增长的物质文化需要同落后的社会生产之间的矛盾","不同地区发展速度之间的矛盾","人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾","资源供给和人口数量之间的矛盾"],"answer":"C","explanation":"完整表述要同时写出“美好生活需要”和“不平衡不充分的发展”。A 是此前对社会主要矛盾的表述。"},{"id":"modern-02","chapter":"modern","type":"S","topic":"中国式现代化的领导力量","stem":"中国式现代化的根本性质取决于什么？","options":["中国共产党的领导","特定产业在经济中的比重","城镇常住人口比例","参与国际贸易的规模"],"answer":"A","explanation":"中国式现代化是中国共产党领导的社会主义现代化。党的领导决定中国式现代化的根本性质，并关系其方向和成败。"},{"id":"modern-03","chapter":"modern","type":"S","topic":"现代化战略安排","stem":"全面建成社会主义现代化强国“两步走”安排中，到 2035 年的目标是什么？","options":["全面建成小康社会","解决温饱问题","全面建成社会主义现代化强国","基本实现社会主义现代化"],"answer":"D","explanation":"从 2020 年到 2035 年基本实现社会主义现代化，从 2035 年到本世纪中叶把我国建成富强民主文明和谐美丽的社会主义现代化强国。"},{"id":"modern-04","chapter":"modern","type":"S","topic":"党的领导","stem":"中国特色社会主义最本质的特征是什么？","options":["促进区域产业协同","中国共产党领导","坚持初级阶段基本经济制度的某一种形式","持续扩大消费规模"],"answer":"B","explanation":"中国共产党领导是中国特色社会主义最本质的特征，是中国特色社会主义制度的最大优势。注意题干中“最本质”和“最大”的完整搭配。"},{"id":"modern-05","chapter":"modern","type":"S","topic":"新发展阶段","stem":"进入新发展阶段、开启全面建设社会主义现代化国家新征程，承接的是哪项成就？","options":["社会主义三大改造基本完成","建立社会主义市场经济体制目标提出","全面建成小康社会并实现第一个百年奋斗目标","我国开始实行改革开放"],"answer":"C","explanation":"新发展阶段承接全面建成小康社会，指向第二个百年奋斗目标。其他选项对应更早的阶段。"},{"id":"modern-06","chapter":"modern","type":"S","topic":"构建新发展格局","stem":"新发展格局的准确表述是哪一项？","options":["以国内大循环为主体、国内国际双循环相互促进","以国际大循环为主体、国内市场单独运行","以内需和外需互不依赖为原则","以内循环取代对外开放"],"answer":"A","explanation":"国内大循环是主体，同时国内国际双循环相互促进。提高国内循环的能力有利于更好参与国际循环。"},{"id":"modern-07","chapter":"modern","type":"S","topic":"新发展理念","stem":"解决发展动力问题，主要对应哪项新发展理念？","options":["共享","绿色","协调","创新"],"answer":"D","explanation":"创新注重解决发展动力问题；协调对应发展不平衡，绿色对应人与自然和谐，开放对应内外联动，共享对应社会公平正义。"},{"id":"modern-08","chapter":"modern","type":"S","topic":"高质量发展","stem":"全面建设社会主义现代化国家的首要任务是什么？","options":["扩大特定地区的行政管辖范围","推动高质量发展","完成所有行业的规模扩张","把经济增速作为单一指标"],"answer":"B","explanation":"高质量发展是首要任务，看的是发展质量、结构、效益与动力。判断题常把“高质量”偷换成“唯速度”。"},{"id":"modern-09","chapter":"modern","type":"S","topic":"以人民为中心","stem":"将养老、托育资源优先向需求缺口较大的社区配置，最直接体现哪项原则？","options":["以人民为中心，着力回应群众实际需要","以投入总量作为唯一评价指标","按居民户籍平均分配所有公共服务","以外部资本流入决定公共资源配置"],"answer":"A","explanation":"题干从居民急难愁盼出发安排服务，体现发展为了人民。评价时还可关注可及性和群众反馈是否改善。"},{"id":"modern-10","chapter":"modern","type":"S","topic":"新质生产力","stem":"新质生产力的特点、关键和本质依次是什么？","options":["结构、速度、新产业","规模、质量、传统生产力","创新、质优、先进生产力","投入、增量、数字经济"],"answer":"C","explanation":"“特点是创新，关键在质优，本质是先进生产力”。新质生产力与高质量发展密切相关，也能通过技术改造带动传统产业升级。"},{"id":"modern-11","chapter":"modern","type":"S","topic":"四个全面","stem":"在新时代新征程的表述中，“四个全面”战略布局中的第一个“全面”是什么？","options":["全面建成小康社会","全面扩大对外开放","全面推进科学技术普及","全面建设社会主义现代化国家"],"answer":"D","explanation":"全面建成小康社会是已经实现的目标。新阶段的“四个全面”包括全面建设社会主义现代化国家、全面深化改革、全面依法治国、全面从严治党。"},{"id":"modern-12","chapter":"modern","type":"M","topic":"中国式现代化的中国特色","stem":"下列哪些属于中国式现代化的中国特色？","options":["人口规模巨大","全体人民共同富裕","物质文明和精神文明相协调","先污染后治理"],"answer":"ABC","explanation":"还包括人与自然和谐共生、走和平发展道路。五个中国特色与本质要求、重大原则可以互相联系，答题时按题干所问归类。"},{"id":"modern-13","chapter":"modern","type":"M","topic":"新发展理念","stem":"下列“理念—要解决的问题”配对中，哪些正确？","options":["创新—发展动力","协调—发展不平衡","绿色—人与自然和谐","共享—发展内外联动"],"answer":"ABC","explanation":"开放解决发展内外联动问题；共享注重解决社会公平正义问题。遇到配对题，先找最容易混淆的开放和共享。"},{"id":"modern-14","chapter":"modern","type":"M","topic":"六个必须坚持","stem":"以下哪些属于党的二十大报告概括的“六个必须坚持”？","options":["坚持人民至上","坚持自信自立","坚持唯规模论","坚持问题导向"],"answer":"ABD","explanation":"完整表述是人民至上、自信自立、守正创新、问题导向、系统观念、胸怀天下。记忆时可按立场、方法与视野串联。"},{"id":"modern-15","chapter":"modern","type":"M","topic":"五位一体","stem":"中国特色社会主义事业“五位一体”总体布局包括哪些建设领域？","options":["经济建设","政治建设和文化建设","社会建设和生态文明建设","国防建设和党的建设"],"answer":"ABC","explanation":"五项为经济、政治、文化、社会、生态文明建设。D 所列同样重要，但不属于“五位一体”的五项名称。"},{"id":"modern-16","chapter":"modern","type":"J","topic":"主要矛盾与基本国情","stem":"辨析：“社会主要矛盾发生变化，标志着我国已经跨越社会主义初级阶段。”","answer":"① 观点错误。② 社会主要矛盾发生了关系全局的历史性变化。③ 我国仍处于并将长期处于社会主义初级阶段的基本国情没有变。④ 要从基本国情出发，着力解决发展不平衡不充分问题。","technique":"答题要分别说明“发生变化的是什么”和“保持稳定的是什么”，再写实践要求。","marks":[2,2,2,1]},{"id":"modern-17","chapter":"modern","type":"Q","topic":"中国式现代化","stem":"简述中国式现代化的五个中国特色。","answer":"① 人口规模巨大。② 全体人民共同富裕。③ 物质文明和精神文明相协调。④ 人与自然和谐共生。⑤ 走和平发展道路。","technique":"按五项分点写全；“中国共产党领导”是根本性质和本质要求相关考点，不能拿来替换其中一项。","marks":[2,2,1,1,1]},{"id":"modern-18","chapter":"modern","type":"Q","topic":"两个确立","stem":"简述“两个确立”的内容。","answer":"① 确立习近平同志党中央的核心、全党的核心地位。② 确立习近平新时代中国特色社会主义思想的指导地位。","technique":"区分核心地位和思想的指导地位。题干要求“内容”时，完整写出两项即可。","marks":[4,3]},{"id":"modern-19","chapter":"modern","type":"L","topic":"高质量发展","stem":"论述完整、准确、全面贯彻新发展理念对推动高质量发展的意义。","answer":"① 高质量发展体现新发展理念。② 用创新增强动力，以协调改善发展不平衡，以绿色促进人与自然和谐。③ 用开放加强内外联动，通过共享增进人民福祉。④ 结合具体案例阐明五个方面如何相互促进。","technique":"每个理念都应对应一个实际问题。论述时可选城市更新或产业升级案例，把政策行动和发展效果连起来。","marks":[3,3,2,2]},{"id":"modern-20","chapter":"modern","type":"C","topic":"新质生产力","stem":"材料：一家广东制造企业与高校联合攻关，用视觉检测和节能设备改造旧产线，次品率与能耗下降。结合新质生产力说明这家企业的做法。","answer":"① 校企联合攻关体现科技创新和产业创新融合。② 设备与工艺升级推动传统产业高端化、智能化、绿色化。③ 次品率与能耗下降体现了质效改善。④ 可继续完善人才培养和成果转化机制。","technique":"用“材料事实 → 教材概念 → 产生的效果”组织答案。题干给了旧产线，正好说明传统产业也能够通过创新发展新质生产力。","marks":[4,4,4,3]},{"id":"fields-01","chapter":"fields","type":"S","topic":"全面深化改革总目标","stem":"全面深化改革的总目标是什么？","options":["把扩大投资作为改革的唯一目标","完善和发展中国特色社会主义制度，推进国家治理体系和治理能力现代化","建成普遍应用同一管理模式的国家","取消宏观调控，依靠价格机制处理所有公共问题"],"answer":"B","explanation":"总目标包括制度完善发展与治理现代化两个方面。只写其中一半，即使方向正确也不完整。"},{"id":"fields-02","chapter":"fields","type":"S","topic":"市场与政府","stem":"在社会主义市场经济中，对市场和政府作用的准确概括是什么？","options":["让市场决定所有公共服务安排","以行政指令替代市场价格","使市场在资源配置中起决定性作用，更好发挥政府作用","把政府作用限定为统计经济指标"],"answer":"C","explanation":"市场在资源配置中起决定性作用，同时要更好发挥政府作用。政府可在宏观调控、公平竞争和公共服务等方面履职。"},{"id":"fields-03","chapter":"fields","type":"S","topic":"教育科技人才","stem":"党的二十大报告指出，全面建设社会主义现代化国家的基础性、战略性支撑是什么？","options":["教育、科技、人才","财政、金融、税收","工业、农业、交通","文化、旅游、体育"],"answer":"A","explanation":"教育、科技、人才是基础性、战略性支撑。三者要一体推进，不能把教育或人才单独作为这个完整表述的答案。"},{"id":"fields-04","chapter":"fields","type":"S","topic":"全过程人民民主","stem":"社区居民参与项目协商、方案表决、实施监督和效果反馈，最直接体现什么？","options":["居民只在选举时参与","公共决策可直接省略法定程序","监督工作仅由承建单位承担","民主贯穿公共事务决策和实施等环节"],"answer":"D","explanation":"全过程人民民主有完整的制度程序与参与实践。题干呈现协商、决策、管理、监督等环节，说明民主参与贯穿过程。"},{"id":"fields-05","chapter":"fields","type":"S","topic":"全面依法治国","stem":"全面依法治国的总目标是什么？","options":["所有治理事项只靠行政指令处理","建设中国特色社会主义法治体系，建设社会主义法治国家","只建立一套地方政府规章","把司法工作等同于社会治理的全部"],"answer":"B","explanation":"总目标有“法治体系”和“法治国家”两个部分。辨别题目是问“总目标”还是问科学立法、严格执法、公正司法、全民守法的基本要求。"},{"id":"fields-06","chapter":"fields","type":"S","topic":"文化建设","stem":"中国特色社会主义文化发展道路中，发展社会主义先进文化的根本指导思想是什么？","options":["文学创作流派","文化市场经营规则","马克思主义","单一地方传统"],"answer":"C","explanation":"坚持马克思主义在意识形态领域指导地位的根本制度。文化建设还要结合中华优秀传统文化、革命文化和社会主义先进文化的传承发展理解。"},{"id":"fields-07","chapter":"fields","type":"S","topic":"社会保障","stem":"推进社会保障体系建设，应把握哪项原则？","options":["坚持尽力而为、量力而行，推动体系可持续发展","只以扩大覆盖规模为目标而忽略服务质量","各地必须采用完全相同的保障标准","用短期补贴替代长期制度建设"],"answer":"A","explanation":"保障和改善民生要尽力而为、量力而行，把保障水平同经济社会发展相适应。选项中的“一刀切”和只看规模都忽略了持续性。"},{"id":"fields-08","chapter":"fields","type":"S","topic":"就业","stem":"以下哪项政策最直接服务于实施就业优先战略？","options":["单独增加商业地块停车位","取消失业人员公共就业服务","只统计新增建设用地","为劳动者提供岗位匹配、技能培训与就业援助"],"answer":"D","explanation":"就业是最基本的民生。岗位匹配、技能培训、就业援助分别有助于信息对接、提升就业能力和支持就业困难人员。"},{"id":"fields-09","chapter":"fields","type":"S","topic":"生态文明","stem":"“绿水青山就是金山银山”强调怎样的关系？","options":["经济增长一定要牺牲生态环境","生态保护和经济发展可以相互促进","只要提升收入就能自动修复生态","所有自然资源都应立即投入开发"],"answer":"B","explanation":"良好生态环境本身具有价值，妥善保护和合理利用可带来长期发展机会。生态旅游、绿色产业等例子可以帮助理解。"},{"id":"fields-10","chapter":"fields","type":"S","topic":"总体国家安全观","stem":"总体国家安全观以什么为宗旨？","options":["科技安全","资源安全","人民安全","金融安全"],"answer":"C","explanation":"总体国家安全观以人民安全为宗旨，以政治安全为根本，以经济安全为基础。“宗旨—根本—基础”是常见互换点。"},{"id":"fields-11","chapter":"fields","type":"S","topic":"党对军队的领导","stem":"人民军队建设的根本原则和制度是什么？","options":["党对人民军队的绝对领导","按行业协会决定军队指挥权","由地方独立决定军事指挥","军队与党的领导相分离"],"answer":"A","explanation":"党对人民军队的绝对领导是人民军队的建军之本、强军之魂。强军目标的表述是听党指挥、能打胜仗、作风优良。"},{"id":"fields-12","chapter":"fields","type":"S","topic":"一国两制","stem":"“一国两制”的前提和基础是什么？","options":["特别行政区独立行使全部国家主权","两个制度完全相同","把高度自治理解为完全自治","一个中国"],"answer":"D","explanation":"“一国”是实行“两制”的前提和基础。“两制”规定在一个中国前提下，国家主体实行社会主义制度，特定地区依法实行另一种制度。"},{"id":"fields-13","chapter":"fields","type":"S","topic":"外交政策","stem":"我国外交政策的宗旨是什么？","options":["以单边决定代替国际协商","维护世界和平、促进共同发展","以组建封闭集团为目标","以对外投资规模衡量所有外交成效"],"answer":"B","explanation":"我国坚持独立自主的和平外交政策，宗旨是维护世界和平、促进共同发展。和平共处五项原则是处理国家间关系的重要准则。"},{"id":"fields-14","chapter":"fields","type":"S","topic":"党的自我革命","stem":"跳出治乱兴衰历史周期率的第二个答案是什么？","options":["扩大基层机构规模","加强行政审批","自我革命","以社会监督取代党内监督"],"answer":"C","explanation":"第一个答案强调人民监督，第二个答案是自我革命。两者从不同角度推动保持党的先进性和纯洁性。"},{"id":"fields-15","chapter":"fields","type":"M","topic":"全过程人民民主","stem":"下列哪些属于全过程人民民主的制度实践环节？","options":["民主选举","民主协商","民主决策、民主管理","民主监督"],"answer":"ABCD","explanation":"五个环节是民主选举、民主协商、民主决策、民主管理、民主监督。本题 C 将两个环节写在同一个选项中，四项都应选择。"},{"id":"fields-16","chapter":"fields","type":"M","topic":"法治建设基本要求","stem":"党的十八大以来推进全面依法治国所强调的基本要求有哪些？","options":["科学立法","严格执法","公正司法","全民守法"],"answer":"ABCD","explanation":"四个环节分别对应制定法律、实施法律、公正裁判与社会主体守法。注意“科学”“严格”“公正”和“全民”的对应关系。"},{"id":"fields-17","chapter":"fields","type":"M","topic":"党的建设","stem":"新时代党的建设中，下列哪些表述正确？","options":["以党的政治建设为统领","把制度建设贯穿其中","深入推进反腐败斗争","以业务绩效代替思想建设和组织建设"],"answer":"ABC","explanation":"政治建设统领党的各项建设，制度建设贯穿其中，反腐败斗争是全面从严治党的重要方面。业务绩效不能替代党的思想和组织建设。"},{"id":"fields-18","chapter":"fields","type":"J","topic":"市场与治理","stem":"辨析：“市场在资源配置中起决定性作用，政府就不再需要开展监管和公共服务。”","answer":"① 观点错误。② 决定性作用针对资源配置。③ 政府仍要履行宏观调控、维护公平竞争、公共服务等职责。④ 应推动有效市场与有为政府更好结合。","technique":"先说明“决定性作用”的适用范围，再举出政府具体职责。避免只写一句“两者缺一不可”。","marks":[2,2,2,1]},{"id":"fields-19","chapter":"fields","type":"J","topic":"生态保护","stem":"辨析：“发展绿色产业必须以牺牲经济效益为代价。”","answer":"① 观点错误。② 绿色发展强调保护环境和发展的统一。③ 绿色技术可降低长期资源消耗、催生新的产业机会。④ 应结合具体条件评估转型成本，完善配套机制。","technique":"可承认转型有短期成本，再说明提高资源利用效率和培育新动能带来的长期收益。","marks":[2,2,2,1]},{"id":"fields-20","chapter":"fields","type":"Q","topic":"教育科技人才","stem":"简述为什么要统筹推进教育、科技、人才工作。","answer":"① 教育培养人才，为科技创新提供基础。② 人才是推动科技创新的主体，创新实践也能培养人才。③ 科技成果又可促进教育和产业升级。④ 一体推进有利于增强自主创新和现代化建设能力。","technique":"对每一项写出功能，再说明相互支撑和协同关系。可用产教融合或高校实验室与企业联合研发举例。","marks":[2,2,2,1]},{"id":"fields-21","chapter":"fields","type":"L","topic":"共同富裕与民生","stem":"论述在发展中保障和改善民生的主要思路。","answer":"① 坚持以人民为中心，回应急难愁盼。② 促进高质量充分就业，完善收入分配制度。③ 完善社会保障，推进基本公共服务均等化。④ 尽力而为、量力而行，通过共建共享促进共同富裕。","technique":"按就业、分配、保障、公共服务展开，给每项一条可解释的做法。注意把保障民生和促进发展联系起来。","marks":[3,3,2,2]},{"id":"fields-22","chapter":"fields","type":"C","topic":"基层民主","stem":"材料：某街道改造老旧小区，先征集意见，再召开协商会对停车和无障碍通道方案作调整，施工中公开预算并接受监督。说明材料如何体现全过程人民民主。","answer":"① 征集意见让居民表达利益诉求。② 公开协商让不同方案经讨论后形成决策。③ 公开预算、接受监督体现管理和监督。④ 民主参与贯穿议题提出、方案形成到执行过程。","technique":"每个要点都要带上具体材料词。只写“全过程人民民主具有广泛性”仍缺少对过程的分析。","marks":[4,4,4,3]},{"id":"affairs-01","chapter":"affairs","type":"S","topic":"2025 年政府工作报告","stem":"历史例题：2025 年政府工作报告将当年国内生产总值增长预期目标定为多少？","options":["3%左右","5%左右","7%左右","10%左右"],"answer":"B","explanation":"2025 年政府工作报告提出当年国内生产总值增长 5%左右。注意关键词是“预期目标”，它与年后发布的实际增长率是两项不同数据。"},{"id":"affairs-02","chapter":"affairs","type":"S","topic":"2025 年中央一号文件","stem":"历史例题：2025 年中央一号文件继续聚焦哪一领域？","options":["载人航天","城市轨道交通","“三农”工作和乡村全面振兴","海外留学制度"],"answer":"C","explanation":"文件全名为《中共中央 国务院关于进一步深化农村改革 扎实推进乡村全面振兴的意见》。记“发布年份—文件主题—关键措施”有助于梳理年度时政。"},{"id":"affairs-03","chapter":"affairs","type":"S","topic":"2025 年法治动态","stem":"历史例题：《中华人民共和国民营经济促进法》自哪一天起施行？","options":["2024 年 10 月 1 日","2025 年 1 月 1 日","2025 年 4 月 30 日","2025 年 5 月 20 日"],"answer":"D","explanation":"该法于 2025 年 4 月 30 日通过，自 2025 年 5 月 20 日起施行。时政材料里的通过、公布、施行可能是不同日期。"},{"id":"affairs-04","chapter":"affairs","type":"S","topic":"2025 年重要纪念活动","stem":"历史例题：2025 年是中国人民抗日战争暨世界反法西斯战争胜利多少周年？","options":["80 周年","70 周年","75 周年","85 周年"],"answer":"A","explanation":"抗日战争暨世界反法西斯战争胜利于 1945 年，2025 年是胜利 80 周年。周年题可先确定历史起点，再用题干年份核对。"},{"id":"affairs-05","chapter":"affairs","type":"S","topic":"2025 年区域建设","stem":"历史例题：2025 年第十五届全国运动会由哪些地区共同承办？","options":["北京、天津、河北","广东、香港、澳门","上海、江苏、浙江","四川、重庆、贵州"],"answer":"B","explanation":"第十五届全国运动会由广东、香港、澳门共同承办。复盘时可同时记录举办年份和共同承办地区。"},{"id":"affairs-06","chapter":"affairs","type":"M","topic":"时政资料辨读","stem":"整理一份关于新法律的时政笔记，哪些信息需要优先核对？","options":["正式文件名称和权威来源","通过日期与施行日期","文件适用范围和主要制度","转发帖的点赞数"],"answer":"ABC","explanation":"权威来源、日期和适用范围是时政事实的骨架。需要时可再查配套答记者问，以区分法条、政策解读与个人评论。"},{"id":"affairs-07","chapter":"affairs","type":"J","topic":"预期与实际","stem":"辨析：“政府工作报告提出的经济增长预期目标，就是该年度最终的实际增长结果。”","answer":"① 观点错误。② 预期目标反映当年政策安排和发展预期。③ 实际增长率是在年度经济活动完成后，按统计制度核算得到的结果。④ 作答时应核对题干问的是预期值还是统计结果。","technique":"这类题常有两个看似正确的数字。先看时间和数据口径，再核对报告或统计公报。","marks":[2,2,2,1]},{"id":"affairs-08","chapter":"affairs","type":"C","topic":"乡村全面振兴","stem":"练习材料：某县完善农田水利，试点农产品加工合作，为返乡创业者提供培训，并把医保和养老服务送到村里。结合乡村全面振兴和以人民为中心概括做法。","answer":"① 完善农田水利，夯实农业生产条件。② 延长产业链，带动农民就业增收。③ 通过培训支持乡村人才和创业。④ 改善公共服务，回应群众现实需要。","technique":"这是虚构练习材料。答题时逐条对应“生产—产业—人才—民生”，避免用同一个概念概括所有举措。","marks":[4,4,4,3]},{"id":"origins-11","chapter":"origins","type":"S","topic":"中国化时代化的现实依据","stem":"一个理论概念在原产生地适用，在我国不同地区实施效果却差别明显。推进理论中国化时代化时，最先应做什么？","options":["统一执行，等条件趋同","比较实施条件，找出与中国具体实际的结合点","用实施结果否定基本原理","用概念的译名解释效果差异"],"answer":"B","explanation":"题干问先做什么，应调查具体条件再决定原理如何运用。实施方式有差异，不能直接推出基本原理失效。"},{"id":"origins-12","chapter":"origins","type":"S","topic":"守正创新","stem":"将古籍中的民本思想用于公共服务研究，同时用现代制度保障人民权利。最符合哪种方法？","options":["复原古代公共治理制度","只保留历史概念原意","创造性转化和创新性发展","以传统文化替代科学理论"],"answer":"C","explanation":"要区分可吸收的思想资源与其旧有制度载体。吸收合理因素并赋予现代形式，体现创造性转化和创新性发展。"},{"id":"origins-13","chapter":"origins","type":"S","topic":"实事求是思想路线","stem":"“实事求是”中的“是”主要指什么？","options":["既有制度的固定形式","客观事物的内部联系和规律性","多数人的第一印象","个人的政策偏好"],"answer":"B","explanation":"“实事”是客观存在的事物，“是”是内部联系即规律性，“求”是研究。三个字对应对象、规律、研究过程。"},{"id":"origins-14","chapter":"origins","type":"S","topic":"确立科学理论指导","stem":"中国共产党在理论创新中坚持马克思主义的指导，关键在于坚持什么？","options":["经典文献的表达方式","特定历史阶段的一切具体措施","某个地区的单项政策经验","马克思主义基本立场、观点、方法"],"answer":"D","explanation":"马克思主义基本立场、观点、方法贯穿具体理论创新。历史政策有其适用条件，可以随着实际变化发展。"},{"id":"origins-15","chapter":"origins","type":"S","topic":"时代课题定位","stem":"某一理论回答的是如何在经济文化相对落后的中国取得革命胜利及建设问题。它最直接对应哪一理论成果？","options":["毛泽东思想","邓小平理论","“三个代表”重要思想","科学发展观"],"answer":"A","explanation":"抓题干时间和核心任务。“中国革命如何取得胜利”是毛泽东思想集中回答的问题之一，后三项形成于改革开放和现代化建设实践。"},{"id":"origins-16","chapter":"origins","type":"S","topic":"实践检验","stem":"一套公共服务方案经小范围试点后，因居民使用率过低而重新改造。这一调整体现了什么？","options":["实践为检验认识和改进认识提供依据","有试点就不需要调查群众的需求","只要数据低就说明旧制度全部无效","改革方案应在试点前一次定型"],"answer":"A","explanation":"使用率是实践反馈，结合实际反馈修正方案体现实践检验和发展认识。对数据需要具体分析，不能据单项反馈否定制度整体。"},{"id":"origins-17","chapter":"origins","type":"S","topic":"理论创新基本关系","stem":"运用国外经验研究中国的实际问题，最符合中国化时代化的方法是哪个？","options":["优先选择推广速度最快的做法","根据概念相似性直接套用","吸收有益经验并结合国情检验适用性","以经验的来源国作为评价依据"],"answer":"C","explanation":"基本原理同中国具体实际相结合要求从国情出发。国外经验可以提供参考，其适用性要看条件、过程和实践效果。"},{"id":"origins-18","chapter":"origins","type":"M","topic":"两个结合的辨析","stem":"关于“两个结合”，下列理解正确的有哪些？","options":["都以马克思主义基本原理为前提","第二个结合要求把全部古代制度恢复起来","第一个结合强调立足中国具体实际","第二个结合强调结合中华优秀传统文化"],"answer":"ACD","explanation":"A 指共同前提，C、D 是两个结合各自的对象。B 扩大了文化对象和实践要求。"},{"id":"origins-19","chapter":"origins","type":"M","topic":"不同阶段的理论创新","stem":"把握马克思主义中国化时代化的历史进程，哪些维度有帮助？","options":["当时党和国家面临的主要任务","理论成果回应的实践问题","理论创新有没有脱离马克思主义基本立场","只比较理论名称的字数"],"answer":"ABC","explanation":"主要任务和实践问题有助于区分不同阶段，基本立场有助于把握一以贯之的理论基础。"},{"id":"origins-20","chapter":"origins","type":"M","topic":"理解实事求是","stem":"下列做法哪些有助于落实实事求是？","options":["通过调查弄清不同群体的实际需求","用事先想好的结论取代实地调研","根据实践反馈修正方案","结合客观条件识别问题的主要矛盾"],"answer":"ACD","explanation":"调查、反馈、矛盾分析都依靠客观实际。B 先定结论再筛选事实，颠倒了认识过程。"},{"id":"origins-21","chapter":"origins","type":"J","topic":"理论的继承与发展","stem":"辨析：“同属马克思主义中国化时代化的理论成果，所以各个时期回答的是同一个具体问题。”","answer":"① 观点错误。② 各时期理论成果坚持共同的马克思主义立场观点方法，有理论上的继承性。③ 不同历史条件和实践任务提出不同课题，例如革命道路与社会主义市场经济的探索属于不同问题。④ 理论成果在回应新问题中丰富和发展。","technique":"抓住题干“所以”的推理。承认理论传承，再以不同实践任务举反例，最后说明发展关系。","marks":[1,2,2,2]},{"id":"origins-22","chapter":"origins","type":"Q","topic":"推进第二个结合","stem":"简述怎样理解把马克思主义基本原理同中华优秀传统文化相结合。","answer":"① 坚持马克思主义基本原理的指导。② 选择和挖掘优秀传统文化中有当代价值的思想资源。③ 推动其创造性转化、创新性发展，赋予适应当代实践的新表达。","technique":"按“以什么为指导、同什么结合、怎样结合”写三点。举例时，把文化资源和现代制度的关系说清楚。","marks":[2,2,3]},{"id":"mao-19","chapter":"mao","type":"S","topic":"革命性质判定","stem":"判定新民主主义革命仍属于民主革命，主要依据是什么？","options":["无产阶级在革命中的领导地位","革命当前反帝反封建反官僚资本主义的任务","革命完成后社会主义的发展方向","革命队伍中工人的人数"],"answer":"B","explanation":"革命性质主要取决于其对象和任务。无产阶级领导体现新民主主义革命的特点，社会主义是其发展方向。"},{"id":"mao-20","chapter":"mao","type":"S","topic":"农民与革命","stem":"新民主主义革命的主力军是哪一阶级？","options":["工人阶级","民族资产阶级","农民阶级","城市小资产阶级"],"answer":"C","explanation":"工人阶级是领导力量，农民阶级是革命主力军。把领导力量和主力军混在一起，是这类题最常见的错误。"},{"id":"mao-21","chapter":"mao","type":"S","topic":"革命统一战线","stem":"巩固和发展新民主主义革命统一战线的基础是哪个联盟？","options":["资产阶级内部联盟","工农联盟","地方行政领导联盟","海外商业组织联盟"],"answer":"B","explanation":"统一战线要广泛团结可以团结的力量，其基础是工农联盟。基础与可以争取的对象是两类考点。"},{"id":"mao-22","chapter":"mao","type":"S","topic":"新民主主义革命的前途","stem":"新民主主义革命的前途是什么？","options":["停留在半殖民地半封建社会","建立欧美式资本主义制度","实行长期分割治理","走向社会主义"],"answer":"D","explanation":"发展前途是社会主义。民主革命是社会主义革命的必要准备，社会主义革命是民主革命的必然趋势，二者性质和任务有区别。"},{"id":"mao-23","chapter":"mao","type":"S","topic":"新旧民主主义分界","stem":"通常以哪一事件作为中国新民主主义革命开端？","options":["五四运动","中国共产党第七次全国代表大会","中华人民共和国成立","中共十一届三中全会"],"answer":"A","explanation":"1919年五四运动标志着中国新民主主义革命的开端。中华人民共和国成立标志着新民主主义革命取得基本胜利。"},{"id":"mao-24","chapter":"mao","type":"S","topic":"武装斗争与土地革命","stem":"在农村革命根据地的实践中，土地革命首先要解决哪项问题？","options":["建立统一的出口关税","实现资本主义工商业全行业公私合营","改变封建土地关系并发动农民","取消农业劳动分工"],"answer":"C","explanation":"土地革命解决农民的土地问题，为动员农民参与革命提供基础。全行业公私合营属于此后社会主义改造阶段。"},{"id":"mao-25","chapter":"mao","type":"S","topic":"过渡时期的时间边界","stem":"从中华人民共和国成立到社会主义改造基本完成，这一时期称为什么？","options":["社会主义现代化建设新时期","新民主主义向社会主义过渡时期","新民主主义革命准备时期","改革开放和社会主义现代化建设新时期"],"answer":"B","explanation":"此处两端分别是1949年和1956年。新中国成立是过渡时期的起点，改造基本完成是基本结束的标志。"},{"id":"mao-26","chapter":"mao","type":"S","topic":"新民主主义社会","stem":"新民主主义社会中的社会主义因素，在经济上主要体现在哪种经济形式？","options":["资本主义经济","半社会主义性质的合作社经济","个体农业经济","社会主义性质的国营经济"],"answer":"D","explanation":"社会主义性质的国营经济是新民主主义社会经济中的社会主义因素，也是国民经济的领导力量。合作社经济是另一种性质的经济成分。"},{"id":"mao-27","chapter":"mao","type":"S","topic":"农业合作化原则","stem":"农业社会主义改造中，组织农民入合作社应坚持的原则是什么？","options":["自愿互利","一次性强制集中","只依赖私营资本","以地区平均收入确定社员资格"],"answer":"A","explanation":"农业合作化坚持自愿互利，采取典型示范、国家帮助等方法，逐步把个体农业引向社会主义集体化。"},{"id":"mao-28","chapter":"mao","type":"S","topic":"手工业改造","stem":"手工业社会主义改造主要通过哪种组织方式推进？","options":["军队直接接管","行业自然竞争","合作化","统一改为外商投资企业"],"answer":"C","explanation":"农业和手工业改造都经过合作化，资本主义工商业改造主要通过国家资本主义形式逐步实现。"},{"id":"mao-29","chapter":"mao","type":"S","topic":"历史地位","stem":"在评价毛泽东思想时，以下哪项表述准确？","options":["等同于毛泽东一生中的一切判断","是毛泽东个人独立完成、与党的实践无关的理论","只适用于20世纪初的农村斗争","是中国共产党集体智慧的结晶"],"answer":"D","explanation":"毛泽东思想是被实践证明了的关于中国革命和建设的正确理论原则和经验总结。毛泽东作出最杰出贡献，它同时是党的集体智慧的结晶。"},{"id":"mao-30","chapter":"mao","type":"S","topic":"两种矛盾的处理","stem":"对人民内部的思想认识分歧，适宜采取哪种方法？","options":["用法律制裁所有分歧","采用说服教育、民主讨论的方法","取消不同观点的表达渠道","把分歧直接认定为敌我矛盾"],"answer":"B","explanation":"人民内部矛盾和敌我矛盾性质不同。对思想认识分歧宜采取民主方法，按团结—批评—团结处理。"},{"id":"mao-31","chapter":"mao","type":"M","topic":"革命动力","stem":"以下哪些能够成为新民主主义革命的动力？","options":["农民阶级","官僚资产阶级","无产阶级","城市小资产阶级"],"answer":"ACD","explanation":"无产阶级、农民、城市小资产阶级和民族资产阶级属于革命动力。官僚资产阶级是革命对象相关阶级。"},{"id":"mao-32","chapter":"mao","type":"M","topic":"革命道路三项内容","stem":"中国共产党开辟的农村包围城市、武装夺取政权道路，包含哪些相互联系的主要内容？","options":["城市议会竞选","土地革命","武装斗争","农村革命根据地建设"],"answer":"BCD","explanation":"土地革命解决农民利益问题，武装斗争提供保障，根据地是战略依托。注意三项与新民主主义革命“三大法宝”的分类不同。"},{"id":"mao-33","chapter":"mao","type":"M","topic":"初步探索的成果","stem":"下列哪些属于社会主义建设道路初步探索的重要理论成果？","options":["调动一切积极因素为社会主义事业服务","把农村包围城市直接作为经济建设总方针","正确认识和处理社会主义社会矛盾","探索适合中国国情的工业化道路"],"answer":"ACD","explanation":"A、C、D 分别对应调动积极因素、处理社会矛盾、工业化道路探索。农村包围城市属于革命道路。"},{"id":"mao-34","chapter":"mao","type":"M","topic":"社会主义改造经验","stem":"我国社会主义改造形成的历史经验包括哪些？","options":["坚持社会主义工业化建设与社会主义改造同时并举","采取积极引导、逐步过渡的方式","允许相关行业只依靠市场自发退出","用和平方式进行改造"],"answer":"ABD","explanation":"要点是建设和改造并举、积极引导逐步过渡、和平改造。C 与改造中的组织引导不符。"},{"id":"mao-35","chapter":"mao","type":"M","topic":"社会主义基本制度确立的意义","stem":"1956年社会主义基本制度确立有哪些历史意义？","options":["为当代中国一切发展进步奠定根本政治前提和制度基础","使我国转入社会主义建设时期","使社会主义建设从此不再面临困难","实现中国历史上最深刻最伟大的社会变革之一"],"answer":"ABD","explanation":"制度确立开辟了建设新时期，但建设道路仍需探索。历史意义题要警惕“从此不存在困难”等过度推论。"},{"id":"mao-36","chapter":"mao","type":"J","topic":"革命性质和领导权","stem":"辨析：“既然新民主主义革命由无产阶级领导，它就是社会主义革命。”","answer":"① 判断错误。② 领导权掌握在无产阶级手中，体现新民主主义革命的新特点。③ 革命任务是反对帝国主义、封建主义和官僚资本主义，其性质仍是资产阶级民主革命。④ 社会主义是发展前途，不能用发展前途替代当时任务。","technique":"把“谁领导”“反对什么”“走向哪里”分三步写。判断性质时引用任务，避免只重复题干的领导权。","marks":[1,2,2,2]},{"id":"mao-37","chapter":"mao","type":"Q","topic":"新民主主义统一战线","stem":"简述党在新民主主义革命时期建立和巩固统一战线的基本经验。","answer":"① 建立巩固的工农联盟。② 正确对待资产阶级，按具体情况团结可团结的力量。③ 坚持独立自主，把党的领导贯穿统一战线实践。④ 区分统一战线的不同对象和历史阶段。","technique":"先写基础，再写如何对待同盟者，最后写领导原则。答“经验”要点时可举工农联盟与民族资产阶级的不同定位。","marks":[2,2,2,1]},{"id":"mao-38","chapter":"mao","type":"L","topic":"活的灵魂的现实启示","stem":"论述毛泽东思想活的灵魂包含哪些方面，并说明这些方面怎样指导调查研究和社会实践。","answer":"① 实事求是要求从实际出发，找出事物规律并接受实践检验。② 群众路线要求一切为了群众、一切依靠群众，从群众中来、到群众中去。③ 独立自主要求立足自身条件和力量，可以结合实际吸收有益经验。④ 以公共服务试点为例，用调研、听取意见、因地制宜和反馈修正串起三个方面。","technique":"用“一项原则配一个动作”的方式展开。写群众路线时同时交代工作立场和工作方法，最后用同一个案例把三项联系起来。","marks":[2,3,2,3]},{"id":"mao-39","chapter":"mao","type":"C","topic":"革命力量与根据地","stem":"练习材料：某革命根据地发动农民减少封建土地剥削，建立基层政权，同时组织地方武装保护生产。根据地还通过调查调整分配方式，吸收群众意见。\n（1）材料体现了中国革命道路的哪些内容？（6分）\n（2）为什么当地工作要以农民和群众实践为重要依靠？（9分）","answer":"① 本题（1）：解决农民土地问题体现土地革命。② 组织武装、建立基层政权体现武装斗争与农村根据地建设。③ 本题（2）：农民在新民主主义革命中是革命主力军，土地利益关系到能否发动他们。④ 调查、吸收意见体现从实际出发，贯彻从群众中来、到群众中去。⑤ 根据地把群众动员、生产保障和革命力量积累结合起来。","technique":"两问分开答。把“分配”“武装”“基层政权”先对应三项内容，第二问再写机制，少重复第一问的名词。","marks":[3,3,3,3,3]},{"id":"system-13","chapter":"system","type":"S","topic":"改革的性质","stem":"邓小平理论强调，社会主义改革的性质是什么？","options":["社会主义制度的自我完善和发展","重新进行新民主主义革命","改变国家的根本制度","将计划手段从经济中完全取消"],"answer":"A","explanation":"改革着眼于解放和发展生产力，是社会主义制度的自我完善和发展。改革可能改变具体体制，基本制度和经济手段需要分清。"},{"id":"system-14","chapter":"system","type":"S","topic":"党的十三大","stem":"哪次党的全国代表大会系统阐述了社会主义初级阶段理论和党的基本路线？","options":["中共十二大","中共十三大","中共十四大","中共十五大"],"answer":"B","explanation":"1987年党的十三大系统阐述社会主义初级阶段理论及基本路线。十二大提出建设有中国特色的社会主义，十四大明确社会主义市场经济体制改革目标。"},{"id":"system-15","chapter":"system","type":"S","topic":"社会主义初级阶段内涵","stem":"“社会主义初级阶段”这一判断包含哪两个方面？","options":["我国已经进入发达阶段、仍需发展经济","我国仍处于民主革命阶段、将建立社会主义制度","我国已进入社会主义社会、社会主义还处于初级阶段","我国社会主义基本制度与市场机制无法结合"],"answer":"C","explanation":"第一层明确社会性质，第二层明确发展程度。只说发展落后容易忽略社会主义性质，只说已有基本制度又容易忽略历史阶段。"},{"id":"system-16","chapter":"system","type":"S","topic":"四项基本原则","stem":"下列哪项属于四项基本原则？","options":["坚持独立自主的和平外交政策","坚持对外开放","坚持发展社会主义市场经济","坚持中国共产党的领导"],"answer":"D","explanation":"四项基本原则是坚持社会主义道路、坚持人民民主专政、坚持中国共产党领导、坚持马克思列宁主义和毛泽东思想。改革开放是基本路线中的另一个基本点。"},{"id":"system-17","chapter":"system","type":"S","topic":"改革开放历史起点","stem":"小岗村农业生产责任制探索，最适合放在哪一历史进程中理解？","options":["改革开放初期农村经济体制改革","对资本主义工商业的社会主义改造","抗日民主根据地建设","社会主义市场经济体制改革目标明确之后才开始的农村改革"],"answer":"A","explanation":"小岗村探索发生于改革开放初期，是农村改革的一项早期实践。党的十四大明确社会主义市场经济体制改革目标在后。"},{"id":"system-18","chapter":"system","type":"S","topic":"邓小平理论的精髓","stem":"邓小平理论的精髓通常概括为什么？","options":["以人为本、统筹兼顾","实事求是、群众路线、独立自主","解放思想、实事求是","立党为公、执政为民"],"answer":"C","explanation":"解放思想、实事求是是邓小平理论的精髓。B 是毛泽东思想活的灵魂，D 是“三个代表”重要思想的本质。"},{"id":"system-19","chapter":"system","type":"S","topic":"马克思主义发展史","stem":"党的十五大在党的指导思想发展中作出哪项重要决定？","options":["把毛泽东思想确立为党的指导思想","把邓小平理论确立为党的指导思想并写入党章","把科学发展观确立为党的指导思想","把习近平新时代中国特色社会主义思想写入党章"],"answer":"B","explanation":"1997年党的十五大将邓小平理论确立为党的指导思想并写入党章。四项分别可联系党的七大、十五大、十八大、十九大。"},{"id":"system-20","chapter":"system","type":"S","topic":"三个代表形成背景","stem":"“三个代表”重要思想的形成，进一步回答了在新的历史条件下的哪个问题？","options":["新民主主义革命的对象是谁","社会主义三大改造采取什么方式","究竟什么是马克思主义","建设什么样的党、怎样建设党"],"answer":"D","explanation":"“三个代表”重要思想在继续回答什么是社会主义、怎样建设社会主义的同时，创造性回答了建设什么样的党、怎样建设党的问题。"},{"id":"system-21","chapter":"system","type":"S","topic":"科学发展观的核心立场","stem":"在经济建设中同步考虑弱势群体的公共服务需求，这首先体现科学发展观的哪个层次？","options":["核心立场以人为本","第一要义发展","基本要求全面协调可持续","根本方法统筹兼顾"],"answer":"A","explanation":"题干强调谁的需求和利益，首先对应以人为本。若重点是怎样协调多方面发展关系，才更直接对应统筹兼顾。"},{"id":"system-22","chapter":"system","type":"S","topic":"科学发展观的基本要求","stem":"下列哪项完整表述了科学发展观的基本要求？","options":["高质量和高效率并重","统筹城乡和区域发展的速度","全面协调可持续","把人民需求作为工作出发点"],"answer":"C","explanation":"“全面协调可持续”是基本要求。B 是统筹的方法中的具体应用，D 最接近以人为本的核心立场。"},{"id":"system-23","chapter":"system","type":"M","topic":"初级阶段基本路线","stem":"下列哪些是社会主义初级阶段基本路线中的“两个基本点”？","options":["坚持改革开放","坚持四项基本原则","坚持以经济建设为中心","坚持推进社会主义工业化与改造并举"],"answer":"AB","explanation":"“两个基本点”是四项基本原则和改革开放。经济建设是“一个中心”。D 属于过渡时期政策。"},{"id":"system-24","chapter":"system","type":"M","topic":"改革发展稳定","stem":"理解改革、发展、稳定的关系时，哪些说法准确？","options":["稳定为改革和发展提供重要前提","发展是解决许多问题的基础","改革为发展提供动力","保持稳定要求长期搁置一切改革"],"answer":"ABC","explanation":"改革是动力、发展是目的、稳定是前提，三者需要统筹。D 把稳定理解成停滞，违背相互协调的要求。"},{"id":"system-25","chapter":"system","type":"M","topic":"理论成果与课题配对","stem":"下列配对正确的有哪些？","options":["邓小平理论—什么是社会主义、怎样建设社会主义","“三个代表”重要思想—建设什么样的党、怎样建设党","科学发展观—实现什么样的发展、怎样发展","毛泽东思想—全面建成社会主义现代化强国的新时代战略安排"],"answer":"ABC","explanation":"D 的时间定位错了。判断这类题可先按形成时代排除，再核对具体核心课题。"},{"id":"system-26","chapter":"system","type":"M","topic":"社会主义本质的内涵","stem":"关于社会主义本质的认识，哪些表述符合邓小平理论？","options":["解放生产力、发展生产力","消灭剥削、消除两极分化","发展生产力意味着自然实现全体人民共同富裕","最终达到共同富裕"],"answer":"ABD","explanation":"完整表述兼顾生产力和社会发展的目标。C 忽略制度和分配方面的努力。"},{"id":"system-27","chapter":"system","type":"J","topic":"共同富裕与平均主义","stem":"辨析：“社会主义的目标是共同富裕，所以应当让所有地区所有人同时达到同一收入水平。”","answer":"① 观点错误，混淆共同富裕和平均主义。② 共同富裕面向全体人民，应消除两极分化。③ 经济基础和发展条件不同，达到较高生活水平具有过程性，允许合理差别。④ 通过高质量发展、合理分配、先富带后富和公共服务改善逐步推进。","technique":"先扣住“同时”“同一”两处错点，再写目标、过程和路径。切勿用“允许差别”代替促进共同富裕的措施。","marks":[1,2,2,2]},{"id":"system-28","chapter":"system","type":"Q","topic":"三个有利于标准","stem":"简述判断改革和各方面工作是非得失的“三个有利于”标准。","answer":"① 是否有利于发展社会主义社会的生产力。② 是否有利于增强社会主义国家的综合国力。③ 是否有利于提高人民的生活水平。","technique":"用“生产力—综合国力—生活水平”作提纲。考场上补全“社会主义社会”和“社会主义国家”，保留规范表述。","marks":[2,2,3]},{"id":"system-29","chapter":"system","type":"L","topic":"社会主义市场经济","stem":"论述社会主义市场经济体制为什么能够把社会主义基本制度同市场机制结合起来。","answer":"① 市场与计划是配置资源的手段，不能据此判断社会制度性质。② 社会主义基本制度规定发展方向并为共同富裕提供制度保障。③ 市场机制通过价格、供求和竞争促进资源有效配置。④ 政府在宏观调控、公平竞争和公共服务方面履职，使市场与政府作用相互配合。","technique":"开头区分“制度性质”和“配置手段”。中间分别讲制度和机制，结尾用政府与市场的分工回答“怎么结合”。","marks":[2,2,3,3]},{"id":"modern-21","chapter":"modern","type":"S","topic":"进入新时代的判断","stem":"中国特色社会主义进入新时代，意味着什么？","options":["社会主义初级阶段基本国情已改变","我国发展站在新的历史方位，实现新的战略承接","党和国家的各项历史任务已经全部完成","我国现阶段的主要矛盾长期保持原有表述"],"answer":"B","explanation":"进入新时代是发展历史方位的新判断。社会主要矛盾变化，社会主义初级阶段的基本国情仍然保持。"},{"id":"modern-22","chapter":"modern","type":"S","topic":"中国梦的内涵","stem":"中国梦的基本内涵可以概括为什么？","options":["国家富强、民族振兴、人民幸福","产业升级、城镇扩张、贸易增长","法治政府、法治社会、法治国家","共同富裕、全面改革、依法治国"],"answer":"A","explanation":"三个层面分别是国家、民族和人民。中国梦归根到底是人民的梦，要依靠人民来实现。"},{"id":"modern-23","chapter":"modern","type":"S","topic":"人民至上","stem":"某市为提升公共交通覆盖率，优先改善通勤困难人员较多的区域。从“六个必须坚持”看，最直接体现哪项？","options":["胸怀天下","守正创新","人民至上","自信自立"],"answer":"C","explanation":"以群众的通勤需求安排资源，体现从人民利益出发确定优先事项。若分析问题发现与解决的方法，也可联系问题导向，但本题问最直接的价值立场。"},{"id":"modern-24","chapter":"modern","type":"S","topic":"系统观念","stem":"提高制造业技术水平时，同步调整技能培训、供应链和绿色标准。最直接体现哪项方法论？","options":["单项突破即可解决所有问题","坚持系统观念","将目标全部交给市场短期反馈","只看投入增速"],"answer":"B","explanation":"多环节同步调整体现普遍联系和整体协同。系统观念要求统筹局部与整体、当前与长远。"},{"id":"modern-25","chapter":"modern","type":"S","topic":"中国式现代化的本质要求","stem":"以下哪一内容属于中国式现代化的本质要求？","options":["全国所有城市采取相同发展模式","单纯提高工业在经济中的占比","全面依赖外部创新资源","实现高质量发展"],"answer":"D","explanation":"实现高质量发展是本质要求之一。判断时把本质要求同个别指标、发展模式区分开。"},{"id":"modern-26","chapter":"modern","type":"S","topic":"中国式现代化的路径","stem":"某村通过壮大集体产业、开展技能培训并完善基本公共服务，让更多家庭分享发展收益。最能对应中国式现代化哪项中国特色？","options":["人口规模巨大","走和平发展道路","全体人民共同富裕","人与自然和谐共生"],"answer":"C","explanation":"材料重点是让更多群体分享发展成果，并兼顾收入机会与公共服务，直接对应共同富裕。"},{"id":"modern-27","chapter":"modern","type":"S","topic":"推动高质量发展的主题","stem":"衡量一项产业升级措施能否推动高质量发展，以下哪个指标组合更有解释力？","options":["只比较今年与去年的投资总额","同时考察新增效益、资源消耗和创新能力","只比较企业注册数量","只比较劳动时长"],"answer":"B","explanation":"高质量发展既看产出，也看动力、结构、效率和可持续性。多维指标比单一规模指标更接近题意。"},{"id":"modern-28","chapter":"modern","type":"S","topic":"构建新发展格局","stem":"通过提升国内供给质量满足市场需求，同时同国际企业保持技术和贸易合作，体现怎样的格局？","options":["以国内大循环为主体、国内国际双循环相互促进","以限制国际合作为条件的内部循环","以国际大循环替代国内需求","两个循环彼此分离"],"answer":"A","explanation":"案例同时发展国内产供销循环和国际合作，对应“主体”与“相互促进”两层含义。"},{"id":"modern-29","chapter":"modern","type":"S","topic":"发展新质生产力","stem":"地方发展新质生产力时，下面哪种做法更符合因地制宜原则？","options":["所有县区同步布局同一个前沿产业","只给新建产业园分配资源","放弃成熟制造业，避免技术改造","依托现有产业和创新条件选择技术改造方向"],"answer":"D","explanation":"发展新质生产力需要结合产业基础、资源禀赋、科研条件，能够通过新技术改造提升传统产业。"},{"id":"modern-30","chapter":"modern","type":"S","topic":"人民主体地位","stem":"“发展依靠人民”主要强调哪一方面？","options":["群众通过实践和创造参与发展","以经济总量取代民生需要","把评价权只交给专家","群众仅在成果分配阶段才发挥作用"],"answer":"A","explanation":"以人民为中心强调发展为了人民、发展依靠人民、发展成果由人民共享。“依靠”强调人民是实践主体和创造主体。"},{"id":"modern-31","chapter":"modern","type":"S","topic":"战略布局与总体布局","stem":"以下哪项属于“四个全面”战略布局，而非“五位一体”总体布局中的单项建设？","options":["政治建设","生态文明建设","全面从严治党","文化建设"],"answer":"C","explanation":"政治、生态文明、文化是总体布局中的建设领域。全面从严治党是“四个全面”战略布局的组成部分。"},{"id":"modern-32","chapter":"modern","type":"S","topic":"新时代思想的世界观和方法论","stem":"开展专项改革前先列出群众反映最集中、制约最显著的事项，从中找突破口。最直接运用了什么方法？","options":["坚持问题导向","坚持胸怀天下","坚持自信自立","坚持保持原有政策形式"],"answer":"A","explanation":"从现实矛盾着手、找准症结再提出对策，体现问题导向。题干明确了先识别问题再行动。"},{"id":"modern-33","chapter":"modern","type":"M","topic":"中国式现代化重大原则","stem":"全面建设社会主义现代化国家应牢牢把握哪些原则？","options":["坚持和加强党的全面领导","坚持中国特色社会主义道路","坚持以人民为中心的发展思想","摒弃深化改革和对外开放"],"answer":"ABC","explanation":"重大原则还包括坚持深化改革开放、坚持发扬斗争精神。D 与其中的改革开放要求相反。"},{"id":"modern-34","chapter":"modern","type":"M","topic":"新发展理念的应用","stem":"下列做法和所体现的发展理念对应正确的有哪些？","options":["技术攻关增强供给能力—创新","缩小城乡公共服务可及性差距—协调","把生态保护与资源节约置于规划中—绿色","推进贸易规则对接—开放"],"answer":"ABCD","explanation":"四组均正确。城乡公共服务改善还可能具有共享价值，多选题要按各组所体现的主要关系分别判断。"},{"id":"modern-35","chapter":"modern","type":"M","topic":"坚持人民立场","stem":"以下哪些做法能够体现以人民为中心的发展思想？","options":["用公共服务改善回应居民急难愁盼","保障群众依法有序参与和监督","把少数部门便利作为公共政策唯一目标","让发展成果更多更公平惠及全体人民"],"answer":"ABD","explanation":"A、B、D 对应为了人民、依靠人民、成果共享。C 以部门利益替代群众利益。"},{"id":"modern-36","chapter":"modern","type":"M","topic":"高质量发展路径","stem":"某地推动制造业高质量发展，哪些措施与目标一致？","options":["关停一切传统制造产业","推动技术研发与制造环节协同","提高能源和原材料的使用效率","完善技能培训并推动成果应用"],"answer":"BCD","explanation":"技术、效率、人才是可联动的支撑。发展新质生产力和推进高质量发展可以借助改造升级传统制造业。"},{"id":"modern-37","chapter":"modern","type":"M","topic":"新时代战略安排","stem":"有关全面建设社会主义现代化国家的战略安排，哪些说法准确？","options":["到2035年基本实现社会主义现代化","从2035年到本世纪中叶全面建成社会主义现代化强国","两个步骤前后衔接、目标逐步提升","到2035年才开始第一个百年奋斗目标"],"answer":"ABC","explanation":"A、B 是“两步走”的阶段目标。全面建成小康社会的第一个百年奋斗目标已经实现，之后迈向第二个百年奋斗目标。"},{"id":"modern-38","chapter":"modern","type":"J","topic":"新发展格局与对外开放","stem":"辨析：“新发展格局以国内大循环为主体，所以对外开放的重要性下降了。”","answer":"① 观点错误。② 国内大循环为主体强调畅通国内生产、分配、流通、消费并增强发展的主动性。③ 国内国际双循环相互促进，国际合作能拓展资源、市场和技术交流。④ 要建设高水平开放型经济并提高统筹国内国际两个市场两种资源的能力。","technique":"题干推理漏了“双循环相互促进”。将“谁是主体”“二者怎样互动”各写一段，再以高水平开放收束。","marks":[1,2,2,2]},{"id":"modern-39","chapter":"modern","type":"Q","topic":"六个必须坚持","stem":"简述党的二十大报告概括的“六个必须坚持”。","answer":"① 坚持人民至上、坚持自信自立。② 坚持守正创新、坚持问题导向。③ 坚持系统观念、坚持胸怀天下。","technique":"六项可按“立场与主体—继承和解决问题—全局与世界”记忆。考试按六项写完整，避免把“守正创新”换成“创新发展”。","marks":[3,2,2]},{"id":"modern-40","chapter":"modern","type":"L","topic":"高质量发展与中国式现代化","stem":"论述为什么推进中国式现代化要把推动高质量发展放在突出位置。","answer":"① 高质量发展是全面建设社会主义现代化国家的首要任务，是中国式现代化本质要求之一。② 通过科技创新和优化产业结构提高供给质量，回应发展不平衡不充分问题。③ 通过绿色转型与改善公共服务，使发展更可持续、成果更加公平共享。④ 结合具体例子说明质量、效益和动力如何相互支撑。","technique":"按“定位—为什么—怎样做—举例”写。举制造业例子时用质量、效率和环境三个指标说明效果，避免只写速度。","marks":[2,3,3,2]},{"id":"modern-41","chapter":"modern","type":"C","topic":"发展理念的实践","stem":"练习材料：某区为改造传统家电产业建立公共技术平台，企业测试时间缩短；推广节能电机后用电量下降；园区与职业院校合作向转岗职工提供培训。\n（1）分别说明三项做法在解决哪些发展问题。（6分）\n（2）结合材料说明怎样推动传统制造业实现高质量发展。（9分）","answer":"① 本题（1）：技术平台加强创新供给和产业协作，解决发展动力和研发效率问题。② 节能改造减轻资源环境约束，体现绿色发展。③ 转岗培训提高技能和就业机会，促进共享并改善人才供给。④ 本题（2）：推动企业创新与技术应用联动，提高产品质量和全要素效率。⑤ 把低碳改造、人才培养与产业升级整体推进，兼顾质效和群众增收。","technique":"第一问按“平台—电机—培训”逐一对应。第二问再提出联动路径，至少用两条材料事实支撑，不要只抄五个理念。","marks":[2,2,2,5,4]},{"id":"fields-23","chapter":"fields","type":"S","topic":"全面深化改革的方法","stem":"一项改革涉及教育、财政和人社多个部门，先试点再做配套改革。这主要体现什么改革方法？","options":["让不同部门自行制定互不相容的政策","加强系统集成，推动改革协同","只依靠一项规章解决全部问题","只接受短期结果，不考虑长期影响"],"answer":"B","explanation":"多部门协同、政策配套和试点反馈，强调改革的系统性、整体性、协同性。"},{"id":"fields-24","chapter":"fields","type":"S","topic":"改革与社会公平","stem":"推进要素市场化配置时，同时加强公平竞争审查，二者共同服务于哪一目标？","options":["形成统一开放、竞争有序的市场体系","由每个地区独自设置市场准入壁垒","只保护原有大型企业","以行政审批替代市场价格"],"answer":"A","explanation":"公平竞争审查有助于破除地方保护和不合理壁垒。市场化配置和规范市场秩序是相互支撑的两个方面。"},{"id":"fields-25","chapter":"fields","type":"S","topic":"人才强国","stem":"某高校与企业共同设计课程、开放实训基地、安排工程师带教。最直接体现哪项措施？","options":["科技创新只依靠企业独立完成","对所有专业使用同一套技能标准","产教融合、协同育人","学术评价完全由经营收入决定"],"answer":"C","explanation":"共同课程和实训使产业实际需求进入教育过程，培养能解决实践问题的技术技能人才。"},{"id":"fields-26","chapter":"fields","type":"S","topic":"社会主义民主政治","stem":"发展社会主义民主政治的本质属性是什么？","options":["提高行政运作速度","每项事务都采用同一种表决方式","把听证会作为唯一参与机制","全过程人民民主"],"answer":"D","explanation":"全过程人民民主是社会主义民主政治的本质属性，涵盖制度程序和参与实践。单一形式只是部分环节。"},{"id":"fields-27","chapter":"fields","type":"S","topic":"人民代表大会制度","stem":"我国的根本政治制度是什么？","options":["人民代表大会制度","基层群众自治制度","中国共产党领导的多党合作和政治协商制度","民族区域自治制度"],"answer":"A","explanation":"人民代表大会制度是根本政治制度，其余三项属于基本政治制度。题目所问层级是判断核心。"},{"id":"fields-28","chapter":"fields","type":"S","topic":"法治政府","stem":"政务部门公开行政处罚的依据、程序和救济渠道，主要属于哪一建设领域？","options":["司法机关独立审判","法治政府建设","文化产业监管范围变更","居民自治组织内部选举"],"answer":"B","explanation":"行政机关依法行政、程序公开并保障救济，最直接对应法治政府建设。司法审判由法院依法开展。"},{"id":"fields-29","chapter":"fields","type":"S","topic":"文化传承","stem":"当地把传统工艺融入现代设计，在保留关键技艺的同时让年轻人能通过新形式学习。主要体现什么？","options":["创作只能复制原有作品","要用现代产品完全取代非遗","推动中华优秀传统文化创造性转化、创新性发展","只有具备盈利能力才值得保护"],"answer":"C","explanation":"保留技艺与创新表达同时进行，体现传承发展。不能将保护与产品利润简单绑定。"},{"id":"fields-30","chapter":"fields","type":"S","topic":"社会主义核心价值观","stem":"“自由、平等、公正、法治”属于社会主义核心价值观的哪个层面？","options":["社会层面","国家层面","个人层面","国际层面"],"answer":"A","explanation":"国家层面是富强、民主、文明、和谐，社会层面是自由、平等、公正、法治，个人层面是爱国、敬业、诚信、友善。"},{"id":"fields-31","chapter":"fields","type":"S","topic":"收入分配","stem":"下列哪一项更典型地属于第三次分配中的公益慈善活动？","options":["企业按劳动合同支付工资","政府发放社会救助补贴","企业按股份分配利润","个人自愿向符合条件的公益项目捐赠"],"answer":"D","explanation":"工资、利润属于初次分配相关收入，税收、社保、转移支付用于再分配，自愿捐赠体现第三次分配。"},{"id":"fields-32","chapter":"fields","type":"S","topic":"公共服务均等化","stem":"不同乡镇财力不一，县级财政补助薄弱地区建设卫生服务点。主要目标是什么？","options":["确保所有乡镇投入额完全相同","提升基本公共服务均等化水平","要求各地采用同一办医主体","把医疗服务全部按商业回报对价"],"answer":"B","explanation":"均等化重在保障基本公共服务的可及性和公平性。具体投入可按人口和需求差异调整。"},{"id":"fields-33","chapter":"fields","type":"S","topic":"生态系统治理","stem":"一地同时开展上游涵养水源、中游治理污染、下游修复湿地。最直接体现什么理念？","options":["坚持山水林田湖草沙一体化保护和系统治理","以单个排放点为唯一治理对象","以新建工程数量判定所有生态成效","用下游补偿代替上游保护"],"answer":"A","explanation":"流域各环节相互影响，把水源、污染和湿地统筹起来是系统治理，体现生态系统整体性。"},{"id":"fields-34","chapter":"fields","type":"S","topic":"统筹发展和安全","stem":"“总体国家安全观”的“总体”强调什么？","options":["只考虑短期安全事件","用某一安全领域代替所有领域","统筹传统安全与非传统安全等不同领域","尽可能减少国际交流"],"answer":"C","explanation":"总体国家安全观要求系统统筹发展与安全、外部安全与内部安全、传统与非传统安全等关系。"},{"id":"fields-35","chapter":"fields","type":"S","topic":"新时代强军目标","stem":"党在新时代的强军目标的完整表述是什么？","options":["兵员更多、装备更大、驻地更多","听党指挥、能打胜仗、作风优良","自主作战、扩大兵源、地方管理","压缩训练、优先扩军、分散领导"],"answer":"B","explanation":"完整表述是建设一支听党指挥、能打胜仗、作风优良的人民军队。党的领导、战斗力和作风建设三项都要记全。"},{"id":"fields-36","chapter":"fields","type":"S","topic":"党的政治建设","stem":"新时代党的建设中，发挥统领作用的是哪一项？","options":["组织建设","纪律建设","思想建设","政治建设"],"answer":"D","explanation":"新时代党的建设以党的政治建设为统领。其他方面都重要，但“统领”对应政治建设。"},{"id":"fields-37","chapter":"fields","type":"M","topic":"法治建设体系","stem":"推进全面依法治国，应当一体建设哪些方面？","options":["法治国家","法治政府","法治社会","法治市场这一独立层次"],"answer":"ABC","explanation":"规范表述是法治国家、法治政府、法治社会一体建设。市场治理也要依法进行，完整表述中没有独立的第四项。"},{"id":"fields-38","chapter":"fields","type":"M","topic":"统筹生态保护","stem":"以下哪些做法体现生态文明建设中的系统治理？","options":["统筹上游水源保护、下游河湖生态修复","对空气、水、土壤污染开展协同治理","以超越环境承载力的开发换取短期产值","把生态保护与资源节约纳入国土空间规划"],"answer":"ABD","explanation":"系统治理以生态系统整体性为基础，统筹不同污染介质、空间和发展约束。C 忽略了环境承载能力。"},{"id":"fields-39","chapter":"fields","type":"M","topic":"党领导人民军队","stem":"以下哪些理解符合新时代强军目标？","options":["听党指挥体现根本原则","能打胜仗体现军队的核心职能要求","作风优良是军队建设的重要保证","只有装备数量才决定强军目标是否实现"],"answer":"ABC","explanation":"强军目标要完整把握听党指挥、能打胜仗、作风优良三个方面。D 将多维目标缩成单一指标。"},{"id":"fields-40","chapter":"fields","type":"M","topic":"构建人类命运共同体","stem":"以下哪些做法符合推动构建人类命运共同体的方向？","options":["以平等协商处理国际分歧","通过互利合作回应全球公共问题","推动不同文明开展交流互鉴","把少数国家意志强加给其他国家"],"answer":"ABC","explanation":"平等协商、互利合作、文明交流互鉴体现共同推动和平发展。D 与平等相待的原则相悖。"},{"id":"fields-41","chapter":"fields","type":"M","topic":"完善“一国两制”制度体系","stem":"关于“一国两制”的理解，哪些表述准确？","options":["国家主体坚持社会主义制度","香港、澳门依法实行高度自治","高度自治意味着拥有独立国家主权","“一国”是“两制”的前提和基础"],"answer":"ABD","explanation":"C 混淆了高度自治和国家主权。高度自治在宪法、基本法确定的框架下实行。"},{"id":"fields-42","chapter":"fields","type":"M","topic":"促进高质量充分就业","stem":"以下哪些措施能直接支持高质量充分就业？","options":["对就业困难人员提供有针对性的帮扶","通过产教融合开展职业技能培训","完善公共就业服务与岗位信息对接","以单纯延长工作时间作为促进就业的主要措施"],"answer":"ABC","explanation":"A、B、C 分别作用于重点群体扶助、供需匹配和技能提升。延长工作时间与促进就业和保障劳动质量没有必然关系。"},{"id":"fields-43","chapter":"fields","type":"M","topic":"新时代文化建设","stem":"推动社会主义文化繁荣发展，需要重视哪些方面？","options":["发展社会主义先进文化","弘扬革命文化","传承中华优秀传统文化","使用同一方式处理全部文化资源"],"answer":"ABC","explanation":"三类文化资源都要结合当代实践传承发展。D 忽略文化类型和历史性质的差别。"},{"id":"fields-44","chapter":"fields","type":"M","topic":"总体国家安全观","stem":"统筹国家安全工作时，以下哪些关系具有整体意义？","options":["发展与安全","传统安全与非传统安全","自身安全与共同安全","用单个领域安全替代整体安全"],"answer":"ABC","explanation":"“总体”要求系统考虑多领域、跨层次关系。D 以偏概全，不能反映总体国家安全观。"},{"id":"fields-45","chapter":"fields","type":"M","topic":"全面从严治党","stem":"以下哪些是推进全面从严治党的要求？","options":["加强党的政治建设","推进党的自我革命","完善监督制度","只处理个别问题而忽略制度约束"],"answer":"ABC","explanation":"政治建设发挥统领作用，自我革命强调主动纠治问题，制度和监督提供长效机制。"},{"id":"fields-46","chapter":"fields","type":"J","topic":"民主参与的全过程","stem":"辨析：“只要定期举行选举，就已经落实全过程人民民主的全部要求。”","answer":"① 观点不完整。② 依法进行民主选举是人民参与政治生活的重要环节。③ 全过程人民民主还包括协商、决策、管理、监督等，贯穿公共事务全过程。④ 应通过制度程序和实践渠道保障群众在各环节有效参与。","technique":"先承认“选举”的合理部分，再纠正“全部”。写齐其他环节后，可用社区协商和预算监督举出前后过程。","marks":[1,2,2,2]},{"id":"fields-47","chapter":"fields","type":"Q","topic":"法治建设十六字要求","stem":"简述推进全面依法治国的十六字基本要求，并指出哪一项最直接针对行政机关实施法律。","answer":"① 科学立法、严格执法。② 公正司法、全民守法。③ 行政机关实施法律最直接对应严格执法。","technique":"先完整列齐四项，再单独回答设问中的“行政机关”。区分执法和司法的工作主体。","marks":[2,2,3]},{"id":"fields-48","chapter":"fields","type":"L","topic":"生态产品价值转化","stem":"论述如何理解“绿水青山就是金山银山”，并结合一个例子说明如何实现生态保护和经济发展相互促进。","answer":"① 良好生态环境本身具有重要的生产生活和社会价值。② 保护生态环境就是保护生产力，改善生态环境就是发展生产力。③ 在生态承载力允许范围内，通过绿色产业、生态补偿等机制把生态优势转化为发展优势。④ 结合湿地修复、绿色农业等实例说明环境改善、产业收益和群众受益的联系。","technique":"先解释两种价值的关系，再写转化条件，最后用一个例子串起“保护措施—产业路径—社会效果”。不可把无限开发写成价值转化。","marks":[2,3,3,2]},{"id":"fields-49","chapter":"fields","type":"C","topic":"法治与公共服务","stem":"练习材料：某市在修订社区养老服务管理办法前公开征求意见；实施后公开申请流程和办理结果，接受投诉并定期评估；对服务空白地区按需求增设助餐点。\n（1）材料怎样体现法治政府建设和民主参与？（6分）\n（2）结合材料说明改善基本公共服务应把握什么原则。（9分）","answer":"① 本题（1）：公开征求意见，使群众在规则形成前参与。② 公开流程结果、接受投诉监督，体现行政透明和依法履职。③ 本题（2）：坚持以人民为中心，围绕老人的实际需求改善服务。④ 对服务空白地区增加资源供给，着力改善基本公共服务可及性和公平性。⑤ 通过评估和意见反馈调整工作，考虑财政与人力承受能力，促进服务可持续。","technique":"把公开征求意见和实施监督分别对应前后两个环节。第二问先写需求，再写投入和持续性，回扣“助餐点”和“定期评估”。","marks":[3,3,3,3,3]},{"id":"affairs-09","chapter":"affairs","type":"S","topic":"2025年政府工作报告","stem":"历史例题：2025年政府工作报告提出，2025年城镇新增就业预期目标是多少？","options":["800万人以上","1000万人以上","1200万人以上","1500万人以上"],"answer":"C","explanation":"报告提出城镇新增就业1200万人以上。和GDP增长预期一样，题干问的是报告提出的预期目标。"},{"id":"affairs-10","chapter":"affairs","type":"S","topic":"2025年中央一号文件","stem":"历史例题：2025年中央一号文件的标题强调“进一步深化农村改革”，目标是扎实推进什么？","options":["城市产业数字化","发达地区先行工业化","乡村行政机构合并","乡村全面振兴"],"answer":"D","explanation":"全名为《中共中央 国务院关于进一步深化农村改革 扎实推进乡村全面振兴的意见》。正式文件类题经常只替换标题中的几个词。"},{"id":"affairs-11","chapter":"affairs","type":"S","topic":"2025年十四届全国人大三次会议","stem":"历史例题：2025年3月，十四届全国人大三次会议通过了关于修改哪部法律的决定？","options":["全国人民代表大会和地方各级人民代表大会代表法","中华人民共和国立法法","中华人民共和国国务院组织法","中华人民共和国全国人民代表大会组织法"],"answer":"A","explanation":"这一题问的是代表法修订。2024年十四届全国人大二次会议审议通过的是修订后的国务院组织法，两个年份和法律名称要分清。"},{"id":"affairs-12","chapter":"affairs","type":"S","topic":"2025年巴黎人工智能行动峰会","stem":"历史例题：2025年2月举行的人工智能行动峰会在哪座城市召开？","options":["伦敦","巴黎","维也纳","罗马"],"answer":"B","explanation":"人工智能行动峰会于2025年2月在巴黎举行。整理国际事件时，可以用“时间—地点—议题”三栏记忆。"},{"id":"affairs-13","chapter":"affairs","type":"S","topic":"2025年金砖国家领导人会晤","stem":"历史例题：2025年金砖国家领导人第十七次会晤在哪个国家举行？","options":["印度","南非","巴西","俄罗斯"],"answer":"C","explanation":"此次会晤于2025年7月在巴西里约热内卢举行。复习时可把主办国、城市、届次一起记。"},{"id":"affairs-14","chapter":"affairs","type":"S","topic":"2025年联合国成立周年","stem":"历史例题：联合国于1945年成立，2025年是联合国成立多少周年？","options":["70周年","75周年","85周年","80周年"],"answer":"D","explanation":"计算起点是1945年，2025减去1945得80。先确定纪念对象，再核对其历史起点。"},{"id":"affairs-15","chapter":"affairs","type":"S","topic":"2025年文化遗产动态","stem":"历史例题：2025年，中国哪一处遗产被列入《世界遗产名录》？","options":["西夏陵","泉州：宋元中国的世界海洋商贸中心","景迈山古茶林文化景观","北京中轴线"],"answer":"A","explanation":"西夏陵于2025年列入《世界遗产名录》。泉州、景迈山、北京中轴线分别在2021、2023和2024年入选。"},{"id":"affairs-16","chapter":"affairs","type":"S","topic":"2025年科技时政","stem":"历史例题：2025年5月发射、主要任务之一是对近地小行星2016 HO3取样返回的探测器是哪一个？","options":["嫦娥六号","天问二号","天宫二号","天问一号"],"answer":"B","explanation":"天问二号执行小行星采样返回和主带彗星探测任务。天问一号对应火星探测，嫦娥六号对应月球背面取样返回。"},{"id":"affairs-17","chapter":"affairs","type":"M","topic":"2025年政府工作报告数字","stem":"以下哪些是2025年政府工作报告提出的当年预期目标？","options":["国内生产总值增长5%左右","城镇新增就业1200万人以上","居民消费价格涨幅2%左右","城镇调查失业率8%左右"],"answer":"ABC","explanation":"国内生产总值、就业和价格指标对应 A、B、C。城镇调查失业率预期目标为5.5%左右。"},{"id":"affairs-18","chapter":"affairs","type":"M","topic":"纪念活动时间辨读","stem":"以2025年为基准，下列哪几项达到80周年？","options":["中国人民抗日战争胜利","世界反法西斯战争胜利","联合国成立","中华人民共和国成立"],"answer":"ABC","explanation":"前三项的历史起点都在1945年。中华人民共和国成立于1949年，2025年是其成立76周年。"},{"id":"affairs-19","chapter":"affairs","type":"M","topic":"2025年科技与文化时政","stem":"下列哪些配对正确？","options":["天问二号—小行星取样返回相关探测任务","西夏陵—列入《世界遗产名录》","第十五届全运会—广东、香港、澳门共同承办","人工智能行动峰会—在巴西里约热内卢召开"],"answer":"ABC","explanation":"天问二号、西夏陵、十五运会三项配对准确。2025年人工智能行动峰会在法国巴黎举行。"},{"id":"affairs-20","chapter":"affairs","type":"M","topic":"核对国际时政","stem":"以下哪些是对应核对国际会议时应该记录的信息？","options":["召开时间和主办地","会议届次和议题","会议公开发布的文件或成果","热门二次转载的标题可代替会议名称"],"answer":"ABC","explanation":"时间、地点、届次、主题和正式成果是重要考查角度。应以官方信息或主办方发布内容核对名称。"},{"id":"affairs-21","chapter":"affairs","type":"Q","topic":"时政资料拆解","stem":"简述复习一份政府工作报告时，怎样准确区分已完成数据和当年预期目标。","answer":"① 标明报告的年份和发布机关。② 区分表述过去年度工作的部分与部署当年工作的部分。③ 对每个数据标注“实际结果”或“预期目标”，保留单位和统计口径。④ 回查报告原文，核对“左右”“以上”等限定语。","technique":"用“来源—时间—口径”组织答案。例如写“2025年预期增长5%左右”时，不省略“预期”和“左右”。","marks":[1,2,2,2]},{"id":"origins-23","chapter":"origins","type":"C","topic":"理论联系实际","stem":"练习材料：某地为改善社区托育服务，先调研家长工作时间和社区场地，再借鉴其他城市经验，选择两个片区试行。收集使用反馈后，当地调整了开放时间和收费方式。\n（1）指出材料中体现实事求是的两个环节。（6分）\n（2）说明如何理解理论和实践在方案形成过程中的关系。（9分）","answer":"① 本题（1）：调查家庭和场地的实际情况，为方案制定提供根据。② 试行后按反馈调整方案，体现实践检验认识。③ 本题（2）：实践提出要解决的问题，也提供分析需要的事实。④ 从实际出发运用已有经验和理论，形成有针对性的方案。⑤ 实践对方案进行检验并反馈，推动认识和安排继续发展。","technique":"第一问按调研和试行两处材料作答，第二问从提出问题、指导行动、检验发展三个层次解释。","marks":[3,3,3,3,3]},{"id":"origins-24","chapter":"origins","type":"Q","topic":"理论创新的立场与方法","stem":"简述为什么推进理论创新要重视调查研究。","answer":"① 调查研究能了解真实情况和群众需求。② 把握主要矛盾及形成条件，有助于发现问题并提炼规律。③ 用实践检验政策或认识，为修正发展理论提供依据。","technique":"可以依次回答“发现什么、如何分析、怎样验证”。只写调查有助于了解情况，得分点不够完整。","marks":[2,2,3]},{"id":"system-30","chapter":"system","type":"C","topic":"改革与社会主义市场经济","stem":"练习材料：某地打破市场准入中的地方保护，促进企业平等竞争，同时建立质量追溯、纠纷处理和公共就业服务机制。\n（1）材料分别体现了市场和政府的哪些作用？（6分）\n（2）结合社会主义市场经济理论，说明二者怎样配合促进改革和发展。（9分）","answer":"① 本题（1）：平等竞争有助于市场通过供求、价格和竞争优化资源配置。② 质量追溯、纠纷处理和公共就业服务体现规范秩序与公共服务。③ 本题（2）：计划和市场是经济手段，市场机制可以服务社会主义建设。④ 建立统一开放、竞争有序的市场体系，促进主体活力与效率。⑤ 用公正监管和公共服务改善发展环境，使效率提升和民生改善相互支撑。","technique":"第一问按市场、政府列两点。第二问要回到社会主义市场经济理论，说明制度环境、市场效率与公共治理同时怎样起作用。","marks":[3,3,3,3,3]},{"id":"system-31","chapter":"system","type":"Q","topic":"四项基本原则与改革开放","stem":"简述社会主义初级阶段基本路线中“两个基本点”的含义，并说明二者的关系。","answer":"① 两个基本点是坚持四项基本原则和坚持改革开放。② 四项基本原则为改革开放和现代化建设提供政治保证。③ 改革开放为社会主义现代化建设提供强大动力。④ 二者统一于以经济建设为中心的社会主义现代化建设实践。","technique":"先列完整的两个名称，再分别写“政治保证”和“发展动力”，最后交代二者统一的实践场景。","marks":[2,2,2,1]},{"id":"mao-40","chapter":"mao","type":"Q","topic":"实事求是与群众路线","stem":"比较毛泽东思想活的灵魂中“实事求是”和“群众路线”的着眼点。","answer":"① 实事求是强调从客观实际出发，研究规律并用实践检验认识。② 群众路线强调一切为了群众、一切依靠群众，从群众中来、到群众中去。③ 二者都重视实践，调查群众实践可以帮助把握实际，也能通过反馈检验方案。","technique":"比较题要分别说明着眼点，再写联系。群众路线同时有价值立场和工作方法，两部分都要写到。","marks":[2,3,2]},{"id":"mao-41","chapter":"mao","type":"L","topic":"社会主义改造的历史作用","stem":"论述我国社会主义改造逐步完成的历史作用，并概括改造过程中积累的经验。","answer":"① 农业、手工业、资本主义工商业逐步走上社会主义改造道路。② 三大改造基本完成标志着社会主义基本制度在我国确立，为发展奠定制度基础。③ 坚持建设和改造并举，发展生产力同时推进生产关系变革。④ 通过积极引导、逐步过渡、和平改造，使改造适应现实条件。","technique":"本题有“作用”和“经验”两部分，用两个小段作答。作用要提制度确立，经验要写方法以及方法怎样适应当时的条件。","marks":[2,3,2,3]},{"id":"modern-42","chapter":"modern","type":"J","topic":"新质生产力与传统产业","stem":"辨析：“发展新质生产力，只能靠新兴产业，传统产业没有发展空间。”","answer":"① 观点错误。② 新质生产力的特点是创新、关键在质优、本质是先进生产力。③ 新兴产业可以发展新质生产力，传统产业也能应用新技术实现高端化、智能化、绿色化转型。④ 应根据本地产业基础和创新条件因地制宜推进。","technique":"抓住“只能”这个绝对判断。先写概念，再用传统制造业节能或智能化改造举反例，最后写因地制宜。","marks":[1,2,2,2]},{"id":"fields-50","chapter":"fields","type":"L","topic":"全过程人民民主","stem":"论述发展全过程人民民主怎样使基层公共决策更好回应群众需要。","answer":"① 人民当家作主是社会主义民主政治的本质和核心。② 通过协商和议事机制让多样化的需求进入决策。③ 通过公开、民主管理和监督检验执行效果，推动问题得到回应。④ 结合老旧小区改造等案例，依次说明议题形成、方案协商和实施监督。","technique":"围绕“形成决策—执行—评估”按过程写。配合实际例子解释参与的作用，别把基层公共决策只归结为一次表决。","marks":[2,3,2,3]},{"id":"fields-51","chapter":"fields","type":"C","topic":"就业与民生","stem":"练习材料：某市发布产业用工信息，向转岗人员提供技能培训，帮助就业困难者寻找合适岗位，还为灵活就业人员提供政策咨询。\n（1）概括材料中推进就业的三类主要措施。（6分）\n（2）说明为什么要把促进高质量充分就业放在保障和改善民生的重要位置。（9分）","answer":"① 本题（1）：发布岗位信息，完善公共就业服务。② 开展技能培训，提高劳动者适应产业变化的能力。③ 提供就业援助和政策咨询，支持重点群体就业。④ 本题（2）：就业是最基本的民生，是劳动者获得收入和参与社会发展的重要途径。⑤ 高质量充分就业有利于改善人岗匹配、增加收入机会并促进发展成果共享。","technique":"第一问按“信息—能力—帮扶”概括，不必逐字抄材料。第二问分别写对个体生活和社会发展的作用。","marks":[2,2,2,5,4]},{"id":"origins-25","chapter":"origins","type":"S","topic":"时代化的着眼点","stem":"理论工作者用新的生产组织和技术条件分析当代劳动问题。此举最直接体现马克思主义哪个方面？","options":["根据时代发展回答新课题","把理论研究限于术语解释","用单一行业结论代替全部分析","让技术完全决定社会制度"],"answer":"A","explanation":"题目把重点放在技术与组织条件的变化，指向时代化。结合现实条件分析有助于保持理论对当代问题的解释力。"},{"id":"origins-26","chapter":"origins","type":"S","topic":"两个结合的共同基础","stem":"讨论“两个结合”时，两个“同”连接的对象不同。二者共有的理论主体是什么？","options":["近代欧洲政治制度","全球市场运营经验","马克思主义基本原理","古代中国礼制"],"answer":"C","explanation":"两个结合都是以马克思主义基本原理为主体。其结合对象各有侧重，记忆时先明确共同项，再分别补全两个对象。"},{"id":"origins-27","chapter":"origins","type":"S","topic":"马克思主义中国化的命题","stem":"1938 年毛泽东在党的六届六中全会上提出了什么重要理论任务？","options":["全面建设社会主义现代化国家","马克思主义的中国化","建立社会主义市场经济体制","提出社会主义初级阶段基本路线"],"answer":"B","explanation":"1938 年在党的六届六中全会上，毛泽东明确提出马克思主义中国化的任务。其他选项分别属于新时代或改革开放以后的理论和政策。"},{"id":"origins-28","chapter":"origins","type":"S","topic":"人民立场与理论创新","stem":"研究公共政策时，先核查居民是否真正得到服务，再比较部门成本。最直接体现了什么价值立场？","options":["以程序是否复杂为唯一判断","以政策投入的高低判断成效","以部门数量为评价基础","把人民利益和实际需要放在重要位置"],"answer":"D","explanation":"价值立场回答工作为了谁。题干把群众实际获得作为考察重点，部门成本可用于进一步比较实施方案。"},{"id":"origins-29","chapter":"origins","type":"S","topic":"中国化时代化的用法","stem":"某个结论直接适用于甲地，在乙地却遇到不同的产业和人口条件。采用这个结论前最合适的做法是什么？","options":["先分析结论成立的条件与乙地实际有何差别","以甲地执行力度推定乙地效果","默认不同地区具备相同条件","只比较两地政策表述是否一致"],"answer":"A","explanation":"先检查理论结论成立的条件，再看如何运用于新情境。这是实事求是在政策分析中的具体运用。"},{"id":"origins-30","chapter":"origins","type":"S","topic":"理论成果与指导行动","stem":"学习马克思主义中国化时代化历程时，哪种记录最有助于理解理论为什么会发展？","options":["只列著作出版年份","把当时的主要问题同理论回应对应起来","只认各时期理论的简称","只按篇幅排列文献"],"answer":"B","explanation":"把历史任务与理论回应放在一起，才能理解理论成果为什么形成以及解决了什么。日期有助于定位，但只背年份难以解释因果。"},{"id":"origins-31","chapter":"origins","type":"M","topic":"第二个结合的实践","stem":"以下哪些做法能说明怎样推进“第二个结合”？","options":["发掘古典文本中有益的治理思想","把所有旧制度原样恢复","结合现代社会条件赋予传统思想新的表达","推动优秀传统文化更好参与当代实践"],"answer":"ACD","explanation":"关键是发掘优秀成分，再进行创造性转化、创新性发展。B 忽略了对具体历史内容的选择，也没有转化。"},{"id":"origins-32","chapter":"origins","type":"M","topic":"理论为什么要发展","stem":"推进马克思主义中国化时代化时，应该关注哪些变化？","options":["中国社会面临的现实问题","世界发展形势与时代条件","新的实践经验和成果","为维持既有结论而任意删改事实"],"answer":"ABC","explanation":"题目考的是理论发展所回应的条件与材料。现实问题、时代变化和实践经验都应纳入分析。"},{"id":"origins-33","chapter":"origins","type":"M","topic":"从实际出发的证据","stem":"评价一项基层公共服务改革能否在其他地区推广，应重点考察哪些证据？","options":["当地人口结构与服务设施","试点实际效果","目标地区的财政、人力等条件","文件篇幅和宣传用语"],"answer":"ABC","explanation":"实际条件、试点结果、移植条件都与能否推广有关。有相似口号，并不代表目标地区拥有同样的实施基础。"},{"id":"origins-34","chapter":"origins","type":"J","topic":"把原理用到新情境","stem":"辨析：“坚持理论指导，就应当每次都照用此前成功的政策措施。”","answer":"① 观点错误。② 理论指导为研究问题提供立场、观点和方法。③ 具体措施受时间、地点和条件限制，应通过调研判断能否借鉴。④ 通过实践检验效果，并据此完善措施。","technique":"题眼是“每次都照用”。先区分理论方法和具体政策，再写调查、选择、试验的顺序。","marks":[1,2,2,2]},{"id":"origins-35","chapter":"origins","type":"Q","topic":"理论成果形成的方法","stem":"简述怎样从中国实践中提炼有解释力的理论认识。","answer":"① 通过调查掌握问题、条件和群众经验。② 运用马克思主义基本立场观点方法分析内在关系与规律。③ 把初步认识放回实践检验，在新反馈中丰富和发展。","technique":"按调查、解释、检验三步答。每步交代产出，避免把“联系实际”反复写成同一句。","marks":[2,3,2]},{"id":"origins-36","chapter":"origins","type":"L","topic":"两个结合的作用","stem":"论述“两个结合”为什么有助于推进马克思主义中国化时代化。","answer":"① 中国具体实际提供理论创新要解决的问题和检验依据。② 中华优秀传统文化提供可以通过现代转化利用的思想资源。③ 把基本原理运用于实际并推动传统文化创新发展，可以形成有解释力又便于理解的理论表达。④ 可用民生治理、诚信实践等例子说明原理、文化和行动怎样联系。","technique":"分别展开两个结合，再说共同作用。举例时最好用同一个问题说明理论指导、文化资源和现实做法。","marks":[3,3,2,2]},{"id":"mao-42","chapter":"mao","type":"S","topic":"半殖民地半封建社会","stem":"理解中国近代革命的对象和任务，首先要认清什么？","options":["世界市场的商品结构","近代中国社会的基本国情","国际组织成员资格","民族工业的某一具体部门"],"answer":"B","explanation":"半殖民地半封建的社会性质是认识近代中国革命问题的出发点。由基本国情才能进一步分析主要矛盾、革命对象和任务。"},{"id":"mao-43","chapter":"mao","type":"S","topic":"革命的根本任务","stem":"新民主主义革命要完成的基本政治任务最接近哪一项？","options":["建立并完善社会主义市场经济体制","通过工业化直接实现现代化强国","完成反帝反封建任务并取得民族独立、人民解放","把提高农业单产作为唯一目标"],"answer":"C","explanation":"新民主主义革命的目标包括民族独立、人民解放。题干强调政治任务，工业化和社会主义现代化属于后续建设阶段。"},{"id":"mao-44","chapter":"mao","type":"S","topic":"民族资产阶级的两面性","stem":"关于民族资产阶级在新民主主义革命中的政治态度，哪项概括较准确？","options":["一方面有革命要求，另一方面具有软弱性和妥协性","始终是革命的领导力量","没有受到帝国主义和封建主义压迫","同官僚资产阶级的历史地位完全等同"],"answer":"A","explanation":"民族资产阶级受压迫而有参加革命的可能，同时受自身经济政治条件制约，有妥协倾向。要同时掌握两面性。"},{"id":"mao-45","chapter":"mao","type":"S","topic":"革命实践的转移","stem":"理解井冈山革命根据地的历史意义时，以下哪条线索最贴近考点？","options":["率先推动全行业公私合营","完成社会主义工业化计划","建立社会主义市场经济改革试验区","探索把革命工作重心转向农村、建立根据地的道路"],"answer":"D","explanation":"井冈山实践为探索符合中国实际的革命道路提供经验。全行业公私合营、工业化计划和市场改革分别属于新中国成立后不同时期。"},{"id":"mao-46","chapter":"mao","type":"S","topic":"新民主主义文化纲领","stem":"新民主主义文化的基本特征是什么？","options":["民族的、科学的、大众的","民族的、封闭的、行政的","传统的、精英的、地区的","地方的、商业的、个人的"],"answer":"A","explanation":"完整表述是民族的、科学的、大众的文化。三个形容词分别对应民族形式、科学内容与为大众服务。"},{"id":"mao-47","chapter":"mao","type":"S","topic":"理论形成时期","stem":"中国革命新道路的开辟和农村革命根据地实践，主要推动毛泽东思想进入哪个发展阶段？","options":["开始形成的时期","确立为党的指导思想之后才开始产生","社会主义建设初步探索成熟时期","改革开放理论体系形成时期"],"answer":"A","explanation":"土地革命战争前中期形成红色政权、农村包围城市等重要认识，标志着毛泽东思想开始形成。遵义会议后到抗战时期进一步成熟。"},{"id":"mao-48","chapter":"mao","type":"S","topic":"人民民主专政","stem":"新民主主义革命胜利后建立的新国家，其国体是下列哪项？","options":["议会君主制","封建地主阶级专政","人民民主专政","企业联合自治"],"answer":"C","explanation":"中华人民共和国成立时建立了人民民主专政国家。应区分国体与政体，人民代表大会制度是我国的根本政治制度。"},{"id":"mao-49","chapter":"mao","type":"S","topic":"过渡时期总路线的主体","stem":"“一化三改”中，哪一项常被概括为主体？","options":["对个体手工业的改造","社会主义工业化","对资本主义工商业的改造","对个体农业的改造"],"answer":"B","explanation":"“一化”为主体，“三改”为两翼。主体是社会主义工业化，三项改造为工业化发展提供相应制度条件。"},{"id":"mao-50","chapter":"mao","type":"S","topic":"国家资本主义改造形式","stem":"在对资本主义工商业的社会主义改造中，哪种形式体现公私双方共同经营的过渡安排？","options":["人民公社","高级农业生产合作社","没收封建土地","公私合营"],"answer":"D","explanation":"公私合营是较高级形式的国家资本主义。人民公社和农业合作社属于农村组织形式，不能与工商业改造混淆。"},{"id":"mao-51","chapter":"mao","type":"S","topic":"过渡时期的所有制变化","stem":"农业高级合作社的普遍发展，主要体现了哪一种方向？","options":["从个体经营逐步走向社会主义集体经营","以个体所有制取代集体所有制","把农业合作改为资本主义企业","把农业生产完全取消"],"answer":"A","explanation":"农业社会主义改造是对个体农业生产关系的变革。高级社具有社会主义集体经济性质。"},{"id":"mao-52","chapter":"mao","type":"S","topic":"社会矛盾分析","stem":"关于社会主义社会基本矛盾，哪一组关系表述正确？","options":["供给与需求、出口与进口","生产力和生产关系、经济基础和上层建筑","轻工业和重工业、农业与工业","中央和地方、沿海和内地"],"answer":"B","explanation":"两对基本矛盾是生产力与生产关系、经济基础与上层建筑。其他关系可以是建设中要处理的具体问题。"},{"id":"mao-53","chapter":"mao","type":"S","topic":"社会主义条件下的矛盾性质","stem":"关于社会主义社会的基本矛盾，毛泽东强调一般可以怎样处理？","options":["靠取消生产力发展解决","靠回到旧制度解决","通过社会主义制度本身不断调整和完善来解决","只有改变社会制度才能解决"],"answer":"C","explanation":"社会主义社会基本矛盾的性质和旧社会不同，可以通过社会主义制度自身解决。要把基本矛盾的存在与处理方式分开。"},{"id":"mao-54","chapter":"mao","type":"S","topic":"党的建设三大作风","stem":"毛泽东在党的七大概括的党的优良作风中，哪项与自我反省、相互帮助改进直接相关？","options":["自力更生","公私合营","统筹兼顾","批评与自我批评"],"answer":"D","explanation":"三大优良作风是理论联系实际、密切联系群众、批评与自我批评。看到相互帮助和自我反省，应对应第三项。"},{"id":"mao-55","chapter":"mao","type":"M","topic":"新民主主义政治纲领","stem":"下列哪些内容可以用来理解新民主主义政治纲领？","options":["推翻帝国主义和封建主义的统治","建立无产阶级领导的国家政权","建立各革命阶级联合专政的民主共和国","由官僚资产阶级独占国家权力"],"answer":"ABC","explanation":"政治纲领包括推翻旧统治并建立无产阶级领导、各革命阶级联合专政的民主共和国。D 颠倒了领导力量和革命对象。"},{"id":"mao-56","chapter":"mao","type":"M","topic":"工商业改造的辨析","stem":"下列关于资本主义工商业社会主义改造的说法，哪些正确？","options":["采取和平赎买政策","利用多种国家资本主义形式逐步改造","照搬农业合作社转化步骤","通过公私合营推进过渡"],"answer":"ABD","explanation":"资本主义工商业主要通过国家资本主义形式迈向社会主义，包含公私合营等环节。农业合作化有自己的对象和步骤。"},{"id":"mao-57","chapter":"mao","type":"M","topic":"活的灵魂的应用","stem":"分别用实践调查、征集群众意见、依据自身力量选择方案，体现哪些原则？","options":["实事求是","群众路线","独立自主","照抄固定经验"],"answer":"ABC","explanation":"三项材料线索依次对应实事求是、群众路线、独立自主。D 与结合实际、自主探索的要求不符。"},{"id":"mao-58","chapter":"mao","type":"M","topic":"国家工业化的探索","stem":"在探索适合中国情况的工业化道路时，以下哪些问题值得统筹？","options":["农、轻、重各部门的合理关系","沿海工业与内地工业的发展条件","中央与地方的积极性","只依据某一行业的产量安排全部资源"],"answer":"ABC","explanation":"工业建设涉及产业比例、地区布局和管理体制。统筹不同方面有利于调动积极因素，D 的单一指标无法反映整体需要。"},{"id":"mao-59","chapter":"mao","type":"J","topic":"革命阶段的关系","stem":"辨析：“既然民主革命要过渡到社会主义革命，就可以跳过反帝反封建的民主革命任务。”","answer":"① 观点错误。② 在中国近代基本国情下，反帝反封建是当时需要完成的任务。③ 民主革命是社会主义革命的必要准备。④ 社会主义革命是民主革命的必然趋势，二者要依历史条件依次展开。","technique":"把“任务”“准备”“趋势”逐项写清。用前阶段解决哪些问题解释为什么不能跳过它。","marks":[1,2,2,2]},{"id":"mao-60","chapter":"mao","type":"J","topic":"改造方式与经济对象","stem":"辨析：“既然农业和资本主义工商业都要改造，它们应当采用同一种组织形式。”","answer":"① 观点错误。② 改造方向一致，但生产组织、所有制条件与需要解决的问题不同。③ 农业主要走合作化道路。④ 资本主义工商业采取和平赎买，经过国家资本主义等形式逐步改造。","technique":"先写相同目标，再按农业、工商业各写一路。把“国家资本主义”和“合作化”放在正确对象下面。","marks":[1,2,2,2]},{"id":"mao-61","chapter":"mao","type":"Q","topic":"农业合作化的三个步骤","stem":"简述我国对个体农业社会主义改造的三个步骤及其性质。","answer":"① 互助组，带有社会主义萌芽性质。② 初级农业生产合作社，具有半社会主义性质。③ 高级农业生产合作社，具有社会主义性质。","technique":"按“组织名称＋性质”的格式逐点写，一边核对由互助到合作的顺序，一边防止初级社和高级社写反。","marks":[2,2,3]},{"id":"mao-62","chapter":"mao","type":"Q","topic":"社会主义社会矛盾处理","stem":"简述为什么要把正确处理人民内部矛盾作为国家政治生活的主题，并说明通常采用的方法。","answer":"① 社会主义社会仍然存在不同性质的矛盾。② 人民内部矛盾具有广泛性，正确处理有利于团结群众和推进建设。③ 对思想认识分歧，采用民主、说服教育和团结—批评—团结的方法。","technique":"题目含“为什么”和“怎么做”。第一部分先写矛盾性质，第二部分给出相应方法，别把处理不同性质矛盾的方式混在一起。","marks":[2,2,3]},{"id":"mao-63","chapter":"mao","type":"C","topic":"改造与工业化并举","stem":"练习材料：新中国成立初期，某地一面建设机械厂，一面引导农户组成互助组、手工业者参加合作组织。同时，当地工商企业试行公私合营。\n（1）指出材料中体现的“一化三改”。（6分）\n（2）说明这几项工作为何能够相互促进。（9分）","answer":"① （1）建设机械厂体现社会主义工业化。② 农业和手工业组织合作、资本主义工商业公私合营对应三大改造。③ （2）工业化为改造和农业、手工业技术提升提供物质条件。④ 改造通过调整生产关系整合生产资源、适应建设需要。⑤ 工业化和改造并举，使生产力发展与生产关系调整相衔接。","technique":"第一问用材料中的四种做法逐一配对。第二问至少写清两个方向的作用，最后概括并举的意义。","marks":[2,4,3,3,3]},{"id":"system-32","chapter":"system","type":"S","topic":"中国特色社会主义命题","stem":"邓小平在哪次党的全国代表大会开幕词中提出走自己的道路、建设有中国特色的社会主义？","options":["党的十一大","党的十二大","党的十三大","党的十四大"],"answer":"B","explanation":"党的十二大于 1982 年召开。党的十三大侧重系统阐述社会主义初级阶段理论，党的十四大明确社会主义市场经济体制的改革目标。"},{"id":"system-33","chapter":"system","type":"S","topic":"社会主义根本任务","stem":"邓小平理论关于社会主义根本任务的论断，最贴近下列哪一项？","options":["解放和发展生产力","追求地区之间待遇完全一致","用同一种所有制形式覆盖所有行业","恢复改革前每项管理办法"],"answer":"A","explanation":"生产力发展决定发展的物质基础。要把“根本任务”与“最终目标”的共同富裕分开理解。"},{"id":"system-34","chapter":"system","type":"S","topic":"改革开放的意义","stem":"为什么说改革是解放生产力？","options":["能够自动消除所有经济波动","可以取消发展所需的一切制度","能够调整束缚生产力发展的体制机制","使资源分配与生产活动无关"],"answer":"C","explanation":"改革可以改变不适应生产力发展的具体体制机制，使人才、资源等得到更有效利用。题目问的是改革作用的主要机制。"},{"id":"system-35","chapter":"system","type":"S","topic":"对外开放与自主发展","stem":"某地引进国外设备后，组织技术人员改进工艺、培养本地供应商。哪一项最接近对这个案例的理解？","options":["引进后可完全依赖外方维护","引进和消化吸收有利于增强自主发展能力","开放效果只取决于进口设备价格","开展开放合作后可以放弃本地人才培养"],"answer":"B","explanation":"开放创造学习和合作机会，消化吸收与再创新把外来资源转化为自身能力。题干里的工艺改进和本地配套是关键证据。"},{"id":"system-36","chapter":"system","type":"S","topic":"社会主义初级阶段的长期性","stem":"为什么应把社会主义初级阶段理解为一个长期历史过程？","options":["社会主义建设过程中不能改变具体体制","我国已具备发达国家全部发展条件","它可以由某个地区经济速度单独决定","发展生产力和实现现代化需要较长时间"],"answer":"D","explanation":"初级阶段反映进入社会主义后生产力发展程度和现代化任务。少数区域先进或者单一指标变化不足以判定全国历史阶段改变。"},{"id":"system-37","chapter":"system","type":"S","topic":"基本经济制度的形成","stem":"社会主义初级阶段所有制结构的概括是什么？","options":["公有制为主体、多种所有制经济共同发展","多种所有制经济完全平均分配资源","任何行业都由同一种所有制经营","非公有制经济为主体、每种公有制自行退出"],"answer":"A","explanation":"公有制为主体、多种所有制经济共同发展是我国社会主义基本经济制度的一个重要组成部分。还应区别分配制度和社会主义市场经济体制。"},{"id":"system-38","chapter":"system","type":"S","topic":"社会主义本质的目标逻辑","stem":"理顺社会主义本质的完整表述时，解放和发展生产力主要为实现什么目标提供基础？","options":["所有行业维持原有生产方式","长期扩大地区发展差距","最终达到共同富裕","用行政手段统一生产规模"],"answer":"C","explanation":"生产力提供物质基础，消灭剥削、消除两极分化规定社会发展的目标方向，最终达到共同富裕。"},{"id":"system-39","chapter":"system","type":"S","topic":"市场经济形成的历史脉络","stem":"下列按时间先后排列正确的是哪项？","options":["党的十四大提出市场经济目标 → 党的十三大阐述初级阶段理论 → 十一届三中全会作出改革决策","十一届三中全会作出改革决策 → 党的十三大系统阐述初级阶段理论 → 党的十四大提出市场经济目标","十三大系统阐述初级阶段理论 → 十一届三中全会作出改革决策 → 十四大提出市场经济目标","党的十四大提出市场经济目标 → 十一届三中全会作出改革决策 → 十三大阐述初级阶段理论"],"answer":"B","explanation":"三件事分别发生在 1978、1987、1992 年。先定位改革起点，再区分十三大与十四大的理论和制度议题。"},{"id":"system-40","chapter":"system","type":"S","topic":"三个代表的基本定位","stem":"“代表中国最广大人民的根本利益”主要回答党应始终站在谁的立场上？","options":["部分行业的短期利益立场","某些企业管理者立场","少数先富地区的局部立场","最广大人民的利益立场"],"answer":"D","explanation":"题中“最广大”“根本”决定选项范围。它强调党要服务最广大人民的根本利益，并与立党为公、执政为民联系起来。"},{"id":"system-41","chapter":"system","type":"S","topic":"科学发展观的第一要义","stem":"在科学发展观的几个层次中，“发展”处于什么位置？","options":["第一要义","核心立场","基本要求","根本方法"],"answer":"A","explanation":"第一要义是发展，核心立场是以人为本。基本要求是全面协调可持续，根本方法是统筹兼顾。"},{"id":"system-42","chapter":"system","type":"S","topic":"五个统筹的含义","stem":"在科学发展观相关内容中，改善跨区域基础设施与公共服务衔接，最直接对应哪项统筹？","options":["统筹人与自然和谐发展","统筹区域发展","统筹国内发展和对外开放","统筹经济社会发展中的文化事业"],"answer":"B","explanation":"材料强调跨区域差异与衔接，直接对应区域发展。答题先抓题干中的关系双方。"},{"id":"system-43","chapter":"system","type":"M","topic":"四项基本原则的内容","stem":"以下哪些属于四项基本原则？","options":["坚持社会主义道路","坚持人民民主专政","坚持中国共产党领导","坚持马克思列宁主义、毛泽东思想"],"answer":"ABCD","explanation":"四项均为基本原则。注意“坚持改革开放”与四项基本原则共同构成两个基本点，分类不同。"},{"id":"system-44","chapter":"system","type":"M","topic":"对外开放的作用","stem":"正确理解对外开放与现代化建设的关系，哪些说法合理？","options":["能够促进资本、技术和管理经验交流","需要提高自主创新和消化吸收能力","必须根据本国发展需要选择合作方式","所有领域都可放弃自身人才培养"],"answer":"ABC","explanation":"开放可以拓展资源与经验来源，选择和吸收能力关系到发展效果。自身人才培养能提高运用开放成果的能力。"},{"id":"system-45","chapter":"system","type":"M","topic":"统筹兼顾的做法","stem":"以下哪些做法体现统筹兼顾？","options":["兼顾城乡居民的基本公共服务","根据经济和生态约束协调产业发展","同时考虑直接解决问题与长期风险","以一个地区的短期增速作为全部评价依据"],"answer":"ABC","explanation":"统筹兼顾要求分析多方面关系，权衡条件、目标和时间。A、B、C 都考虑了相互影响的因素。"},{"id":"system-46","chapter":"system","type":"M","topic":"中国特色社会主义理论的历史定位","stem":"以下哪些概括与中国特色社会主义理论体系的发展进程相符？","options":["邓小平理论回答社会主义本质和建设道路等问题","“三个代表”重要思想深化对党的建设的认识","科学发展观回答发展目标、发展方式等问题","上述思想都产生于新民主主义革命时期"],"answer":"ABC","explanation":"前三项的题目定位分别指向社会主义、党的建设和发展。它们产生于改革开放和现代化建设的不同阶段。"},{"id":"system-47","chapter":"system","type":"J","topic":"社会主义初级阶段与改革","stem":"辨析：“只要社会主义基本制度确立，具体经济体制就不应再调整。”","answer":"① 观点错误。② 社会主义基本制度规定根本方向。③ 具体经济体制应适应生产力水平和发展要求。④ 改革通过调整束缚生产力的机制，促进社会主义制度自我完善和发展。","technique":"先划出“基本制度”“具体经济体制”两个对象。分别解释作用，再写为什么改革与坚持基本制度能够统一。","marks":[1,2,2,2]},{"id":"system-48","chapter":"system","type":"Q","topic":"中国特色社会主义理论体系的发展脉络","stem":"按形成先后简述邓小平理论、“三个代表”重要思想、科学发展观分别回应的主要问题。","answer":"① 邓小平理论着重回答什么是社会主义、怎样建设社会主义。② “三个代表”重要思想进一步回答建设什么样的党、怎样建设党。③ 科学发展观回答实现什么样的发展、怎样发展。","technique":"题目要求“按先后”，依次写理论名称和对应问题。每一点尽量写出前后两问，别只写一个主题词。","marks":[2,2,3]},{"id":"system-49","chapter":"system","type":"C","topic":"改革与人民生活","stem":"练习材料：某地放宽小微经营主体准入，组织职业培训，同时完善劳动者社保服务。改革试行后，企业数量增加，部分劳动者通过培训获得更稳定岗位。\n（1）怎样用“三个有利于”分析这项改革？（9分）\n（2）如何理解材料中的制度改革与改善人民生活的关系？（6分）","answer":"① （1）便利准入、改进技术和服务有助于发展社会生产力。② 产业活力和稳定就业可以积累现代化建设所需经济与人力能力，促进综合国力。③ 劳动者通过培训取得收入机会和保障，有利于提高生活水平。④ （2）具体制度改革为发展释放动力。⑤ 就业、收入和社会保障把发展成果落实到生活改善。","technique":"第一问先列标准，再对应材料证据，综合国力这一点可用“长期积累”的逻辑。第二问突出从制度变化到民生效果的过程。","marks":[3,3,3,3,3]},{"id":"modern-43","chapter":"modern","type":"S","topic":"新时代的新使命","stem":"进入全面建设社会主义现代化国家新征程后，中国共产党的中心任务表述与下列哪项最一致？","options":["团结带领全国各族人民全面建成社会主义现代化强国、实现第二个百年奋斗目标","重新完成社会主义三大改造","仅以扩大外贸规模实现现代化","把达到温饱水平设为最终目标"],"answer":"A","explanation":"在新时代新征程上要以中国式现代化全面推进中华民族伟大复兴。第二个百年奋斗目标面向建成社会主义现代化强国。"},{"id":"modern-44","chapter":"modern","type":"S","topic":"两个维护","stem":"“两个维护”中的其中一项是什么？","options":["维护已有地方管理做法","维护以某个行业为中心的特殊政策","坚决维护党中央权威和集中统一领导","维护建设规模方面的既有排名"],"answer":"C","explanation":"“两个维护”包括坚决维护习近平总书记党中央的核心、全党的核心地位，以及坚决维护党中央权威和集中统一领导。"},{"id":"modern-45","chapter":"modern","type":"S","topic":"四个自信","stem":"坚定中国特色社会主义“四个自信”的完整表述是哪项？","options":["理论自信、市场自信、治理自信、科技自信","道路自信、理论自信、制度自信、文化自信","道路自信、发展自信、贸易自信、资源自信","党史自信、文化自信、法治自信、人才自信"],"answer":"B","explanation":"四项是道路、理论、制度和文化自信。常见错项用具体工作领域替换其中一个名称。"},{"id":"modern-46","chapter":"modern","type":"S","topic":"中国式现代化与人的发展","stem":"某地将公共阅读、文化活动和文体设施纳入发展项目考核。题目问现代化的中国特色，最贴近哪一项？","options":["人口规模巨大的现代化","走和平发展道路的现代化","人与自然和谐共生的现代化","物质文明和精神文明相协调的现代化"],"answer":"D","explanation":"公共文化发展对应精神生活，同时纳入经济社会发展考核体现协调推进。题目不只问公共设施投入。"},{"id":"modern-47","chapter":"modern","type":"S","topic":"中国式现代化的绿色要求","stem":"城市更新中保留连片湿地、恢复生态廊道，并利用公共步道改善居民生活。首先对应中国式现代化哪一项中国特色？","options":["人与自然和谐共生","人口规模巨大","走和平发展道路","国家制度形式多样"],"answer":"A","explanation":"湿地和生态廊道改善人与生存环境的关系；居民的休闲需求与生态保护都得到考虑。"},{"id":"modern-48","chapter":"modern","type":"S","topic":"和平发展的现代化","stem":"建设现代化过程中积极参与国际减贫交流、尊重不同国家自主选择发展道路，最直接体现哪一项中国特色？","options":["人口规模巨大","走和平发展道路","发展区域逐步均衡","物质文明和精神文明相协调"],"answer":"B","explanation":"交流合作、尊重各国发展选择体现通过和平、合作方式开展现代化。判断的线索是题干中的国际交往方式。"},{"id":"modern-49","chapter":"modern","type":"S","topic":"发展质量和发展数量","stem":"下列做法最贴近高质量发展要求的是哪一项？","options":["持续扩大低效率产能以维持总量","让投资品种越多越好，不做成效评估","提升工艺和产品可靠性，同时保持合理生产规模","忽略市场需求，按投入金额计算效益"],"answer":"C","explanation":"高质量发展强调质的有效提升和量的合理增长。产品可靠性和工艺改进体现质量，合理规模考虑数量方面的约束。"},{"id":"modern-50","chapter":"modern","type":"S","topic":"扩大内需与供给","stem":"构建新发展格局中，如何理解扩大内需与供给侧结构性改革的配合？","options":["只扩大消费，供给结构无需调整","只改造供给，需求变化无需研究","用出口完全替代国内消费需求","将扩大内需战略同深化供给侧结构性改革有机结合"],"answer":"D","explanation":"需求牵引供给，供给也可创造新的有效需求。畅通经济循环要在两端形成更高水平动态平衡。"},{"id":"modern-51","chapter":"modern","type":"S","topic":"实体经济","stem":"推进现代化产业体系建设时，发展经济的着力点应放在哪里？","options":["实体经济","单一虚拟交易指标","所有部门同步提高债务水平","把短期资金流动作为唯一动力"],"answer":"A","explanation":"建设现代化产业体系要坚持把发展经济的着力点放在实体经济上。金融和数字技术可以服务实体经济。"},{"id":"modern-52","chapter":"modern","type":"S","topic":"问题导向与系统观念","stem":"整治同一流域的水质问题时，联动农业排放、工业排放、湿地补水等工作。相较于只排查单个问题，这种联动最直接体现什么？","options":["守正创新","系统观念","人民至上","胸怀天下"],"answer":"B","explanation":"“联动”是识别系统观念的关键词，表示从关联和整体出发处理多个环节。单纯排查污染源更偏向找出问题。"},{"id":"modern-53","chapter":"modern","type":"S","topic":"发展成果共享","stem":"降低城乡义务教育资源差距、增加学位供给，最能体现新发展理念中解决公平正义问题的哪一项？","options":["开放","创新","共享","绿色"],"answer":"C","explanation":"共享强调发展成果更多更公平惠及人民。题干虽有城乡协调因素，但明确限定公平正义，最直接选共享。"},{"id":"modern-54","chapter":"modern","type":"S","topic":"开放发展","stem":"下列哪个行动最直接体现新发展理念中的“开放”？","options":["举办社区需求协商会议","将传统钢铁生产改用低碳工艺","增加城乡困难家庭补助","通过规则对接便利国内外贸易投资"],"answer":"D","explanation":"开放着重解决发展内外联动问题。判断这类题先确定题干说的是国际国内联动，还是质量、环境和公平。"},{"id":"modern-55","chapter":"modern","type":"S","topic":"新质生产力的判断指标","stem":"新质生产力以什么显著特征反映整体效率提升？","options":["全要素生产率大幅提升","固定岗位数量大幅减少","所有企业使用同一种设备","产品单价持续提高"],"answer":"A","explanation":"新质生产力以全要素生产率大幅提升为核心标志。效率提升涉及技术、要素配置和产业升级，不能等同于某一个数量变化。"},{"id":"modern-56","chapter":"modern","type":"S","topic":"推进中国式现代化的条件","stem":"某产业规划从现有技术基础、人才结构和资源禀赋出发确定优先项目。最直接体现怎样的工作思路？","options":["先比较地区口号再设置目标","结合实际、因地制宜","以行政区划顺序代替产业条件","照搬外地产业清单"],"answer":"B","explanation":"因地制宜要求用自身的资源、产业和创新条件决定路径。同一个目标可以通过适应不同条件的多种办法实现。"},{"id":"modern-57","chapter":"modern","type":"M","topic":"中国式现代化的五个中国特色","stem":"下列哪些属于中国式现代化五个中国特色？","options":["人口规模巨大的现代化","全体人民共同富裕的现代化","物质文明和精神文明相协调的现代化","完全依赖单一出口行业的现代化"],"answer":"ABC","explanation":"其他两项是人与自然和谐共生、走和平发展道路。D 是一种狭窄的发展依赖，不能成为中国特色。"},{"id":"modern-58","chapter":"modern","type":"M","topic":"坚持问题导向","stem":"一项供给改革要体现问题导向，哪些步骤合理？","options":["发现引发群众不满和效率低下的具体环节","根据原因提出针对性办法","试行后根据问题是否缓解调整工作","先设定一个结论再避开相反证据"],"answer":"ABC","explanation":"发现问题、分析原因、提出对策和反馈修正是问题导向的实践链条。先定结论会导致对症结的判断失真。"},{"id":"modern-59","chapter":"modern","type":"M","topic":"加快构建新发展格局","stem":"哪些措施有利于促进国内国际双循环相互促进？","options":["提升国内供给体系质量","培育强大国内市场","推进高水平对外开放","长期切断国际经贸联系"],"answer":"ABC","explanation":"国内供需、国际合作都要有较高水平的支撑。切断联系会削弱两个循环的互动。"},{"id":"modern-60","chapter":"modern","type":"M","topic":"四个全面的构成","stem":"下列哪些属于新时代“四个全面”战略布局？","options":["全面建设社会主义现代化国家","全面深化改革","全面依法治国","全面从严治党"],"answer":"ABCD","explanation":"这四项是完整表述。全面建成小康社会是已经实现的历史目标，可用来区分“四个全面”在不同时期的第一项。"},{"id":"modern-61","chapter":"modern","type":"M","topic":"推进共同富裕的条件","stem":"以下哪些做法有助于发展中逐步促进全体人民共同富裕？","options":["支持通过劳动和创业增收","健全收入分配与社会保障制度","促进基本公共服务均等化","强制所有人同时达到完全相同的收入"],"answer":"ABC","explanation":"共同富裕要靠发展创造条件，也要靠合理分配和公共服务提升公平。D 把过程性和合理差别忽略了。"},{"id":"modern-62","chapter":"modern","type":"M","topic":"两个确立的表述","stem":"下列选项哪些属于“两个确立”的完整内容？","options":["确立习近平同志党中央的核心、全党的核心地位","确立习近平新时代中国特色社会主义思想的指导地位","确立社会主义市场经济体制的改革目标","确立城市发展规模的统一标准"],"answer":"AB","explanation":"两个确立分别指核心地位与科学思想的指导地位。C 与党的十四大提出的改革目标相关。"},{"id":"modern-63","chapter":"modern","type":"J","topic":"绿色发展和经济发展","stem":"辨析：“绿色发展只涉及生态部门，经济工作无需考虑绿色要求。”","answer":"① 观点错误。② 绿色是新发展理念的组成部分，强调人与自然和谐共生。③ 节能减排、提高资源利用效率同时关系产业效益、生活质量和可持续性。④ 应把绿色原则贯穿生产、生活、治理各环节。","technique":"把“只涉及”作为判断点。举一个生产环节例子说明资源节约如何影响成本和长远发展，再收束到绿色转型。","marks":[1,2,2,2]},{"id":"modern-64","chapter":"modern","type":"Q","topic":"新发展理念五项及对应问题","stem":"简述新发展理念的五项内容，并分别指出它们主要解决什么问题。","answer":"① 创新解决发展动力问题。② 协调解决发展不平衡问题。③ 绿色解决人与自然和谐问题。④ 开放解决发展内外联动问题。⑤ 共享解决社会公平正义问题。","technique":"按五行一一配对。容易串的是“开放—联动”和“共享—公平”，检查时优先核对这两组。","marks":[2,2,1,1,1]},{"id":"modern-65","chapter":"modern","type":"L","topic":"人民立场与现代化建设","stem":"论述坚持以人民为中心怎样贯穿现代化建设全过程。","answer":"① 将人民对美好生活的需要作为确定发展目标和政策优先序的依据。② 尊重群众主体地位，组织群众参与建设和治理。③ 让发展成果更多更公平惠及全体人民，推动共同富裕。④ 通过基层调查、公开协商和结果评价，把人民需要、参与与共享落实到具体机制。","technique":"用“为了谁—依靠谁—成果由谁共享”展开。每点给一个机制或行动，最后用同一案例串联。","marks":[2,3,3,2]},{"id":"modern-66","chapter":"modern","type":"C","topic":"中国式现代化的基层实践","stem":"练习材料：某地完善失业培训与岗位对接，增建城乡公共图书室，修复河道湿地，并邀请居民协商管护方案。\n（1）前三项行动分别体现中国式现代化的哪些中国特色？（6分）\n（2）结合材料说明怎样做到发展为了人民、依靠人民、成果由人民共享。（9分）","answer":"① （1）就业服务拓展增收机会，体现共同富裕。② 公共图书室改善精神生活，体现物质文明和精神文明协调。③ 湿地修复体现人与自然和谐共生。④ （2）面向就业和文化需求确定项目属于发展为了人民，邀请居民协商体现依靠人民。⑤ 让城乡居民获得更可及的就业、文化和生态服务，体现发展成果共享。","technique":"第一问按事实逐条定位关键词。第二问写立场、主体、成果三项，记得用“居民协商”解释哪一项体现依靠人民。","marks":[2,2,2,5,4]},{"id":"fields-52","chapter":"fields","type":"S","topic":"改革与制度建设","stem":"一地将验证有效的改革做法形成规章、明确部门责任并建立评估机制。下一步着重解决的是哪类问题？","options":["把试点经验转化为可持续的制度安排","增加改革项目的名称数量","只按启动速度评价改革","用评估取代全部改革实践"],"answer":"A","explanation":"试点发现办法，制度把责任和程序固定下来，评估促进改进。题干重点是把有效经验形成制度。"},{"id":"fields-53","chapter":"fields","type":"S","topic":"进一步全面深化改革","stem":"2024 年党的二十届三中全会提出，进一步全面深化改革要以什么为牵引？","options":["文化体制改革","经济体制改革","基层机构设置调整","外交机制改革"],"answer":"B","explanation":"要发挥经济体制改革牵引作用，同时推动各领域改革形成协同。题目问具体牵引领域，不是说改革只做经济工作。"},{"id":"fields-54","chapter":"fields","type":"S","topic":"统一大市场","stem":"两个省份取消对外地企业设置的额外准入门槛并统一办理标准。最直接服务于哪项任务？","options":["扩大部门审批权限","支持各地实行互不衔接的市场规则","建设全国统一大市场","用地方市场替代跨区域交易"],"answer":"C","explanation":"取消地方保护、推动规则衔接是统一大市场的具体做法，有助于要素和商品跨区域流动。"},{"id":"fields-55","chapter":"fields","type":"S","topic":"高水平对外开放","stem":"跨境服务贸易试点完善准入规则并加强合规监管。哪项理解较准确？","options":["开放必须等于取消监管","只要增加出口数量就完成改革","有监管就无法提升对外开放水平","在规则衔接和有效监管中推进高水平开放"],"answer":"D","explanation":"开放与治理可以同时推进。规则衔接可以改善市场预期，监管提供安全和公平竞争保障。"},{"id":"fields-56","chapter":"fields","type":"S","topic":"教育的根本任务","stem":"我国教育工作的根本任务是什么？","options":["立德树人","建设更多学校场馆","只提高考试升学率","使课程全部服务于短期岗位"],"answer":"A","explanation":"立德树人着重回答培养什么人、怎样培养人、为谁培养人。设施、课程和评价是服务于育人目标的具体环节。"},{"id":"fields-57","chapter":"fields","type":"S","topic":"科技创新的战略支撑","stem":"面向关键技术薄弱环节，推动国家实验室、高校和企业分工合作。最直接服务哪项战略目标？","options":["以引进替代国内研究","推进高水平科技自立自强","让所有主体使用同一研究方法","把成果数量作为科研的唯一标准"],"answer":"B","explanation":"多主体协作可以持续推进基础研究、关键技术攻关和成果转化，有利于提升自主创新能力。"},{"id":"fields-58","chapter":"fields","type":"S","topic":"人才培养与使用","stem":"企业发现部分生产岗位因新工艺出现技术人才不足，与职业院校调整课程并开设师徒实训。材料最直接说明哪项措施？","options":["脱离实际岗位独立制定培养目标","压缩在岗人才培养","将产业需要与职业教育衔接","让同一课程长期适用于所有岗位"],"answer":"C","explanation":"材料强调根据技术和岗位需求调整培养，体现职业教育与产业协同、产教融合。"},{"id":"fields-59","chapter":"fields","type":"S","topic":"政治制度和民主渠道","stem":"居民委员会组织居民对社区服务事项进行议事、协调和监督，主要属于哪种制度实践？","options":["人民代表大会制度中的立法程序","行政诉讼程序","民族区域自治制度中的自治立法","基层群众自治"],"answer":"D","explanation":"居民委员会是基层群众性自治组织。居民依法参与相关公共事务有利于发展基层民主。"},{"id":"fields-60","chapter":"fields","type":"S","topic":"协商民主","stem":"在重大公共建设方案作出决定前，组织不同利益相关方充分讨论并吸收意见。最直接体现哪项民主形式？","options":["民主协商","民主选举","民主监督中的事后审计","行政复议"],"answer":"A","explanation":"“决定前充分讨论”是识别民主协商的关键。事后审计更多体现监督，程序阶段不同。"},{"id":"fields-61","chapter":"fields","type":"S","topic":"党的领导人民当家作主依法治国","stem":"发展社会主义民主政治，要坚持哪三方面有机统一？","options":["制度创新、经济增长、社会保障","党的领导、人民当家作主、依法治国","基层管理、司法判决、部门考核","发展速度、国家安全、市场运行"],"answer":"B","explanation":"党的领导是根本保证，人民当家作主是本质和核心，依法治国是基本方式。三者统一于我国社会主义民主政治实践。"},{"id":"fields-62","chapter":"fields","type":"S","topic":"依法治国的重点任务","stem":"在法治国家、法治政府、法治社会一体建设中，哪一项是全面依法治国的重点任务和主体工程？","options":["建设行业协会","建设面向市场的公共服务机构","法治政府建设","开展个别法律宣传活动"],"answer":"C","explanation":"法治政府建设是重点任务和主体工程，重点在行政机关依法履职。三者一体建设的表述与其侧重点可以同时成立。"},{"id":"fields-63","chapter":"fields","type":"S","topic":"宪法与治国理政","stem":"全面推进依法治国，首先要坚持什么？","options":["以行政指令替代法律","以地方规章为最高依据","通过政策口号统一所有法律程序","依宪治国"],"answer":"D","explanation":"坚持依法治国首先要坚持依宪治国，坚持依法执政首先要坚持依宪执政。宪法具有最高法律效力。"},{"id":"fields-64","chapter":"fields","type":"S","topic":"司法公正","stem":"人民法院依法开展公开审理、给双方辩论机会并充分说明裁判依据。这些做法最直接体现什么？","options":["公正司法","科学立法","严格执法主要由法院承担","基层群众组织实行民主选举"],"answer":"A","explanation":"法院审理案件、保障当事人程序权利、说明裁判依据属于司法实践，主要体现公正司法。"},{"id":"fields-65","chapter":"fields","type":"S","topic":"中国特色社会主义文化的来源","stem":"中国特色社会主义文化根植于什么？","options":["中华优秀传统文化的全部古代制度","中国特色社会主义伟大实践","仅限于当代传媒形式","近代商业贸易传播的唯一渠道"],"answer":"B","explanation":"教材常按源自中华优秀传统文化、熔铸于革命文化和社会主义先进文化、根植于中国特色社会主义伟大实践来理解。"},{"id":"fields-66","chapter":"fields","type":"S","topic":"文化自信的表现","stem":"某文化机构在传承地区工艺时进行学术档案保存，支持青年以新技法再设计作品。最直接体现什么？","options":["放弃传统工艺的历史内涵","只按旅游销量评价文化价值","在传承与创新中增强文化自信","只靠复制旧物保留文化生命力"],"answer":"C","explanation":"文化自信表现为积极传承、研究和创新发展本民族文化。档案保存与重新设计分别体现保护、创新。"},{"id":"fields-67","chapter":"fields","type":"S","topic":"社会主义核心价值观个人层面","stem":"“爱国、敬业、诚信、友善”属于社会主义核心价值观的哪个层面？","options":["国家层面","社会层面","国际层面","个人层面"],"answer":"D","explanation":"个人层面关乎公民价值准则。国家层面是富强、民主、文明、和谐；社会层面是自由、平等、公正、法治。"},{"id":"fields-68","chapter":"fields","type":"S","topic":"分配制度的层次","stem":"通过个人所得税和社会保障制度调节不同群体的收入，这主要属于哪一类分配？","options":["再分配","初次分配","第三次分配","单纯的市场定价"],"answer":"A","explanation":"税收、社会保障和转移支付属于再分配工具。初次分配主要发生在生产和市场活动中，第三次分配强调公益慈善等。"},{"id":"fields-69","chapter":"fields","type":"S","topic":"社会治理共同体","stem":"社区引入居民代表、物业、志愿组织和基层机构共同解决停车问题并监督制度执行。最直接体现哪项要求？","options":["社区工作只能由物业单独决定","推动社会治理共建共治共享","以管理规定取消协商","只依靠一次表决处理持续问题"],"answer":"B","explanation":"居民、基层组织与服务主体共同讨论、执行和监督，体现社会治理主体多元、成果共享。"},{"id":"fields-70","chapter":"fields","type":"S","topic":"社会保障制度","stem":"哪项安排最直接属于社会救助制度的功能？","options":["给所有企业发放利润补贴","为所有岗位设置同一工资","保障符合条件的困难群众基本生活","把公益捐赠完全交给市场定价"],"answer":"C","explanation":"社会救助面向困难群众的基本生活保障，是社会保障体系的一部分，区别于按社会保险制度参保缴费获得待遇。"},{"id":"fields-71","chapter":"fields","type":"S","topic":"基本公共服务的供给","stem":"公共卫生资源匮乏地区增设服务点，改善居民基本医疗的可及性。最直接体现哪项要求？","options":["所有地区医药机构总量完全相同","按平均人口资金简单取消差异","通过争夺资源让每个地方自行竞争","推进基本公共服务均等化"],"answer":"D","explanation":"均等化关心居民获得基本公共服务的公平性、可及性。各地建设方式和投入总量可以根据需要和条件调整。"},{"id":"fields-72","chapter":"fields","type":"S","topic":"碳达峰与碳中和","stem":"“碳达峰”和“碳中和”哪个描述准确？","options":["碳达峰关注排放量达到峰值，碳中和关注排放与吸收抵消后的净值","碳达峰与碳中和是同一天完成的单项活动","碳中和只指停止一切能源使用","碳达峰是污染物浓度计量的单位"],"answer":"A","explanation":"碳达峰是达到排放峰值并进入下降过程，碳中和强调净零排放。两者分别关注排放趋势和最终净量。"},{"id":"fields-73","chapter":"fields","type":"S","topic":"生态文明建设的优先方针","stem":"建设生态文明，应坚持哪一组方针？","options":["先开发、后保护、再补偿","节约优先、保护优先、自然恢复为主","工业优先、城市优先、投资为主","治理优先、扩大用地、人工改造为主"],"answer":"B","explanation":"应坚持节约优先、保护优先、自然恢复为主，为保护生态系统确定先后顺序和主要恢复方式。"},{"id":"fields-74","chapter":"fields","type":"S","topic":"人与自然生命共同体","stem":"治理退化草地时，综合评估植被、水土、野生动物和周边生产活动。最直接源于哪条认识？","options":["生态治理只需提高单一物种数量","生态问题只能由气候决定","人和自然以及生态各要素相互关联","局部改善自然会令整个区域恢复"],"answer":"C","explanation":"植被、水土、生物与生产活动存在相互影响，治理要尊重自然规律并考虑系统关联。"},{"id":"fields-75","chapter":"fields","type":"S","topic":"国家安全的根本","stem":"总体国家安全观以什么为根本？","options":["社会安全","经济安全","人民安全","政治安全"],"answer":"D","explanation":"记住“人民安全是宗旨、政治安全是根本、经济安全是基础”。题目只问政治安全对应的层级。"},{"id":"fields-76","chapter":"fields","type":"S","topic":"台海政策基础","stem":"按照我国关于推进祖国完全统一的政策表述，两岸关系和平发展的政治基础是什么？","options":["坚持一个中国原则","地方自治机构拥有独立主权","用市场合作替代政治基础","实行彼此隔绝的交往政策"],"answer":"A","explanation":"一个中国原则是两岸关系的政治基础。经济合作和人员往来有助于交流，但属于不同层面。"},{"id":"fields-77","chapter":"fields","type":"S","topic":"和平共处五项原则","stem":"下列哪项属于和平共处五项原则？","options":["领导别国的国内政策","互不干涉内政","结成排他性军事同盟","取消各国独立的外交安排"],"answer":"B","explanation":"五项原则是互相尊重主权和领土完整、互不侵犯、互不干涉内政、平等互利、和平共处。"},{"id":"fields-78","chapter":"fields","type":"S","topic":"党的自我革命的制度保障","stem":"监督检查发现重复出现的制度漏洞后，推动审核流程整改并建立常态化监督。这个做法最符合哪项要求？","options":["把所有问题当作难以改变的个别现象","只核对整改前的数字","把纠治具体问题和完善制度结合起来","以单次通报代替后续监督"],"answer":"C","explanation":"同时查处问题、找成因和完善制度，有助于自我革命形成长效。题干的“重复出现”提示要处理制度原因。"},{"id":"fields-79","chapter":"fields","type":"M","topic":"全面深化改革的落实","stem":"以下哪些步骤有利于把改革方案落到实处？","options":["明确部门责任和实施时序","先行试点并评估适用条件","同步完善相关法律制度或配套政策","把宣传次数作为唯一成效"],"answer":"ABC","explanation":"责任、试点、配套制度有助于分阶段落实。评估应更多关注实际成效和可持续性。"},{"id":"fields-80","chapter":"fields","type":"M","topic":"教育科技人才一体推进","stem":"哪些举措体现教育、科技、人才协同？","options":["科研项目吸收学生和青年人才参与","按产业技术需求共建实训基地","推动高校研究成果与产业需求对接","依靠采购设备解决所有能力缺口"],"answer":"ABC","explanation":"A、B、C 分别促进科研育人、产教融合与成果转化。设备是条件之一，不能取代人才和体制建设。"},{"id":"fields-81","chapter":"fields","type":"M","topic":"社会主义基本政治制度","stem":"下列哪些属于我国的基本政治制度？","options":["中国共产党领导的多党合作和政治协商制度","民族区域自治制度","基层群众自治制度","人民代表大会制度"],"answer":"ABC","explanation":"A、B、C 是基本政治制度。人民代表大会制度属于根本政治制度，注意“基本”和“根本”的层级。"},{"id":"fields-82","chapter":"fields","type":"M","topic":"法治建设的协同","stem":"下列哪些属于全面依法治国中需要共同推进的内容？","options":["依法治国","依法执政","依法行政","把行政裁量改为不受程序约束"],"answer":"ABC","explanation":"规范表述是依法治国、依法执政、依法行政共同推进。行政裁量应在法定权限和程序内行使。"},{"id":"fields-83","chapter":"fields","type":"M","topic":"高质量公共文化服务","stem":"哪些举措有助于建设社会主义文化强国、改善群众文化生活？","options":["保护和传承文化遗产","增加基层公共文化服务供给","鼓励具有思想性和艺术性的文化创作","以流量多少作为作品价值的唯一标准"],"answer":"ABC","explanation":"保护文化资源、改善公共服务、发展优质创作分别对应传承、惠民、供给质量。文化效果不能用单一流量衡量。"},{"id":"fields-84","chapter":"fields","type":"M","topic":"社会建设中的民生工作","stem":"以下哪些与保障和改善民生直接相关？","options":["实施就业优先战略","完善社会保障","提高基本公共服务可及性","把居民需求排除在政策评估之外"],"answer":"ABC","explanation":"就业、社保和基本公共服务是常考民生领域。政策评估要重视群众的实际获得和反馈。"},{"id":"fields-85","chapter":"fields","type":"M","topic":"绿色低碳转型","stem":"下列哪些措施与推动发展方式绿色低碳转型一致？","options":["推动生产设备节能改造","提高可再生能源利用水平","促进资源循环和废弃物减量","只追求污染治理工程数量而忽视排放成效"],"answer":"ABC","explanation":"三项分别作用于效率、供给结构和资源循环。评价治理应看实际环境改善和持续效果。"},{"id":"fields-86","chapter":"fields","type":"M","topic":"外交基本理念","stem":"以下哪些说法符合我国独立自主的和平外交政策？","options":["维护世界和平、促进共同发展","对国际事务作出自主判断","推进平等互利的国际交流合作","以他国是否服从单方意志作为合作前提"],"answer":"ABC","explanation":"和平发展的宗旨、自主判断的原则和平等互利的行动可以并行。D 与国家间平等精神不一致。"},{"id":"fields-87","chapter":"fields","type":"M","topic":"新时代党的建设总体要求","stem":"以下哪些建设是新时代党的建设总体要求涉及的方面？","options":["政治建设和思想建设","组织建设和作风建设","纪律建设，并把制度建设贯穿其中","以经济建设取代党的组织建设"],"answer":"ABC","explanation":"总体要求包括推进党的政治、思想、组织、作风和纪律建设，把制度建设贯穿其中，深入推进反腐败斗争。"},{"id":"fields-88","chapter":"fields","type":"J","topic":"民主程序与依法治理","stem":"辨析：“社区已经依靠居民投票达成一致，相关决定就可以绕开法定程序。”","answer":"① 观点错误。② 居民依法参与社区议事能够表达诉求、促进民主决策。③ 决策须遵守法律规定和相应程序，保护各方面合法权利。④ 民主参与和依法治理应当在社区实践中相互促进。","technique":"先肯定投票在民主参与中的合理作用，再说明决定的合法性条件。可用公共资金使用、公示等场景说明程序的重要性。","marks":[1,2,2,2]},{"id":"fields-89","chapter":"fields","type":"J","topic":"教育科技人才协同","stem":"辨析：“既然科技是第一生产力，推进科技创新就无需把教育和人才纳入同一规划。”","answer":"① 观点错误。② 科技创新为生产力发展和现代化提供动力。③ 教育培养人才，人才从事研发和成果转化，为创新提供主体支撑。④ 应统筹培养、使用、评价和产业需求，使三方面形成合力。","technique":"审题先找到“无需”这个缺口。先承认科技的重要作用，再画出教育到人才、人才到创新的关系，最后写协同措施。","marks":[1,2,2,2]},{"id":"fields-90","chapter":"fields","type":"Q","topic":"国家安全的整体性","stem":"简述怎样理解总体国家安全观中的“总体”。","answer":"① 国家安全涉及政治、经济、社会、科技、生态等多个领域。② 要统筹发展与安全、传统与非传统安全、外部与内部安全。③ 用系统观念分析风险联系，建立相互协调的治理和预防机制。","technique":"先列领域，再写需要统筹的关系，最后说治理方式。不能只列几个安全种类就结束。","marks":[2,3,2]},{"id":"fields-91","chapter":"fields","type":"Q","topic":"文化传承创新","stem":"简述推动中华优秀传统文化创造性转化和创新性发展的基本思路。","answer":"① 保护、整理和研究优秀传统文化资源。② 根据当代生活和表达方式转化其中有当代价值的内涵。③ 通过教育、文艺创作、公共文化服务等发展新的内容和形式。","technique":"先写保护的基础，再写转化和创新的具体载体。举例时把原来的资源和后来怎样应用都交代清楚。","marks":[2,2,3]},{"id":"fields-92","chapter":"fields","type":"L","topic":"全面依法治国的实践路径","stem":"论述在地方治理实践中如何做到科学立法、严格执法、公正司法、全民守法。","answer":"① 科学立法应尊重规律、听取意见、完善可实施的规范。② 严格执法要依法履职、规范程序和裁量。③ 公正司法要保障诉讼权利、依法裁判、公平解决纠纷。④ 全民守法要增强法治意识并依法表达和行使权利。⑤ 通过四个环节协调，为群众解决问题提供有效程序。","technique":"按制定、执行、裁判、守法的顺序写。每点带一个责任主体和实际行动，再说明它们如何衔接。","marks":[2,2,2,2,2]},{"id":"fields-93","chapter":"fields","type":"C","topic":"基层生态治理与公共参与","stem":"练习材料：某市治理上游河段，联合农业、住建、生态部门制定方案，先听取村民和企业意见，再公开污染监测及修复进度，并对沿河居民提供绿色就业培训。\n（1）材料体现生态治理中的哪些工作方法？（6分）\n（2）结合材料说明怎样把生态治理与人民参与、民生改善联系起来。（9分）","answer":"① （1）从流域整体出发，由多个部门联动制定方案，体现系统治理。② 公开监测和修复进度，以实际效果检验调整方案。③ （2）制定方案前听取居民及企业意见，让有关主体参与协商。④ 公开信息让群众监督治理实施。⑤ 改善生活环境、提供绿色就业培训，让生态治理成果惠及居民。","technique":"第一问突出部门间协作和过程评估。第二问用“决策前—落实中—成效后”串起参与、监督和受益。","marks":[3,3,3,3,3]},{"id":"fields-94","chapter":"fields","type":"C","topic":"公共服务中的教育科技人才","stem":"练习材料：广东某县联合职校和本地企业开办智能农业实训项目，推广节水设备，同时为低收入学员减免费用；一年后根据用工变化和作物监测结果调整课程。\n（1）说明项目怎样体现教育、科技、人才协同。（6分）\n（2）分析为什么要根据实践结果持续调整项目，并关注困难群体。（9分）","answer":"① （1）职校与企业合作将教育与生产需求衔接。② 新设备应用促进技术成果进入生产，并培养应用型人才。③ （2）用工变化和作物监测能反映培训与生产效果。④ 及时调整课程有助于按实情改进技能供给。⑤ 资助困难学员提升公共服务可及性，使更多群众共享发展机会。","technique":"按两问分别作答。第二问用“反馈改善生产与培训”“减免改善机会公平”两条线写，尽量给出材料中的具体动作。","marks":[3,3,3,3,3]},{"id":"affairs-22","chapter":"affairs","type":"S","topic":"2025年政府工作报告价格预期","stem":"历史练习：2025 年政府工作报告提出的当年居民消费价格涨幅预期目标是多少？","options":["1%左右","2%左右","3%左右","5%左右"],"answer":"B","explanation":"政府工作报告提出居民消费价格涨幅 2%左右。选项中 5%左右对应当年国内生产总值增长预期。"},{"id":"affairs-23","chapter":"affairs","type":"S","topic":"2025年政府工作报告就业口径","stem":"历史练习：2025 年政府工作报告提出的当年城镇调查失业率预期目标是多少？","options":["4%左右","4.5%左右","5.5%左右","7%左右"],"answer":"C","explanation":"预期目标为 5.5%左右。城镇调查失业率和城镇新增就业人数是不同指标，答题须核对单位。"},{"id":"affairs-24","chapter":"affairs","type":"S","topic":"2025年宏观政策表述","stem":"历史练习：2025 年政府工作报告提到实施哪一种货币政策？","options":["适度宽松的货币政策","从紧的货币政策","全面以行政价格替代货币政策","不采用货币政策"],"answer":"A","explanation":"报告提出实施适度宽松的货币政策，同时实施更加积极的财政政策。两项政策的表述要分开记。"},{"id":"affairs-25","chapter":"affairs","type":"S","topic":"2025年促进民营经济制度文件","stem":"历史练习：2025 年通过的《中华人民共和国民营经济促进法》主要与哪项政策议题相联系？","options":["设立新的国家机关","推动民营经济健康发展、高质量发展","规定居民委员会选举程序","确定传染病监测条例"],"answer":"B","explanation":"该法围绕公平竞争、投融资、科技创新、权益保护等方面设置制度，旨在促进民营经济持续、健康、高质量发展。"},{"id":"affairs-26","chapter":"affairs","type":"S","topic":"2025年十四届全国人大三次会议时间","stem":"历史练习：十四届全国人大三次会议在 2025 年哪个月份召开？","options":["1 月","2 月","3 月","5 月"],"answer":"C","explanation":"十四届全国人大三次会议于 2025 年 3 月在北京召开。复习时把年份、会议名称、届次和重要成果连起来记。"},{"id":"affairs-27","chapter":"affairs","type":"S","topic":"2025年世博会","stem":"历史练习：2025 年世界博览会在哪个城市举办？","options":["日本大阪","法国巴黎","巴西里约热内卢","阿联酋迪拜"],"answer":"A","explanation":"2025 年世博会在日本大阪举行。迪拜承办的是 2020 年世博会，受疫情影响实际在 2021 至 2022 年举办。"},{"id":"affairs-28","chapter":"affairs","type":"S","topic":"2025年宪法日","stem":"历史练习：国家宪法日是每年哪一天？","options":["3 月 5 日","5 月 4 日","10 月 1 日","12 月 4 日"],"answer":"D","explanation":"全国人大常委会决定将 12 月 4 日设为国家宪法日。它与 1982 年宪法通过的日期相联系，是可跨年度复习的固定纪念日。"},{"id":"affairs-29","chapter":"affairs","type":"S","topic":"政策来源判断","stem":"复习法律条文规定的施行日期，应先核对哪一项？","options":["当事人转载视频标题","法律文本末尾的施行条款","新闻稿的更新时间","搜索结果的排序"],"answer":"B","explanation":"法律施行日应以文本规定为准，文本通过、公布、网页更新与施行日期可能不同。"},{"id":"affairs-30","chapter":"affairs","type":"S","topic":"年度数据判断","stem":"题干给出政府工作报告和统计公报中的两个经济增长数字，问“当年的实际增长”。应优先选择什么数据？","options":["记者对年初目标的概括","政策发布前的市场预测","统计公报中的年度实际核算结果","将两个数字取平均"],"answer":"C","explanation":"“实际增长”对应年度核算口径，预期目标用于说明政策安排。关键是题干所问的统计口径。"},{"id":"affairs-31","chapter":"affairs","type":"M","topic":"法律时政的日期题","stem":"整理法律法规时，下列哪些日期可能各不相同？","options":["通过日期","公布日期","施行日期","搜索网页被浏览的日期可作为施行日期"],"answer":"ABC","explanation":"通过、公布、施行分别表示不同法律环节，可能同日，也可能不同。浏览日期不具有法律效力。"},{"id":"affairs-32","chapter":"affairs","type":"M","topic":"年度资料配对","stem":"整理 2025 年国内时政，以下哪些配对准确？","options":["天问二号—小行星采样返回相关探测任务","西夏陵—列入世界遗产名录","民营经济促进法—促进民营经济发展","第十五届全国运动会—由北京、天津、河北共同承办"],"answer":"ABC","explanation":"D 的承办地区错误，第十五届全国运动会由广东、香港、澳门共同承办。前三项分别属于科技、文化、法治时政。"},{"id":"affairs-33","chapter":"affairs","type":"M","topic":"时政笔记的概念与事实","stem":"哪些做法有助于提高时政笔记的准确性？","options":["划清材料中的事实、政策目标与媒体评论","保留数字单位、适用条件和年份","核对可引用的权威文件标题","只保留容易传播的缩写，不记录正式名称"],"answer":"ABC","explanation":"资料真正用于答题时，时间、范围和正式术语往往是设问点。事实与解释也要分开核对。"},{"id":"affairs-34","chapter":"affairs","type":"Q","topic":"把时政和教材联系起来","stem":"简述如何把一则制造业节能改造的时政报道整理成政治材料题的复习笔记。","answer":"① 核对来源、时间、事件主体和真实措施。② 按事实提取生产效率、节能效果等材料信息。③ 把具体行动对应到高质量发展、绿色发展或科技创新等理论。④ 用“事实—原理—效果”写出一条能复述的论证。","technique":"例题关键在把新闻转成能用于答题的分析。选一两个最相关原理，给每一点配一条材料事实。","marks":[2,1,2,2]},{"id":"affairs-35","chapter":"affairs","type":"C","topic":"政府工作报告的材料作答","stem":"练习材料：某年政府工作报告提出城镇新增就业目标，同时部署职业技能培训和困难群体就业援助。年终统计公报随后公布实际就业数据。\n（1）指出材料中哪类数据是预期，哪类数据是实际结果。（6分）\n（2）结合措施解释就业工作怎样体现以人民为中心。（9分）","answer":"① （1）报告提出的年度新增就业目标属于预期指标。② 年终统计公报核算发布的数据是实际结果。③ （2）技能培训回应劳动者技能提升与转岗需要。④ 就业援助关注困难群体，提高公共服务公平性。⑤ 就业关系收入和基本生活，扩展就业机会有助于让发展成果惠及群众。","technique":"第一问分别写数据载体和口径，避免把预期当结果。第二问按“培训—援助—民生价值”写，关键术语要和措施对应。","marks":[3,3,3,3,3]}];
+const examPapers = [{"id":1,"ids":["system-13","fields-02","system-16","mao-19","fields-13","mao-09","mao-25","modern-08","fields-14","origins-15","modern-06","origins-16","modern-10","fields-06","modern-05","system-17","mao-21","affairs-15","fields-28","affairs-11","fields-15","affairs-20","mao-34","fields-40","modern-12","origins-06","system-23","mao-14","modern-36","fields-41","fields-46","mao-36","origins-22","modern-18","mao-16","fields-50","fields-51"]},{"id":2,"ids":["affairs-13","modern-28","affairs-03","origins-14","mao-03","mao-26","mao-27","mao-10","fields-27","system-04","modern-27","fields-36","modern-25","modern-22","origins-04","system-21","system-03","fields-32","fields-30","fields-05","modern-33","mao-35","fields-17","mao-13","system-25","affairs-17","modern-13","fields-44","origins-18","fields-39","origins-08","fields-18","mao-40","origins-09","modern-17","mao-38","mao-39"]},{"id":3,"ids":["mao-01","fields-07","modern-02","system-20","modern-01","affairs-16","fields-23","system-19","fields-33","origins-13","fields-08","fields-12","system-14","affairs-12","mao-23","mao-11","mao-28","modern-09","modern-23","origins-11","origins-07","affairs-18","system-08","fields-38","mao-31","modern-37","mao-12","fields-43","fields-45","modern-35","origins-21","fields-19","mao-17","system-28","fields-20","system-12","modern-41"]},{"id":4,"ids":["mao-06","affairs-01","fields-03","fields-11","modern-32","affairs-05","origins-12","fields-34","system-15","modern-07","mao-24","origins-17","fields-24","system-22","modern-29","modern-30","system-05","mao-29","mao-22","fields-04","mao-32","modern-15","system-26","mao-33","origins-19","fields-37","affairs-06","fields-42","modern-34","fields-16","modern-16","system-10","mao-37","origins-24","modern-39","fields-48","fields-49"]}];
+</script>
+<script>
+'use strict';
+
+const chapters = [
+  { id:'origins', name:'马克思主义中国化时代化', icon:'源', color:['#eee8f9','#573795'], summary:'两个结合、理论成果与历史进程', points:[
+    ['两个结合','记全中国具体实际、中华优秀传统文化，理解二者怎样推动理论创新。'],
+    ['理论成果','按历史阶段理解毛泽东思想、中国特色社会主义理论体系、习近平新时代中国特色社会主义思想各自回答的问题。'],
+    ['理论联系实际','用“现实问题 → 基本原理 → 实践检验”解释理论创新。']
+  ] },
+  { id:'mao', name:'毛泽东思想', icon:'毛', color:['#faeae4','#985332'], summary:'新民主主义革命、三大改造、建设探索', points:[
+    ['毛泽东思想及其历史地位','掌握形成发展、党的七大及活的灵魂。'],
+    ['新民主主义革命','区分总路线的领导力量、动力和对象，掌握革命道路、经济纲领、三大法宝。'],
+    ['过渡时期与三大改造','记准“一化三改”、农业合作化步骤、和平赎买和社会主义基本制度确立的标志。'],
+    ['社会主义建设初步探索','重点理解《论十大关系》及正确处理人民内部矛盾。']
+  ] },
+  { id:'system', name:'中国特色社会主义理论体系', icon:'理', color:['#e7f0f0','#2b6a68'], summary:'邓小平理论、三个代表、科学发展观', points:[
+    ['形成发展','沿着改革开放以来的历史进程，辨明各理论成果产生的背景和所回答的问题。'],
+    ['邓小平理论','掌握社会主义本质、初级阶段基本路线、改革检验标准和社会主义市场经济。'],
+    ['“三个代表”重要思想','记全三个方面，区分关键、核心和本质。'],
+    ['科学发展观','按第一要义、核心立场、基本要求、根本方法四层记忆。']
+  ] },
+  { id:'modern', name:'新时代思想与中国式现代化', icon:'新', color:['#eee9fb','#6241a1'], summary:'中国式现代化、社会主要矛盾、高质量发展', points:[
+    ['理论形成与历史地位','把“两个确立”“六个必须坚持”放在新时代的历史成就和变革中理解。'],
+    ['社会主要矛盾','区分主要矛盾的变化与初级阶段基本国情。'],
+    ['中国式现代化','分别梳理中国特色、本质要求、重大原则和现代化强国“两步走”。'],
+    ['发展与领导','掌握党的全面领导、以人民为中心、新发展理念、新发展格局、高质量发展。']
+  ] },
+  { id:'fields', name:'新时代各领域建设', icon:'治', color:['#e9eef9','#435b94'], summary:'改革、民主法治、文化民生、生态、强军外交', points:[
+    ['改革与创新','理解改革总目标、市场与政府关系、教育科技人才的基础性战略性支撑。'],
+    ['民主、法治与文化','区分全过程人民民主的实践环节、全面依法治国总目标和文化强国建设要求。'],
+    ['社会与生态','用就业、社会保障和公共服务说明民生建设，理解生态保护与经济发展的关系。'],
+    ['安全、强军、统一、外交','梳理总体国家安全观、党对人民军队的绝对领导、“一国两制”和人类命运共同体。'],
+    ['全面从严治党','抓住政治建设的统领地位、自我革命和党的建设相关要求。']
+  ] },
+  { id:'affairs', name:'时事政治', icon:'时', color:['#f8eedb','#865d24'], summary:'历史例题与时政资料整理方法', points:[
+    ['2029 年考查时段','等待广东省教育考试院发布当年考试要求，按届时公布的起止日期复习。'],
+    ['现在可以练什么','用 2025 年的历史例题练习辨认会议、文件、政策、日期和数字口径。'],
+    ['整理方法','每条记录时间、事件、关键表述和权威来源，再想它能对应哪一章教材。']
+  ] }
+];
+const types = { S:'单选', M:'多选', J:'辨析', Q:'简答', L:'论述', C:'材料分析' };
+const chapterById = Object.fromEntries(chapters.map(chapter => [chapter.id, chapter]));
+const byId = Object.fromEntries(questionBank.map(question => [question.id, question]));
+const idsInChapter = id => questionBank.filter(question => question.chapter === id);
+const app = document.getElementById('app');
+const storageKey = 'zhengyanshi-guangdong-politics-2029';
+const minDailyGoal = 1;
+const maxDailyGoal = 100;
+const dailyMix = ['S','S','M','S','S','S','M','S','S','written'];
+const freshState = () => ({ dailyGoal:10, daily:{}, history:{}, knowledge:{}, mistakes:{}, session:null, exams:[] });
+let storageWorks = true;
+let state;
+
+try {
+  const stored = JSON.parse(localStorage.getItem(storageKey));
+  state = stored ? { ...freshState(), ...stored } : freshState();
+} catch {
+  state = freshState();
+}
+
+function save() {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(state));
+  } catch {
+    storageWorks = false;
+    document.getElementById('save-note').textContent = '浏览器暂时无法保存练习进度，本页仍可继续答题';
+  }
+}
+
+function dateKey(date = new Date()) {
+  return [date.getFullYear(), date.getMonth() + 1, date.getDate()].map(part => String(part).padStart(2, '0')).join('-');
+}
+
+function displayDate(key) {
+  const [year, month, day] = key.split('-').map(Number);
+  return `${year} 年 ${month} 月 ${day} 日`;
+}
+
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[char]);
+}
+
+function shuffled(items) {
+  const copy = [...items];
+  for (let index = copy.length - 1; index > 0; index--) {
+    const other = Math.floor(Math.random() * (index + 1));
+    [copy[index], copy[other]] = [copy[other], copy[index]];
+  }
+  return copy;
+}
+
+function priority(question) {
+  const entry = state.knowledge[question.id];
+  if (!entry) return 0;
+  return entry.last + (entry.correct ? 0 : -86400000);
+}
+
+function applyDailyGoal(session, goal) {
+  session.goal = goal;
+  if (session.ids.length >= goal) return;
+  const reserved = new Set(session.ids);
+  const eligible = questionBank.filter(question => question.chapter !== 'affairs' && !reserved.has(question.id));
+  const pools = { S:[], M:[], written:[] };
+  for (const question of shuffled(eligible).sort((a,b) => priority(b) - priority(a))) {
+    pools[question.options ? question.type : 'written'].push(question);
+  }
+  while (session.ids.length < goal) {
+    const type = dailyMix[session.ids.length % dailyMix.length];
+    const question = pools[type].pop() || pools.S.pop() || pools.M.pop() || pools.written.pop();
+    if (!question) break;
+    session.ids.push(question.id);
+  }
+}
+
+function createDaily() {
+  const session = newSession('每日练习', [], 'home', 'daily');
+  applyDailyGoal(session, state.dailyGoal);
+  return session;
+}
+
+function newSession(title, ids, back, key) {
+  return { title, ids, back, key, index:0, selected:[], draft:'', phase:'answer', outcomes:{} };
+}
+
+function plannedLength(session) {
+  if (session.key !== 'daily') return session.ids.length;
+  const limit = Math.max(session.goal ?? session.ids.length, Object.keys(session.outcomes).length);
+  return Math.min(limit, session.ids.length);
+}
+
+function sessionFinished(session) {
+  return session.index >= plannedLength(session);
+}
+
+function getSession(create = false) {
+  if (location.hash === '#daily') {
+    const today = dateKey();
+    if (create && !state.daily[today]) {
+      state.daily[today] = createDaily();
+      save();
+    }
+    return state.daily[today];
+  }
+  return location.hash === '#session' ? state.session : null;
+}
+
+function begin(title, ids, back, key, restart = false) {
+  if (!ids.length) return;
+  if (restart || !state.session || state.session.key !== key || sessionFinished(state.session)) {
+    state.session = newSession(title, ids, back, key);
+    save();
+  }
+  route('session');
+}
+
+function route(target) {
+  if (location.hash === '#' + target) {
+    render(true);
+  } else {
+    location.hash = target;
+  }
+}
+
+function setNav(view) {
+  for (const link of document.querySelectorAll('[data-nav]')) {
+    if (link.dataset.nav === view) link.setAttribute('aria-current','page');
+    else link.removeAttribute('aria-current');
+  }
+}
+
+function renderCards() {
+  return `<div class="chapters">${chapters.map(chapter =>
+    `<a class="chapter-card panel" href="#chapter/${chapter.id}" style="--chip:${chapter.color[0]};--chip-ink:${chapter.color[1]}">
+      <div class="chapter-top"><span class="chapter-icon" aria-hidden="true">${chapter.icon}</span><span class="count">${idsInChapter(chapter.id).length} 题</span></div>
+      <h3>${chapter.name}</h3><p>${chapter.summary}</p><span class="arrow" aria-hidden="true">↗</span>
+    </a>`).join('')}</div>`;
+}
+
+function dailyAction(daily) {
+  if (!daily) return '开始今日练习';
+  return sessionFinished(daily) ? '查看今日结果' : '继续今日练习';
+}
+
+function goalPosition(goal) {
+  return `${(goal - minDailyGoal) / (maxDailyGoal - minDailyGoal) * 100}%`;
+}
+
+function renderHome() {
+  const daily = state.daily[dateKey()];
+  const done = daily ? Object.keys(daily.outcomes).length : 0;
+  const goal = state.dailyGoal;
+  const recorded = Object.keys(state.knowledge).length;
+  return `<section class="hero">
+      <div class="hero-text"><div class="hero-label">广东普通专升本 · 2029</div>
+      <h1 tabindex="-1">每天练一点政治</h1>
+      <div class="daily-goal"><div class="goal-label"><label for="daily-goal">每日题量</label><output id="daily-goal-value" for="daily-goal">${goal} 题</output></div>
+      <input type="range" id="daily-goal" min="${minDailyGoal}" max="${maxDailyGoal}" step="1" value="${goal}" aria-valuetext="${goal} 题" style="--goal-position:${goalPosition(goal)}"></div>
+      <div class="hero-actions"><a class="btn" href="#daily"><span id="daily-action">${dailyAction(daily)}</span><span aria-hidden="true">→</span></a><a class="btn hero-exam" href="#exam">考试模式</a></div></div>
+      <div class="art" aria-hidden="true"><div class="grid-lines"></div><div class="disc"></div><div class="orbit"></div><div class="orbit two"></div><div class="book"><small>广东专插本</small><em>政治<br>理论</em><div class="book-rules"></div></div><div class="star a">✦</div><div class="star b">✧</div><div class="star c">✦</div></div>
+    </section>
+    <section class="statbar panel" aria-label="学习进度">
+      <div class="stat"><div class="stat-icon" aria-hidden="true">✓</div><div><small>今日已完成</small><b>${done}<span id="daily-goal-progress">/ 目标 ${goal} 题</span></b></div></div>
+      <div class="stat"><div class="stat-icon" aria-hidden="true">▤</div><div><small>题库已练</small><b>${recorded}<span>/ ${questionBank.length} 题</span></b></div></div>
+      <div class="stat"><div class="stat-icon" aria-hidden="true">◇</div><div><small>待复习错题</small><b>${Object.keys(state.mistakes).length}<span>题</span></b></div></div>
+    </section>
+    <section class="section"><div class="section-head"><div><h2>按考点练习</h2><p>先看重点，再练对应题目。</p></div></div>${renderCards()}</section>`;
+}
+
+function renderBank() {
+  return `<div class="head"><h1 class="page-title" tabindex="-1">考点题库</h1><p>${questionBank.length} 道原创题 · 6 个复习模块</p></div>
+    ${renderCards()}
+    <p class="notice">按广东 2026 年考试要求组织预习。<a href="#guide">查看参考教材和 2029 年更新说明</a></p>`;
+}
+
+function renderChapter(chapter) {
+  const questions = idsInChapter(chapter.id);
+  return `<div class="head"><a class="btn quiet" href="#bank">← 考点题库</a><h1 class="page-title" tabindex="-1">${chapter.name}</h1><p>${chapter.summary}</p></div>
+    <section class="article panel"><h2>复习重点</h2>
+    <ul class="focus-list">${chapter.points.map(([title, detail]) => `<li><strong>${title}</strong><span>${detail}</span></li>`).join('')}</ul></section>
+    <div class="section-head"><h2>专项练习</h2><span id="chapter-count" class="list-meta"></span></div>
+    <div class="filterbar"><label for="type-filter">题型</label><select id="type-filter"><option value="all">全部题型</option>${
+      Object.entries(types).filter(([code]) => questions.some(q => q.type === code)).map(([code, label]) => `<option value="${code}">${label}</option>`).join('')
+    }</select><button class="btn solid" data-action="chapter-start" data-id="${chapter.id}">练本组题目 <span aria-hidden="true">→</span></button></div>
+    <div id="question-list" class="question-list"></div>`;
+}
+
+function filteredChapter(id) {
+  const filter = document.getElementById('type-filter').value;
+  return idsInChapter(id).filter(question => filter === 'all' || question.type === filter);
+}
+
+function showChapterList(id) {
+  const items = filteredChapter(id);
+  document.getElementById('chapter-count').textContent = items.length + ' 题';
+  document.getElementById('question-list').innerHTML = items.map(question => `<button class="list-row" data-action="open-question" data-id="${question.id}" data-back="chapter/${id}">
+      <span class="type-chip">${types[question.type]}</span><span>${question.topic}</span><span class="tag-state">${state.knowledge[question.id] ? '已练' : '未练'} ›</span>
+    </button>`).join('');
+}
+
+function mistakeIds() {
+  return Object.keys(state.mistakes).filter(id => byId[id]).sort((a,b) => state.mistakes[b] - state.mistakes[a]);
+}
+
+function renderMistakes() {
+  const ids = mistakeIds();
+  return `<div class="head heading-line"><div><h1 class="page-title" tabindex="-1">错题本</h1><p>${ids.length} 题待复习，重做掌握后自动移出。</p></div>${ids.length ? '<button class="btn solid" data-action="review">重做错题 →</button>' : ''}</div>` +
+    (ids.length ? `<div class="question-list">${ids.map(id => `<button class="list-row" data-action="open-question" data-id="${id}" data-back="mistakes"><span class="type-chip">${types[byId[id].type]}</span><span>${byId[id].topic}</span><span class="tag-state">再练一次 ›</span></button>`).join('')}</div>` :
+    '<div class="panel empty"><h2>暂时没有错题</h2><p>答错的选择题和标记为没掌握的主观题会出现在这里。</p><a class="btn solid" href="#daily">去做题</a></div>');
+}
+
+function renderHistory() {
+  const days = Object.keys(state.history).sort().reverse();
+  return `<div class="head"><h1 class="page-title" tabindex="-1">学习记录</h1><p>每天的练习结果与选择题正确率。</p></div>` +
+    (days.length ? `<div class="days">${days.map(day => {
+      const info = state.history[day];
+      const accuracy = info.choices ? Math.round(info.correct / info.choices * 100) + '%' : '—';
+      const daily = state.daily[day];
+      const dailyProgress = daily ? `每日练习 ${Object.keys(daily.outcomes).length} / 目标 ${daily.goal ?? daily.ids.length} 题` : '每日练习 0 题';
+      return `<div class="day-row panel"><strong>${displayDate(day)}</strong><small>${dailyProgress} · 共作答 ${info.total} 次 · 选择题正确率 ${accuracy}</small></div>`;
+    }).join('')}</div>` : '<div class="empty panel"><h2>还没有学习记录</h2><p>提交第一道题后，这里就会显示你的练习进度。</p><a class="btn solid" href="#daily">开始练习</a></div>');
+}
+
+function renderGuide() {
+  return `<div class="head"><h1 class="page-title" tabindex="-1">考试范围与资料</h1><p>广东省普通高等学校专升本 · 《政治理论》</p></div>
+    <section class="article panel"><h2>2029 年备考范围</h2><p>这套题库依据可查到的广东 2026 年《政治理论》考试范围整理，适合提前预习。2029 年的考试内容、题型分值、参考教材和时政范围，以广东省教育考试院当年发布的《招生专业目录及考试要求》为准。</p>
+    <h3>2026 年参考教材</h3><ul><li>《毛泽东思想和中国特色社会主义理论体系概论》（2023 年版），高等教育出版社。</li><li>《习近平新时代中国特色社会主义思想概论》，高等教育出版社、人民出版社，2023 年 8 月。</li></ul>
+    <h3>试卷结构</h3><p>2026 年公开考试资料显示，考试为 120 分钟、满分 100 分，共 37 题。本站模拟卷按这一结构编排，使用原创题目。<a href="#exam">查看题型分值和模拟卷</a></p>
+    <h3>时事政治</h3><p>2026 年资料列出的考查区间为 2025 年 1 月 1 日至 12 月 31 日。本站的时政题用 2025 年历史例题训练做题方法，单独成组。2029 年考查时段请以届时公告为准。</p></section>
+    <section class="article panel"><h2>核对来源</h2><ul>
+      <li><a href="https://eea.gd.gov.cn/ptgk/content/post_4802291.html" target="_blank" rel="noopener noreferrer">广东省教育考试院 · 2026 年普通专升本热点问答</a></li>
+      <li><a href="https://eea.gd.gov.cn/ptgk/" target="_blank" rel="noopener noreferrer">广东省教育考试院 · 普通高考与普通专升本公告</a></li>
+      <li><a href="https://www.zjielts.com/newsinfo/8902773.html" target="_blank" rel="noopener noreferrer">2026 年《政治理论》考试范围与试卷结构（第三方转载解读）</a></li>
+      <li><a href="https://www.gov.cn/" target="_blank" rel="noopener noreferrer">中国政府网 · 核对政府工作报告、重大政策和时政文件</a></li>
+    </ul></section>`;
+}
+
+const answerPoints = question => question.answer.split(/(?=[②③④⑤⑥⑦])/).map(point => point.trim());
+
+function renderFeedback(question, session) {
+  if (session.phase === 'answer') return '';
+  const outcome = session.outcomes[question.id];
+  const choice = Boolean(question.options);
+  const label = choice ? (outcome ? '答对了' : '答错了') : '参考答案与自评';
+  const tone = choice ? (outcome ? 'good' : 'bad') : '';
+  const answer = choice
+    ? `<p><b>正确答案</b>　${[...question.answer].map(letter => `${letter}. ${question.options[letter.charCodeAt(0) - 65]}`).join('　')}</p>`
+    : `<ul aria-label="参考答案要点">${answerPoints(question).map(point => `<li>${point}</li>`).join('')}</ul>`;
+  const detail = choice ? `<p><b>解析</b>　${question.explanation}</p>` : `<div class="technique"><b>答题技巧</b><p>${question.technique}</p></div>`;
+  return `<div class="feedback ${tone}" id="feedback" tabindex="-1"><strong>${label}</strong>${answer}<p><b>考点</b>　${question.topic}</p>${detail}${
+    !choice && session.phase === 'graded' ? `<p>自评结果　${outcome ? '已掌握' : '待复习'}</p>` : ''
+  }</div>`;
+}
+
+function renderOptions(question, session) {
+  const graded = session.phase === 'graded';
+  return `<div class="options" role="group" aria-label="答案选项">${question.options.map((option,index) => {
+    const letter = 'ABCD'[index];
+    const selected = session.selected.includes(letter);
+    const correct = question.answer.includes(letter);
+    const tone = graded ? (correct ? 'good' : selected ? 'bad' : '') : '';
+    const marker = graded ? (correct ? (selected ? '✓ 选对' : '✓ 正确') : selected ? '你的选择' : '') : '';
+    return `<button type="button" class="option ${tone}" data-action="option" data-value="${letter}" aria-pressed="${selected}" ${graded ? 'disabled' : ''}>
+      <span class="letter">${letter}</span><span>${option}</span>${marker ? `<small class="option-label">${marker}</small>` : ''}
+    </button>`;
+  }).join('')}</div>`;
+}
+
+function renderActions(question, session) {
+  if (session.phase === 'graded') {
+    const last = session.index === plannedLength(session) - 1;
+    return `<button class="btn solid" data-action="next">${last ? '查看练习结果' : '下一题'} <span aria-hidden="true">→</span></button>`;
+  }
+  if (session.phase === 'revealed') {
+    return '<button class="btn secondary" data-action="assess" data-value="no">还没掌握</button><button class="btn solid" data-action="assess" data-value="yes">已掌握</button>';
+  }
+  if (question.options) return `<button class="btn solid" id="submit" data-action="submit" ${session.selected.length ? '' : 'disabled'}>提交答案</button>`;
+  return '<button class="btn solid" data-action="submit">查看参考答案</button>';
+}
+
+function renderResult(session) {
+  const completed = Object.keys(session.outcomes);
+  const choices = completed.filter(id => byId[id].options);
+  const choiceRight = choices.filter(id => session.outcomes[id]).length;
+  const writtenCount = completed.length - choices.length;
+  const writtenRight = completed.filter(id => !byId[id].options && session.outcomes[id]).length;
+  const parts = [
+    `已完成 ${completed.length} 题`,
+    choices.length ? `选择题答对 ${choiceRight}/${choices.length}` : '',
+    writtenCount ? `主观题自评掌握 ${writtenRight}/${writtenCount}` : ''
+  ].filter(Boolean);
+  return `<section class="result panel"><div class="emblem" aria-hidden="true">✓</div><h1 tabindex="-1">${session.key === 'daily' ? '今日练习完成' : '本组练习完成'}</h1>
+    <p>${parts.join(' · ')}</p><div class="practice-actions"><a class="btn secondary" href="#${session.back}">返回${session.back === 'home' ? '首页' : session.back === 'mistakes' ? '错题本' : '考点'}</a>
+    <a class="btn solid" href="#mistakes">查看错题本 →</a></div></section>`;
+}
+
+function renderQuiz(session) {
+  if (sessionFinished(session)) return renderResult(session);
+  const question = byId[session.ids[session.index]];
+  const complete = Object.keys(session.outcomes).length;
+  const total = plannedLength(session);
+  const guide = question.options ? (question.type === 'M' ? '请选择所有正确选项。' : '请选择一个答案。') : '先写下答题要点，再看参考答案并自评。';
+  return `<div class="quiz-shell">
+    <div class="quiz-head"><div><a class="btn quiet" href="#${session.back}">← ${session.key === 'daily' ? '返回首页调整题量' : '返回'}</a><h1 tabindex="-1">${session.title}</h1></div><span class="list-meta">第 ${session.index + 1} / ${total} 题</span></div>
+    <div class="progress" role="progressbar" aria-label="已完成题数" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${complete}"><span style="width:${complete / total * 100}%"></span></div>
+    <section class="question panel" aria-labelledby="question-title">
+      <div class="q-meta"><span class="type-chip">${types[question.type]}</span><span class="type-chip neutral">${chapterById[question.chapter].name}</span></div>
+      <h2 id="question-title" tabindex="-1">${question.stem}</h2>
+      <p class="hint">${guide}</p>
+      ${question.options ? renderOptions(question,session) : `<label class="sr-only" for="draft">我的作答</label><textarea id="draft" class="response" placeholder="写下你的答题要点（选填）" ${session.phase === 'answer' ? '' : 'readonly'}>${escapeHtml(session.draft)}</textarea>`}
+      ${renderFeedback(question,session)}
+      <div class="actions">${renderActions(question,session)}</div>
+    </section></div>`;
+}
+
+function render(focusHeading = false) {
+  const [view, arg] = (location.hash.slice(1) || 'home').split('/');
+  const chapter = view === 'chapter' ? chapterById[arg] : null;
+  if (view === 'exam' || view === 'exam-run') {
+    setNav('exam');
+    const attempt = state.exams.find(entry => entry.id === arg);
+    if (view === 'exam-run' && !attempt) {
+      route('exam');
+      return;
+    }
+    app.innerHTML = view === 'exam' ? renderExamHome() : renderExam(attempt);
+  } else if (view === 'daily' || view === 'session') {
+    const session = getSession(true);
+    if (!session) {
+      route('home');
+      return;
+    }
+    setNav(session.back.startsWith('chapter') ? 'bank' : session.back);
+    app.innerHTML = renderQuiz(session);
+  } else if (chapter) {
+    setNav('bank');
+    app.innerHTML = renderChapter(chapter);
+    showChapterList(chapter.id);
+    document.getElementById('type-filter').addEventListener('change', () => showChapterList(chapter.id));
+  } else {
+    const pages = { home:renderHome, bank:renderBank, mistakes:renderMistakes, history:renderHistory, guide:renderGuide };
+    setNav(view);
+    app.innerHTML = (Object.hasOwn(pages, view) ? pages[view] : renderHome)();
+  }
+  document.getElementById('today-label').textContent = displayDate(dateKey());
+  if (!storageWorks) document.getElementById('save-note').textContent = '浏览器暂时无法保存练习进度，本页仍可继续答题';
+  if (focusHeading) {
+    window.scrollTo(0,0);
+    app.querySelector('h1')?.focus({preventScroll:true});
+  }
+}
+
+function grade(session, question, correct) {
+  session.phase = 'graded';
+  session.outcomes[question.id] = correct;
+  recordAnswer(question, correct);
+  save();
+}
+
+function recordAnswer(question, correct) {
+  const now = Date.now();
+  state.knowledge[question.id] = { correct, last:now };
+  if (correct) delete state.mistakes[question.id];
+  else state.mistakes[question.id] = now;
+  const today = dateKey();
+  const totals = state.history[today] ??= { total:0, choices:0, correct:0 };
+  totals.total++;
+  if (question.options) {
+    totals.choices++;
+    if (correct) totals.correct++;
+  }
+}
+
+function selectedOptions(previous, question, value) {
+  const selected = previous.includes(value);
+  return question.type === 'S'
+    ? [value]
+    : selected ? previous.filter(letter => letter !== value) : [...previous,value].sort();
+}
+
+function chooseOption(session, question, value) {
+  session.selected = selectedOptions(session.selected, question, value);
+  for (const button of app.querySelectorAll('[data-action="option"]')) {
+    button.setAttribute('aria-pressed',String(session.selected.includes(button.dataset.value)));
+  }
+  document.getElementById('submit').disabled = !session.selected.length;
+  save();
+}
+
+function showFeedback() {
+  render();
+  document.getElementById('feedback')?.focus();
+}
+
+app.addEventListener('click', event => {
+  const button = event.target.closest('button[data-action]');
+  if (!button) return;
+  const { action, value, id, back } = button.dataset;
+  if (action.startsWith('exam-')) {
+    handleExamAction(action, button.dataset);
+    return;
+  }
+  if (action === 'chapter-start') {
+    const filter = document.getElementById('type-filter').value;
+    begin(chapterById[id].name, filteredChapter(id).map(question => question.id), 'chapter/' + id, 'chapter/' + id + '/' + filter);
+    return;
+  }
+  if (action === 'open-question') {
+    begin('单题练习', [id], back, 'question/' + id, true);
+    return;
+  }
+  if (action === 'review') {
+    begin('错题复习', mistakeIds(), 'mistakes', 'review', true);
+    return;
+  }
+
+  const session = getSession();
+  if (!session || sessionFinished(session)) return;
+  const question = byId[session.ids[session.index]];
+  if (action === 'option' && session.phase === 'answer') {
+    chooseOption(session, question, value);
+  }
+  if (action === 'submit' && session.phase === 'answer') {
+    if (question.options && !session.selected.length) return;
+    if (question.options) grade(session, question, session.selected.join('') === question.answer);
+    else {
+      session.phase = 'revealed';
+      save();
+    }
+    showFeedback();
+  }
+  if (action === 'assess' && session.phase === 'revealed') {
+    grade(session, question, value === 'yes');
+    render();
+    app.querySelector('[data-action="next"]')?.focus();
+  }
+  if (action === 'next' && session.phase === 'graded') {
+    session.index++;
+    session.selected = [];
+    session.draft = '';
+    session.phase = 'answer';
+    save();
+    render(true);
+    if (!sessionFinished(session)) document.getElementById('question-title')?.focus();
+  }
+});
+
+app.addEventListener('input', event => {
+  if (event.target.id === 'daily-goal') {
+    const label = `${event.target.value} 题`;
+    event.target.setAttribute('aria-valuetext',label);
+    event.target.style.setProperty('--goal-position',goalPosition(event.target.valueAsNumber));
+    document.getElementById('daily-goal-value').textContent = label;
+    document.getElementById('daily-goal-progress').textContent = `/ 目标 ${label}`;
+    return;
+  }
+  if (event.target.id === 'exam-draft') {
+    saveExamDraft(event.target.value);
+    return;
+  }
+  if (event.target.id !== 'draft') return;
+  const session = getSession();
+  if (session?.phase !== 'answer') return;
+  session.draft = event.target.value;
+  save();
+});
+
+app.addEventListener('change', event => {
+  if (event.target.id !== 'daily-goal') return;
+  const goal = event.target.valueAsNumber;
+  if (!Number.isInteger(goal) || goal < minDailyGoal || goal > maxDailyGoal) return;
+  state.dailyGoal = goal;
+  const daily = state.daily[dateKey()];
+  if (daily) applyDailyGoal(daily,goal);
+  document.getElementById('daily-action').textContent = dailyAction(daily);
+  save();
+});
+
+window.addEventListener('hashchange', () => render(true));
+window.addEventListener('storage', event => {
+  if (event.key !== storageKey || !event.newValue) return;
+  try {
+    state = { ...freshState(), ...JSON.parse(event.newValue) };
+    render();
+  } catch {
+    // The current tab can keep using its in-memory progress.
+  }
+});
+const examLength = 120 * 60 * 1000;
+const examSections = [
+  { type:'S', label:'单项选择题', count:20, points:1 },
+  { type:'M', label:'多项选择题', count:10, points:2 },
+  { type:'J', label:'辨析题', count:2, points:7 },
+  { type:'Q', label:'问答题', count:3, points:7 },
+  { type:'L', label:'论述题', count:1, points:10 },
+  { type:'C', label:'材料分析题', count:1, points:15 }
+];
+const examSection = Object.fromEntries(examSections.map(section => [section.type, section]));
+const paperById = Object.fromEntries(examPapers.map(paper => [paper.id, paper]));
+let confirmAttempt = null;
+
+function getExamAttempt() {
+  const [page, id] = location.hash.slice(1).split('/');
+  return page === 'exam-run' ? state.exams.find(entry => entry.id === id) : null;
+}
+
+function unfinishedExam() {
+  return state.exams.find(entry => !entry.submitted);
+}
+
+function examAnswered(question, attempt) {
+  const answer = attempt.answers[question.id];
+  return Boolean(question.options ? answer?.length : answer?.trim());
+}
+
+function objectiveCorrect(question, attempt) {
+  return (attempt.answers[question.id] || []).join('') === question.answer;
+}
+
+function examScore(attempt) {
+  const score = { objective:0, written:0, reviewed:0, answered:0 };
+  for (const id of paperById[attempt.paper].ids) {
+    const question = byId[id];
+    const answered = examAnswered(question, attempt);
+    if (answered) score.answered++;
+    if (question.options) {
+      if (objectiveCorrect(question, attempt)) score.objective += examSection[question.type].points;
+    } else if (!answered || Object.hasOwn(attempt.marks,id)) {
+      score.reviewed++;
+      score.written += (attempt.marks[id] || []).reduce((sum, index) => sum + question.marks[index], 0);
+    }
+  }
+  return score;
+}
+
+function renderExamHome() {
+  const active = unfinishedExam();
+  return `<div class="head"><h1 class="page-title" tabindex="-1">考试模式</h1><p>广东专插本政治理论 · 120 分钟 · 100 分 · 37 题</p></div>
+    ${active ? `<div class="article panel heading-line"><div><h2>模拟卷 ${active.paper} 正在进行</h2><p>离开页面期间继续计时。</p></div><a class="btn solid" href="#exam-run/${active.id}">返回考场 →</a></div>` : ''}
+    <section class="article panel"><h2>试卷结构</h2><p>参照广东 2026 年考试资料编排。可跳题、修改答案和标记复查，交卷后统一显示解析。时间到自动交卷。</p>
+    <div class="exam-structure">${examSections.map(section => `<div><strong>${section.label}</strong>${section.count} 题 × ${section.points} 分</div>`).join('')}</div></section>
+    <div class="section-head"><h2>选择模拟卷</h2><span class="list-meta">4 套 · 题目互不重复</span></div>
+    <div class="exam-papers">${examPapers.map(paper => {
+      const latest = state.exams.findLast(entry => entry.paper === paper.id && entry.submitted);
+      const info = latest ? examScore(latest) : null;
+      const detail = latest ? `上次客观题 ${info.objective}/40 · 主观题自评 ${info.written}/60` : '20 道单选 · 10 道多选 · 7 道主观题';
+      return `<section class="panel exam-paper"><h2>模拟卷 ${paper.id}</h2><p>${detail}</p>
+      <div class="practice-actions">${active?.paper === paper.id
+        ? `<a class="btn solid" href="#exam-run/${active.id}">继续答题</a>`
+        : `<button class="btn solid" data-action="exam-start" data-id="${paper.id}" ${active ? 'disabled' : ''}>${latest ? '重考本卷' : '开始考试'} →</button>`}
+        ${latest ? `<a class="btn secondary" href="#exam-run/${latest.id}">查看上次结果</a>` : ''}</div></section>`;
+    }).join('')}</div>
+    <p class="notice">模拟题为原创练习。时政题采用 2025 年历史资料，2029 年考查时段以届时公告为准。<a href="#guide">考试范围与资料来源</a></p>`;
+}
+
+function examClock(deadline) {
+  const seconds = Math.ceil(Math.max(0, deadline - Date.now()) / 1000);
+  return { text:[Math.floor(seconds / 3600), Math.floor(seconds / 60) % 60, seconds % 60].map(value => String(value).padStart(2,'0')).join(':'), urgent:seconds <= 300 };
+}
+
+function renderAnswerCard(attempt, ids) {
+  const submitted = attempt.submitted;
+  return `<aside class="exam-card panel"><h2>答题卡</h2>
+    <p id="exam-answered">已答 ${ids.filter(id => examAnswered(byId[id],attempt)).length} / ${ids.length}${submitted ? '' : ' · 圆点表示待复查'}</p>
+    <div class="card-numbers" aria-label="按题号跳转">${ids.map((id,index) => {
+      const answered = examAnswered(byId[id],attempt);
+      const flagged = attempt.flags.includes(id);
+      return `<button data-action="exam-jump" data-id="${id}" data-value="${index}" class="${answered ? 'answered' : ''} ${flagged ? 'flagged' : ''}" ${attempt.index === index ? 'aria-current="true"' : ''} aria-label="第 ${index + 1} 题，${answered ? '已答' : '未答'}${flagged ? '，待复查' : ''}">${index + 1}</button>`;
+    }).join('')}</div>
+    ${submitted ? '' : '<button class="btn solid exam-submit" data-action="exam-confirm">交卷</button>'}</aside>`;
+}
+
+function renderExamOptions(question, attempt) {
+  const selected = attempt.answers[question.id] || [];
+  return `<div class="options" role="group" aria-label="答案选项">${question.options.map((option,index) => {
+    const letter = 'ABCD'[index];
+    const chosen = selected.includes(letter);
+    const correct = question.answer.includes(letter);
+    const tone = attempt.submitted ? (correct ? 'good' : chosen ? 'bad' : '') : '';
+    const marker = attempt.submitted ? (correct ? '✓ 正确' : chosen ? '你的选择' : '') : '';
+    return `<button type="button" class="option ${tone}" data-action="exam-option" data-value="${letter}" aria-pressed="${chosen}" ${attempt.submitted ? 'disabled' : ''}>
+      <span class="letter">${letter}</span><span>${option}</span>${marker ? `<small class="option-label">${marker}</small>` : ''}</button>`;
+  }).join('')}</div>`;
+}
+
+function renderExamReview(question, attempt) {
+  const mine = attempt.answers[question.id];
+  if (question.options) {
+    const correct = objectiveCorrect(question, attempt);
+    return `<div class="feedback ${correct ? 'good' : 'bad'}"><strong>${correct ? '答对了' : examAnswered(question, attempt) ? '答错了' : '未作答'} · ${correct ? examSection[question.type].points : 0}/${examSection[question.type].points} 分</strong>
+      <p><b>你的答案</b>　${mine?.join('、') || '未作答'}　<b>正确答案</b>　${[...question.answer].join('、')}</p>
+      <p><b>考点</b>　${question.topic}</p><p><b>解析</b>　${question.explanation}</p></div>`;
+  }
+  const answered = examAnswered(question, attempt);
+  const marks = attempt.marks[question.id] || [];
+  const points = answerPoints(question);
+  const scored = marks.reduce((total, index) => total + question.marks[index],0);
+  return `<p class="answer-user"><b>你的作答</b><br>${answered ? escapeHtml(mine) : '未作答'}</p>
+    <div class="feedback"><strong>参考答案与给分点</strong><p>${answered ? '对照自己的作答，勾选写到的得分点。' : '本题留空，自评计 0 分。'}</p>
+    <div class="rubric">${points.map((point,index) => `<label>${answered ? `<input type="checkbox" data-exam-mark="${index}" ${marks.includes(index) ? 'checked' : ''}>` : ''}<span>${point}</span><small>${question.marks[index]} 分</small></label>`).join('')}</div>
+    <div class="technique"><b>答题技巧</b><p>${question.technique}</p></div>
+    <p class="exam-time-copy"><b>考点</b>　${question.topic}</p>
+    ${answered ? `<div class="practice-actions"><span id="exam-question-score" class="type-chip">自评 ${scored}/${examSection[question.type].points} 分</span><button class="btn quiet" data-action="exam-zero">本题记 0 分</button></div>` : ''}
+    </div>`;
+}
+
+function examTotals(attempt) {
+  const score = examScore(attempt);
+  return `<div><small>客观题</small><b>${score.objective}</b> / 40</div>
+    <div><small>主观题自评 · ${score.reviewed}/7 题已核分</small><b>${score.written}</b> / 60</div>
+    <div><small>模拟总分</small><b>${score.objective + score.written}</b> / 100</div>
+    <a href="#mistakes">复习客观题错题 ↗</a>`;
+}
+
+function renderExam(attempt) {
+  const paper = paperById[attempt.paper];
+  const question = byId[paper.ids[attempt.index]];
+  const section = examSection[question.type];
+  const clock = examClock(attempt.deadline);
+  const submitted = attempt.submitted;
+  const heading = submitted ? `模拟卷 ${paper.id} · 考后讲评` : `模拟卷 ${paper.id}`;
+  const intro = submitted ? (attempt.automatic ? '考试时间到，试卷已自动提交。主观题按本站给分点自评。' : '已交卷。主观题按本站给分点自评。') : '答题自动保存，交卷后可看解析。';
+  const guidance = question.type === 'M' ? '选全且无错选得 2 分。' : question.options ? '请选择一个答案。' : '分点作答。材料题请按小问分别作答。';
+  const flagged = attempt.flags.includes(question.id);
+  const answer = attempt.answers[question.id] || '';
+  const missed = paper.ids.filter(id => !examAnswered(byId[id],attempt)).length;
+  return `<div class="head heading-line"><div><a class="btn quiet" href="#exam">← ${submitted ? '返回模拟卷' : '离开考场'}</a><h1 class="page-title" tabindex="-1">${heading}</h1><p>${intro}</p></div>
+    ${submitted ? '' : `<div class="clock ${clock.urgent ? 'urgent' : ''}" role="timer" aria-label="考试剩余时间" id="exam-clock">${clock.text}</div>`}</div>
+    ${submitted ? `<section class="panel exam-summary" id="exam-totals" aria-label="考试得分">${examTotals(attempt)}</section>` : ''}
+    ${!submitted && confirmAttempt === attempt.id ? `<section class="article panel exam-submission" aria-labelledby="submit-heading"><h2 id="submit-heading" tabindex="-1">确认交卷</h2><p>${missed ? `还有 ${missed} 题未作答，未作答题计 0 分。` : '全部题目已作答。'}交卷后可查看参考答案和得分。</p><div class="practice-actions"><button class="btn secondary" data-action="exam-cancel">继续答题</button><button class="btn solid" data-action="exam-submit">确认交卷</button></div></section>` : ''}
+    <div class="exam-layout"><article class="panel question ${submitted ? 'exam-result' : ''}" aria-labelledby="exam-question">
+    <div class="q-meta"><span class="type-chip">${section.label}</span><span class="type-chip neutral">${section.points} 分</span><span class="list-meta">${attempt.index + 1} / ${paper.ids.length}</span></div>
+    <h2 id="exam-question" tabindex="-1">${question.stem}</h2><p class="hint">${guidance}</p>
+    ${question.options ? renderExamOptions(question,attempt) : submitted ? '' : `<label class="sr-only" for="exam-draft">本题作答</label><textarea id="exam-draft" class="response exam-draft" placeholder="在这里写答案">${escapeHtml(answer)}</textarea>`}
+    ${submitted ? renderExamReview(question,attempt) : ''}
+    <div class="actions">${submitted ? '' : `<button class="btn quiet" data-action="exam-flag" aria-pressed="${flagged}">${flagged ? '取消标记' : '标记复查'}</button>`}
+      <button class="btn secondary" data-action="exam-jump" data-value="${attempt.index - 1}" ${attempt.index === 0 ? 'disabled' : ''}>上一题</button>
+      <button class="btn ${submitted ? 'secondary' : 'solid'}" data-action="exam-jump" data-value="${attempt.index + 1}" ${attempt.index === paper.ids.length - 1 ? 'disabled' : ''}>下一题 →</button>
+    </div></article>${renderAnswerCard(attempt,paper.ids)}</div>`;
+}
+
+function startExam(paper) {
+  if (!paperById[paper] || unfinishedExam()) return;
+  const now = Date.now();
+  const attempt = { id:String(now), paper, index:0, deadline:now + examLength, answers:{}, flags:[], marks:{}, submitted:0 };
+  state.exams.push(attempt);
+  save();
+  route('exam-run/' + attempt.id);
+}
+
+function submitExam(attempt, automatic = false) {
+  if (attempt.submitted) return;
+  attempt.submitted = automatic ? attempt.deadline : Date.now();
+  attempt.automatic = automatic;
+  attempt.index = 0;
+  confirmAttempt = null;
+  for (const id of paperById[attempt.paper].ids) {
+    const question = byId[id];
+    if (question.options && examAnswered(question,attempt)) recordAnswer(question,objectiveCorrect(question,attempt));
+  }
+  save();
+  if (getExamAttempt() === attempt || location.hash === '#exam') render(true);
+}
+
+function tickExam() {
+  const active = unfinishedExam();
+  if (!active) return;
+  const now = Date.now();
+  if (now >= active.deadline) {
+    submitExam(active,true);
+    return;
+  }
+  const timer = document.getElementById('exam-clock');
+  if (getExamAttempt() !== active || !timer) return;
+  const clock = examClock(active.deadline);
+  timer.textContent = clock.text;
+  timer.classList.toggle('urgent',clock.urgent);
+}
+
+function examQuestion(attempt) {
+  return byId[paperById[attempt.paper].ids[attempt.index]];
+}
+
+function refreshAnswerCard(attempt, question) {
+  const ids = paperById[attempt.paper].ids;
+  const count = ids.filter(id => examAnswered(byId[id],attempt)).length;
+  document.getElementById('exam-answered').textContent = `已答 ${count} / ${ids.length} · 圆点表示待复查`;
+  const cell = app.querySelector(`.card-numbers [data-id="${question.id}"]`);
+  const answered = examAnswered(question,attempt);
+  const flagged = attempt.flags.includes(question.id);
+  cell.classList.toggle('answered',answered);
+  cell.setAttribute('aria-label',`第 ${attempt.index+1} 题，${answered ? '已答' : '未答'}${flagged ? '，待复查' : ''}`);
+}
+
+function saveExamDraft(value) {
+  const attempt = getExamAttempt();
+  if (!attempt || attempt.submitted) return;
+  if (Date.now() >= attempt.deadline) {
+    submitExam(attempt,true);
+    return;
+  }
+  const question = examQuestion(attempt);
+  attempt.answers[question.id] = value;
+  refreshAnswerCard(attempt,question);
+  save();
+}
+
+function saveRubric(attempt, question, marks) {
+  attempt.marks[question.id] = marks;
+  const score = marks.reduce((total,index) => total + question.marks[index],0);
+  document.getElementById('exam-question-score').textContent = `自评 ${score}/${examSection[question.type].points} 分`;
+  document.getElementById('exam-totals').innerHTML = examTotals(attempt);
+  save();
+}
+
+function handleExamAction(action, { id, value }) {
+  tickExam();
+  if (action === 'exam-start') {
+    startExam(Number(id));
+    return;
+  }
+  const attempt = getExamAttempt();
+  if (!attempt) return;
+  const question = examQuestion(attempt);
+  if (action === 'exam-jump') {
+    const target = Number(value);
+    if (target < 0 || target >= paperById[attempt.paper].ids.length) return;
+    attempt.index = target;
+    confirmAttempt = null;
+    save();
+    render();
+    document.getElementById('exam-question')?.focus();
+    return;
+  }
+  if (attempt.submitted) {
+    if (action === 'exam-zero' && !question.options && examAnswered(question,attempt)) {
+      for (const checkbox of app.querySelectorAll('[data-exam-mark]')) checkbox.checked = false;
+      saveRubric(attempt,question,[]);
+    }
+    return;
+  }
+  if (action === 'exam-option') {
+    const previous = attempt.answers[question.id] || [];
+    const selected = question.type === 'S' && previous.includes(value) ? [] : selectedOptions(previous,question,value);
+    attempt.answers[question.id] = selected;
+    for (const button of app.querySelectorAll('[data-action="exam-option"]')) {
+      button.setAttribute('aria-pressed',String(selected.includes(button.dataset.value)));
+    }
+    refreshAnswerCard(attempt,question);
+    save();
+  } else if (action === 'exam-flag') {
+    attempt.flags = attempt.flags.includes(question.id) ? attempt.flags.filter(flag => flag !== question.id) : [...attempt.flags,question.id];
+    save();
+    render();
+    app.querySelector('[data-action="exam-flag"]')?.focus();
+  } else if (action === 'exam-confirm' || action === 'exam-cancel') {
+    confirmAttempt = action === 'exam-confirm' ? attempt.id : null;
+    render();
+    const target = confirmAttempt ? '#submit-heading' : '[data-action="exam-confirm"]';
+    app.querySelector(target)?.focus();
+  } else if (action === 'exam-submit' && confirmAttempt === attempt.id) {
+    submitExam(attempt);
+  }
+}
+
+app.addEventListener('change',event => {
+  const checkbox = event.target;
+  if (!checkbox.matches('[data-exam-mark]')) return;
+  const attempt = getExamAttempt();
+  if (!attempt?.submitted) return;
+  const question = examQuestion(attempt);
+  const marks = [...app.querySelectorAll('[data-exam-mark]:checked')].map(input => Number(input.dataset.examMark));
+  saveRubric(attempt,question,marks);
+});
+
+window.addEventListener('hashchange', () => {
+  confirmAttempt = null;
+  tickExam();
+});
+document.addEventListener('visibilitychange',tickExam);
+window.setInterval(tickExam,1000);
+tickExam();
+
+render();
+
+</script>
+</body>
+</html>
